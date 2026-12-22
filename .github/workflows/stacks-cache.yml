@@ -1,0 +1,194 @@
+name: Stacks proof cache
+on:
+  push:
+    branches: [main]
+    paths: ['cache-ci/**', '.github/workflows/stacks-cache.yml']
+  workflow_dispatch:
+    inputs:
+      batch:
+        description: 'Maximum modules after the initial smoke test (1 to 256)'
+        type: string
+        default: '96'
+  schedule:
+    - cron: '23 */4 * * *'
+
+concurrency:
+  group: stacks-proof-cache
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  actions: read
+
+env:
+  LEAN_NUM_THREADS: '1'
+  LAKE_ARTIFACT_CACHE: 'false'
+  TAG: proof-${{ github.run_id }}-${{ github.run_attempt }}
+
+jobs:
+  build:
+    if: github.repository == 'n-yamaguchi-0729/Stacks' && github.ref == 'refs/heads/main' && !github.event.repository.private
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    outputs:
+      source: ${{ steps.resolve.outputs.source }}
+      count: ${{ steps.plan.outputs.count }}
+    steps:
+      - name: Resolve upstream main once and check the preceding run
+        id: resolve
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            last=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/stacks-cache.yml/runs?branch=main&status=completed&per_page=1" --jq '.workflow_runs[0].conclusion // "none"')
+            if [[ $last != success && $last != none ]]; then
+              echo '::error::Check the previous failure and restart with Run workflow.'
+              exit 1
+            fi
+          fi
+          sha=$(gh api repos/AxiomMath/Stacks/commits/main --jq .sha)
+          [[ $sha =~ ^[0-9a-f]{40}$ ]]
+          echo "source=$sha" >> "$GITHUB_OUTPUT"
+          echo "Upstream commit: $sha" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          sparse-checkout: cache-ci
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: AxiomMath/Stacks
+          ref: ${{ steps.resolve.outputs.source }}
+          persist-credentials: false
+          path: src
+      - name: Test cache scripts
+        run: python3 -B -m unittest discover -s cache-ci -v
+      - name: Select missing modules in dependency order
+        id: plan
+        working-directory: src
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LIMIT: ${{ inputs.batch || '96' }}
+        run: python3 ../cache-ci/cache.py prepare --tag "$TAG" --dir ../bundle --limit "$LIMIT"
+      - if: steps.plan.outputs.count != '0'
+        name: Reserve space on the hosted runner
+        run: |
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          df -h .
+          sudo rm -rf -- /usr/local/lib/android /usr/share/dotnet /usr/local/.ghcup /usr/share/swift /opt/hostedtoolcache/CodeQL
+          df -h .
+      - if: steps.plan.outputs.count != '0'
+        uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c
+        with:
+          lake-package-directory: src
+          auto-config: 'false'
+          build: 'false'
+          test: 'false'
+          lint: 'false'
+          use-github-cache: 'false'
+          use-mathlib-cache: 'false'
+      - if: steps.plan.outputs.count != '0'
+        name: Fetch the pinned Mathlib cache
+        working-directory: src
+        run: |
+          lake --version
+          lake exe cache get Mathlib
+          lake exe cache clean!
+          git diff --exit-code -- lakefile.toml lake-manifest.json lean-toolchain
+          df -h .
+      - name: Build and archive only this batch
+        if: steps.plan.outputs.count != '0'
+        working-directory: src
+        timeout-minutes: 285
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          /usr/bin/time -v python3 ../cache-ci/cache.py build --dir ../bundle
+          du -sh .lake/build ../bundle
+          df -h .
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: steps.plan.outputs.count != '0'
+        with:
+          name: candidate-${{ github.run_attempt }}
+          path: bundle/
+          compression-level: 0
+          retention-days: 1
+          if-no-files-found: error
+
+  verify:
+    needs: build
+    if: needs.build.outputs.count != '0'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          sparse-checkout: cache-ci
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: AxiomMath/Stacks
+          ref: ${{ needs.build.outputs.source }}
+          persist-credentials: false
+          path: src
+      - name: Reserve space on the hosted runner
+        run: |
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          df -h .
+          sudo rm -rf -- /usr/local/lib/android /usr/share/dotnet /usr/local/.ghcup /usr/share/swift /opt/hostedtoolcache/CodeQL
+          df -h .
+      - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c
+        with:
+          lake-package-directory: src
+          auto-config: 'false'
+          build: 'false'
+          test: 'false'
+          lint: 'false'
+          use-github-cache: 'false'
+          use-mathlib-cache: 'false'
+      - name: Fetch the pinned Mathlib cache
+        working-directory: src
+        run: |
+          lake --version
+          lake exe cache get Mathlib
+          lake exe cache clean!
+          git diff --exit-code -- lakefile.toml lake-manifest.json lean-toolchain
+          df -h .
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: candidate-${{ github.run_attempt }}
+          path: bundle
+      - name: Restore on a fresh runner and forbid compilation
+        working-directory: src
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 ../cache-ci/cache.py verify --dir ../bundle
+
+  publish:
+    needs: [build, verify]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: candidate-${{ github.run_attempt }}
+          path: bundle
+      - name: Publish the verified batch without running any upstream code
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE: ${{ needs.build.outputs.source }}
+        run: |
+          set -euo pipefail
+          cd bundle
+          digest=$(sha256sum proof.tar.zst | cut -d' ' -f1)
+          jq -e --arg tag "$TAG" --arg sha "$SOURCE" --arg digest "$digest" \
+            '.source == $sha and .tag == $tag and .chunks[$tag].sha256 == $digest' index.json
+          progress=$(jq -r '"\(.entries|length)/\(.total)"' index.json)
+          gh release create "$TAG" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Stacks ${SOURCE:0:12} · $progress modules" \
+            --notes "Linux x86_64. Source: https://github.com/AxiomMath/Stacks/tree/$SOURCE . Use cache-ci/cache.py with this index. Earlier batches are referenced by tag." \
+            index.json proof.tar.zst | tee -a "$GITHUB_STEP_SUMMARY"
+          gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json assets,isDraft \
+            | jq -e '(.isDraft == false) and ([.assets[].name] | sort == ["index.json", "proof.tar.zst"])'
