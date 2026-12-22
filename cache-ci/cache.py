@@ -8,6 +8,7 @@ import platform
 import re
 import subprocess as sp
 import tempfile
+import time
 
 from archive import pack, restore
 from plan import make_plan
@@ -110,6 +111,7 @@ def run(folder, verify):
     plan = make_plan(batch)
     if any(index["entries"][n]["hash"] != h for n, h in plan["hashes"].items()):
         raise ValueError("source mismatch")
+    start = time.monotonic()
     fetch(index, set(plan["order"]) - set(batch))
     path = folder / ARCHIVE
     if verify:
@@ -123,6 +125,8 @@ def run(folder, verify):
         pack(batch, path)
         if path.stat().st_size >= 2_000_000_000:
             raise ValueError("reduce batch size")
+        chunk["seconds"] = int(time.monotonic() - start)
+        chunk["bytes"] = path.stat().st_size
         chunk["sha256"] = checksum(path)
         (folder / INDEX).write_text(json.dumps(index, sort_keys=True) + "\n")
 
@@ -145,7 +149,7 @@ if __name__ == "__main__":
     parser.add_argument("modules", nargs="*")
     parser.add_argument("--tag")
     parser.add_argument("--dir", type=Path)
-    parser.add_argument("--limit", type=int, choices=range(1, 257), default=96, metavar="1..256")
+    parser.add_argument("--limit", type=int, choices=range(1, 1025), default=256, metavar="1..1024")
     args = parser.parse_args()
     os.environ["LAKE_ARTIFACT_CACHE"] = "false"
     if args.mode == "get":

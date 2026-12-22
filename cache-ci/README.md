@@ -42,13 +42,16 @@ The script installs only Stacks artifacts into the current package's
 ## Operation
 
 * The first batch for a new build configuration covers the first two roots
-  in [targets.txt](targets.txt). Later runs cover up to 96 missing modules in
-  dependency order. Append individual upstream modules to extend coverage.
+  in [targets.txt](targets.txt). The next batch defaults to 256 missing modules in
+  dependency order. Successful batches double up to 1,024 when under
+  60 minutes and 350 MB, and halve at 150 minutes or 800 MB. Append individual upstream modules to extend coverage.
   The default set intentionally excludes the full Stacks import.
 * Pushes to the workflow or cache-ci on main and the Actions **Run workflow**
-  button can start the pipeline. A four-hour schedule continues the queue.
-  After a failure the schedule refuses further builds until a successful
-  manual or push run. Use a new **Run workflow** rather than rerunning only
+  button can start the pipeline. Publication automatically queues the next batch via workflow dispatch
+  until all selected modules are covered. A four-hour schedule checks for
+  updates and resumes interrupted work. A failed run can retry three times,
+  quartering its limit and finally trying one module before waiting for the
+  schedule. A new configuration always runs the smoke set together. Use a new **Run workflow** rather than rerunning only
   failed jobs, since artifact names include the attempt number. Try a smaller
   batch after time or storage exhaustion. A single module may exceed runner limits.
 * A new Ubuntu runner restores the candidate and checks all targets without

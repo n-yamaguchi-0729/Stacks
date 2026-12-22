@@ -6,9 +6,14 @@ on:
   workflow_dispatch:
     inputs:
       batch:
-        description: 'Maximum modules after the initial smoke test (1 to 256)'
+        description: 'Maximum modules after the initial smoke test (1 to 1024)'
         type: string
-        default: '96'
+        default: '256'
+      retry:
+        description: 'Automatic recovery attempt (leave at 0)'
+        type: choice
+        options: ['0', '1', '2', '3']
+        default: '0'
   schedule:
     - cron: '23 */4 * * *'
 
@@ -34,18 +39,11 @@ jobs:
       source: ${{ steps.resolve.outputs.source }}
       count: ${{ steps.plan.outputs.count }}
     steps:
-      - name: Resolve upstream main once and check the preceding run
+      - name: Resolve upstream main once
         id: resolve
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
-            last=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/stacks-cache.yml/runs?branch=main&status=completed&per_page=1" --jq '.workflow_runs[0].conclusion // "none"')
-            if [[ $last != success && $last != none ]]; then
-              echo '::error::Check the previous failure and restart with Run workflow.'
-              exit 1
-            fi
-          fi
           sha=$(gh api repos/AxiomMath/Stacks/commits/main --jq .sha)
           [[ $sha =~ ^[0-9a-f]{40}$ ]]
           echo "source=$sha" >> "$GITHUB_OUTPUT"
@@ -67,13 +65,14 @@ jobs:
         working-directory: src
         env:
           GH_TOKEN: ${{ github.token }}
-          LIMIT: ${{ inputs.batch || '96' }}
+          LIMIT: ${{ inputs.batch || '256' }}
         run: python3 ../cache-ci/cache.py prepare --tag "$TAG" --dir ../bundle --limit "$LIMIT"
       - if: steps.plan.outputs.count != '0'
         name: Reserve space on the hosted runner
         run: |
           test "$RUNNER_ENVIRONMENT" = github-hosted
           df -h .
+          if (( $(df -Pk . | awk 'NR==2 {print $4}') >= 52428800 )); then exit 0; fi
           sudo rm -rf -- /usr/local/lib/android /usr/share/dotnet /usr/local/.ghcup /usr/share/swift /opt/hostedtoolcache/CodeQL
           df -h .
       - if: steps.plan.outputs.count != '0'
@@ -134,6 +133,7 @@ jobs:
         run: |
           test "$RUNNER_ENVIRONMENT" = github-hosted
           df -h .
+          if (( $(df -Pk . | awk 'NR==2 {print $4}') >= 52428800 )); then exit 0; fi
           sudo rm -rf -- /usr/local/lib/android /usr/share/dotnet /usr/local/.ghcup /usr/share/swift /opt/hostedtoolcache/CodeQL
           df -h .
       - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c
@@ -164,6 +164,9 @@ jobs:
         run: python3 ../cache-ci/cache.py verify --dir ../bundle
 
   publish:
+    outputs:
+      more: ${{ steps.release.outputs.more }}
+      next_limit: ${{ steps.release.outputs.limit }}
     needs: [build, verify]
     runs-on: ubuntu-24.04
     timeout-minutes: 30
@@ -175,7 +178,8 @@ jobs:
         with:
           name: candidate-${{ github.run_attempt }}
           path: bundle
-      - name: Publish the verified batch without running any upstream code
+      - id: release
+        name: Publish the verified batch without running any upstream code
         env:
           GH_TOKEN: ${{ github.token }}
           SOURCE: ${{ needs.build.outputs.source }}
@@ -192,3 +196,57 @@ jobs:
             index.json proof.tar.zst | tee -a "$GITHUB_STEP_SUMMARY"
           gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json assets,isDraft \
             | jq -e '(.isDraft == false) and ([.assets[].name] | sort == ["index.json", "proof.tar.zst"])'
+
+          if jq -e '.smoke or ((.entries|length) < .total)' index.json > /dev/null; then
+            limit=$(jq -r --arg tag "$TAG" '
+              .smoke as $smoke | .chunks[$tag] | (.modules|length) as $n |
+              if $smoke then 256
+              elif .seconds >= 9000 or .bytes >= 800000000 then [1, ($n / 2 | floor)] | max
+              elif .seconds < 3600 and .bytes < 350000000 then [1024, 2 * $n] | min
+              else $n end' index.json)
+            [[ $limit =~ ^[1-9][0-9]{0,3}$ && $limit -le 1024 ]]
+            echo "limit=$limit" >> "$GITHUB_OUTPUT"
+            echo 'more=true' >> "$GITHUB_OUTPUT"
+          fi
+
+  advance:
+    needs: [build, verify, publish]
+    if: >-
+      always() && !cancelled() &&
+      github.repository == 'n-yamaguchi-0729/Stacks' && github.ref == 'refs/heads/main' &&
+      !github.event.repository.private &&
+      (needs.publish.outputs.more == 'true' || failure())
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - name: Continue a verified release or shrink a failed batch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RETRY: ${{ inputs.retry || '0' }}
+          LIMIT: ${{ inputs.batch || '256' }}
+          NEXT: ${{ needs.publish.outputs.next_limit }}
+          PUBLISHED: ${{ needs.publish.result }}
+        run: |
+          set -euo pipefail
+          if [[ "$PUBLISHED" == success ]]; then
+            retry=0
+            limit=$NEXT
+            [[ $limit =~ ^[1-9][0-9]{0,3}$ && $limit -le 1024 ]]
+          else
+            [[ $RETRY =~ ^[0-3]$ && $LIMIT =~ ^[1-9][0-9]{0,3}$ && $LIMIT -le 1024 ]]
+            if (( RETRY >= 3 )); then
+              echo 'Recovery limit reached. The scheduled check will resume from the last release.' >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            retry=$((RETRY + 1))
+            limit=$((LIMIT / 4))
+            if (( retry == 3 || limit < 1 )); then limit=1; fi
+            sleep "$((retry * 30))"
+          fi
+          head=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)
+          if [[ $head != "$GITHUB_SHA" ]]; then exit 0; fi
+          gh workflow run stacks-cache.yml -R "$GITHUB_REPOSITORY" --ref main -f batch="$limit" -f retry="$retry"
+          echo "Dispatched batch limit $limit, recovery $retry." >> "$GITHUB_STEP_SUMMARY"
