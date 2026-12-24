@@ -3645,6 +3645,276 @@
       "seconds": 647,
       "sha256": "d33f98eb8ab7cd1da33a133c89a9dfde5d2456557b4d167cb8965b18403566e5"
     },
+    "local-13580-13707": {
+      "bytes": 26268925,
+      "modules": [
+        "StacksFrontier.Homology.Tor.DerivedExtensionScalarsModelComp",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ComparisonMate",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ExtensionSquareMate",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.BaseChangeSquareModels",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ComparisonMateDualizing",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ExtensionSquareMateDerived",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ExtensionSquareMateUnit",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ExtensionSquareMateUnitSquare",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.AlgebraActionTensorComparison",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBifunctorIso",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.ProjectionFormula",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBifunctorIsoGeneral",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorMateUnit",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeBridge",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeStrong",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeIdentification",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorComparisonReduction",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ComparisonSquareOfProjection",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.ProjectionFormulaComponent",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ResolvedProjectionFormula",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.AlgebraIsoComputation",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.AlgebraBaseChangeResolution",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.RestrictScalarsDerivedLax",
+        "StacksFrontier.Homology.ExtendScalars.Monoidal",
+        "StacksFrontier.Homology.HomComplex.RHom.ChangeOfRingsTensorSide",
+        "StacksFrontier.Homology.HomComplex.RHom.ChangeOfRingsTransposeLocalization",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.UnitBridgeTranspose",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.BridgeComponent",
+        "StacksFrontier.Homology.Tor.DerivedTensorInvertibleScalar",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.KFlatKInjectiveJoin",
+        "StacksFrontier.CategoryTheory.Adjunction.UniqueCompApp",
+        "StacksFrontier.Homology.HomComplex.RHom.BaseChangeLiftIso",
+        "StacksFrontier.Homology.HomComplex.RHom.ScalarRestrictionComponent",
+        "StacksFrontier.Homology.HomComplex.RHom.ScalarRestrictionTransport",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.HomRestrictScalarsComponent",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ExtensionModelIsoComponent",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeCanonicalValue",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorCovariantKFlatLift",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeUnitChainValue",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorComparisonFactors",
+        "StacksFrontier.Homology.HomComplex.RHom.ChangeOfRingsTensorHomTranspose",
+        "StacksFrontier.Homology.HomComplex.RHom.ChangeOfRingsModelIsoMonoidal",
+        "StacksFrontier.Homology.HomComplex.RHom.ChangeOfRingsModelIsoMonoidalInverse",
+        "StacksFrontier.Homology.HomComplex.RHom.ChangeOfRingsModelIsoRestrictedEvaluation",
+        "StacksFrontier.Homology.HomComplex.RHom.RestrictScalarsLaxTensorMate",
+        "StacksFrontier.Homology.HomComplex.RHom.RestrictScalarsLaxTensorAssoc",
+        "StacksFrontier.Homology.HomComplex.RHom.RestrictScalarsLaxTensorHom",
+        "StacksFrontier.Homology.HomComplex.RHom.RestrictScalarsLaxTensorTranspose",
+        "StacksFrontier.Homology.HomComplex.RHom.RestrictScalarsLaxTensorFactored",
+        "StacksFrontier.Homology.HomComplex.RHom.RestrictScalarsLaxTensorResidue",
+        "StacksFrontier.Homology.HomComplex.RHom.ScalarRestrictionTransportPrefix",
+        "StacksFrontier.CategoryTheory.Localization.EquivalenceAdjunction",
+        "StacksFrontier.Homology.HomComplex.RHom.ScalarTransportReconciliation",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.HomRestrictScalarsTransportClass",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangePrefixChainMap",
+        "StacksFrontier.Homology.HomComplex.DerivedAdjunctionTensorPrefix",
+        "StacksFrontier.Homology.HomComplex.DerivedAdjunctionHomMapTail",
+        "StacksFrontier.Homology.HomComplex.TransportHomEquivValue",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.HomRestrictScalarsTranspose",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorCovariantKFlatLiftInverse",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.HomRestrictScalarsTransposeModel",
+        "StacksFrontier.Homology.HomComplex.Evaluation.UncurryTranspose",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorCovariantKFlatLiftCollapse",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.HomRestrictScalarsTransposeCollapse",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorHomTransposeScalarLift",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorHomTransposeScalarLiftEvaluation",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.HomRestrictScalarsTransposeSplit",
+        "StacksFrontier.CategoryTheory.Equivalence.InverseMapTranspose",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeMateInverse",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeTensorTranspose",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeScalarLift",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeScalarLiftTranspose",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeScalarLiftEvaluation",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeScalarLiftEvaluationPresentation",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeKeystoneChainLevel",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangePrefixExists",
+        "StacksFrontier.Homology.Tor.DerivedChangeOfRingsResolution",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.UnitTensorKFlatValue",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorUnitSideTranspose",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeTransposedTensorSide",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeMonoidalChainLevel",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeTransposeKFlat",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeTransposeCovariantSlot",
+        "StacksFrontier.Homology.Tor.BaseChangeTensorMonoidalIso",
+        "StacksFrontier.Homology.Tor.BaseChangeTensorScalarLift",
+        "StacksFrontier.Homology.Tor.BaseChangeExtendScalarsLift",
+        "StacksFrontier.Homology.Tor.BaseChangeTensorMonoidalTransport",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ScalarLiftUnitChain",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ScalarLiftExtendComparisonValue",
+        "StacksFrontier.CategoryTheory.Adjunction.UniqueCompTranspose",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ScalarLiftExtendComparison",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeValuedPrefix",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeValuedPrefixTransported",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeValuedPrefixExplicit",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TransportedMonoidalUnitChain",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeUnitChainPrefix",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TransportedMonoidalTailPosition",
+        "StacksFrontier.Homology.HomComplex.RingEquivTransport",
+        "StacksFrontier.Homology.HomComplex.RHom.ChangeOfRingsTransposePin",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeMorEqLax.ScalarLiftComparisons",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeMorEqLax.LaxIdentification",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeMorEqLax",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorComparisonChainIdentityPieces",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorComparisonChainIdentityBaseChange",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorComparisonChainIdentitySwap",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorComparisonChainIdentityGlue",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorComparisonChainIdentityVanishing",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorComparisonChainIdentity",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorComparisonResolved",
+        "StacksFrontier.RingTheory.Dualizing.TrivialDuality.BaseChangeIsomorphism",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.PolynomialExtension",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.RingEquivIso",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.FlatBaseChange",
+        "StacksFrontier.RingTheory.Dualizing.DerivedHomBaseChange.ModelCriterion",
+        "StacksFrontier.Homology.Perfect.Duality.DerivedDual",
+        "StacksFrontier.Homology.Perfect.Duality.Biduality",
+        "StacksFrontier.Homology.Perfect.Duality.TensorHom",
+        "StacksFrontier.Homology.Perfect.Duality.TensorProductTorAmplitude",
+        "StacksFrontier.Homology.Perfect.Duality",
+        "StacksFrontier.Homology.Perfect.SystemDuality",
+        "StacksFrontier.RingTheory.Dualizing.DerivedHomBaseChange.DiagonalLargeUniverse",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.TorIndependentBaseChange",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.FlatAlgebraBaseChange",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.PolynomialBaseChangeIso",
+        "StacksFrontier.RingTheory.Dualizing.UbiquityDualizingComplexes.SingleComplexHomology",
+        "StacksFrontier.RingTheory.Dualizing.UbiquityDualizingComplexes.FlatBaseChange",
+        "StacksFrontier.RingTheory.Dualizing.DualizingComplexes.FieldExtensionBaseChange",
+        "StacksFrontier.RingTheory.Dualizing.InvertibleTransport"
+      ],
+      "seconds": 714,
+      "sha256": "74d9d381862c53fa5457ddc897937a5a111fc5e6c95c4c148ddaf897e5da5656"
+    },
+    "local-13708-13835": {
+      "bytes": 36231830,
+      "modules": [
+        "StacksFrontier.RingTheory.Dualizing.GorensteinCriteria",
+        "StacksFrontier.RingTheory.Dualizing.DerivedHomothety.DiagonalModelHom",
+        "StacksFrontier.RingTheory.Dualizing.DerivedHomothety.CoextensionDuality",
+        "StacksFrontier.RingTheory.Dualizing.DerivedHomothety.CoextensionHomothety",
+        "StacksFrontier.Homology.PseudoCoherent.Tensor",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.PerfectCoextension",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.Bounded",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.RelativeDualizing",
+        "StacksFrontier.RingTheory.Dualizing.Depth",
+        "StacksFrontier.RingTheory.Dualizing.DerivedHomDuality.HomShift.CochainShift",
+        "StacksFrontier.RingTheory.Dualizing.DerivedHomDuality.HomShift.DerivedShift",
+        "StacksFrontier.RingTheory.Dualizing.DerivedHomDuality.ExtComparison",
+        "StacksFrontier.RingTheory.Dualizing.LocalizedExt",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.FibreDimensionBound",
+        "StacksFrontier.Algebra.Homology.Int12AsTotalComplex",
+        "StacksFrontier.Algebra.Homology.TricomplexRotation",
+        "StacksFrontier.Algebra.Homology.TricomplexHomology",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.Surjective",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.Composition",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.RingEquivIsoLarge",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.CompositionGeneral",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.FlatBaseChangeHomology",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.FlatBaseChangeUnconditional",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.FlatBaseChangeIso",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.RelativeDualizingBaseChange",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.FibreDimensionBoundUpper",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.FibreDimensionVariableCount",
+        "StacksFrontier.RingTheory.Dualizing.Relative",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.RelativePerfection",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.RelativeDualizingFiniteTorDimension",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.RelativeDualizingTorAmplitudeVariableCount",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.RelativeDualizingBaseChangeVanishing",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.RelativeDualizingBaseChangeHomology",
+        "StacksFrontier.RingTheory.Dualizing.UpperShriek.GorensteinFibres",
+        "StacksFrontier.RingTheory.Dualizing.DualizingComplexes.SyntomicBaseChange",
+        "StacksFrontier.Homology.Tor.DerivedTensorFunctoriality",
+        "StacksFrontier.RingTheory.Dualizing.TrivialDualityKFlat",
+        "StacksFrontier.RingTheory.Dualizing.TrivialDualityInvertibleKernel",
+        "StacksFrontier.Algebra.DGA.Abelian.Basic",
+        "StacksFrontier.Algebra.DGA.Abelian.KernelCokernel",
+        "StacksFrontier.Algebra.DGA.Abelian.ProductCoproduct",
+        "StacksFrontier.Algebra.DGA.Abelian.AbelianComplete",
+        "StacksFrontier.Algebra.DGA.Abelian",
+        "StacksFrontier.Algebra.DifferentialGraded.Endomorphism.Defs",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.Restriction",
+        "StacksFrontier.Algebra.DifferentialGraded.Endomorphism.AlgebraHom",
+        "StacksFrontier.Algebra.DifferentialGraded.Endomorphism.CochainDGCategory",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.CochainComplex",
+        "StacksFrontier.Algebra.DifferentialGraded.Sign",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.DGCategory",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.Homotopy",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.Shift",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.DGCategoryClosedMaps",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.DGCategoryComp",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.HomotopyCategory",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.DGCategoryHomotopyCategory",
+        "StacksFrontier.CategoryTheory.DifferentialGraded.EndomorphismAlgebra",
+        "StacksFrontier.CategoryTheory.DifferentialGraded.Representable",
+        "StacksFrontier.CategoryTheory.DifferentialGraded.RepresentableFunctor",
+        "StacksFrontier.CategoryTheory.DifferentialGraded.HomRepresentation",
+        "StacksFrontier.Algebra.DifferentialGraded.Endomorphism.Basic",
+        "StacksFrontier.Algebra.DifferentialGraded.Endomorphism.Bimodule",
+        "StacksFrontier.Algebra.DifferentialGraded.Endomorphism.BimoduleDefs",
+        "StacksFrontier.Algebra.DifferentialGraded.TensorProduct",
+        "StacksFrontier.Algebra.DifferentialGraded.Endomorphism.BimoduleTotalization",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.ComplexesHomotopySquare",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.BimoduleTensor",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.ShiftCancel",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.BimoduleTensorShift",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.HasShift",
+        "StacksFrontier.Algebra.DGA.HomotopyCategoryShift",
+        "StacksFrontier.Algebra.DGA.Cone",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.Admissible",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.Subquotient",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.AdmissibleCokernel",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.AdmissibleFactorization",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.ConnectingHom",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.DistinguishedTriangle",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.MappingConeAdmissible",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.MappingConeFunctorial",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.HomotopyRectification",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.MappingConeHomotopyEquivalence",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.MappingConeTriangle",
+        "StacksFrontier.Algebra.DGA.ConeTriangle",
+        "StacksFrontier.Algebra.DGA.ConeMap",
+        "StacksFrontier.Algebra.DGA.ConeRotate",
+        "StacksFrontier.Algebra.DGA.ConeShift",
+        "StacksFrontier.Algebra.DGA.Pretriangulated",
+        "StacksFrontier.Algebra.DGA.BimoduleTensorExact",
+        "StacksFrontier.Algebra.DifferentialGraded.Endomorphism.BimoduleTensorInclusion",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.RestrictionDGFunctor",
+        "StacksFrontier.Algebra.DifferentialGraded.Opposite",
+        "StacksFrontier.Algebra.DifferentialGraded.LeftModule",
+        "StacksFrontier.Algebra.DifferentialGraded.Endomorphism.LeftModule",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.Abelian",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.LongExactSequence",
+        "StacksFrontier.Algebra.DifferentialGraded.DerivedCategory.HomotopyCategoryShift",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.MappingConeRotation",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.Pretriangulated",
+        "StacksFrontier.Algebra.DifferentialGraded.DerivedCategory.Octahedron",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.Triangulated",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.QuasiIsomorphism",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.DerivedFunctorCriterion",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.HomTotal",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.InternalHom",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.InternalHomFunctor",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.DerivedHom",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.EvaluationAtOne",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.InternalHomPresentation",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.DerivedCategory",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.DerivedRestriction",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.DerivedTensor",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.Bijective",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.HomotopyCategoryLimits",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.OrthogonalAcyclic",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.HomotopyExtension",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.DirectSumHomotopy",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.AdmissibleCriterion",
+        "StacksFrontier.Algebra.DifferentialGraded.Basic",
+        "StacksFrontier.Algebra.DifferentialGraded.NativeCover.DirectSumOfShifts",
+        "StacksFrontier.Algebra.DifferentialGraded.NativeCover.SurjectiveCover",
+        "StacksFrontier.Algebra.DifferentialGraded.NativeCover.CocycleCover",
+        "StacksFrontier.Algebra.DifferentialGraded.NativeCover.Assembly",
+        "StacksFrontier.Algebra.DifferentialGraded.NativeCover",
+        "StacksFrontier.Algebra.DifferentialGraded.PropertyPResolution",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.PropertyP",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.RegularModuleHom",
+        "StacksFrontier.Algebra.DifferentialGraded.Module.LeftOrthogonalAcyclic"
+      ],
+      "seconds": 368,
+      "sha256": "05b97459d877b98664f332cc326d0cf3f1c9972ba43f6e3b8f31e1fe88e9ea54"
+    },
     "local-8968-8971": {
       "bytes": 883616,
       "modules": [
@@ -18130,9 +18400,353 @@
       "hash": "78eb0b55492e8f50331355953705ca64051561da1ff7e0ad470bc63a4f530c27",
       "tag": "proof-51185208925-1"
     },
+    "StacksFrontier.Algebra.DGA.Abelian": {
+      "hash": "e696405597617621ba5306ab7dbfed84d51e3a9b597c7bcd234d696472834cdf",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DGA.Abelian.AbelianComplete": {
+      "hash": "1fb692afea4a00543442f319bd33fe5789c680147c61d6576025ed1b0ebddbc2",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DGA.Abelian.Basic": {
+      "hash": "6fe72600306c3d497836e64a08ecd53fc67b3f59041338869c35e74c3578437e",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DGA.Abelian.KernelCokernel": {
+      "hash": "bb7526f03c8b0d620803f8d23e8ce9d14679adf662b82248ae045451649e5738",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DGA.Abelian.ProductCoproduct": {
+      "hash": "b2258746a3b9de9f1a9924ad7637f91245f140cd27f0b9cdacb03c50430edf87",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DGA.BimoduleTensorExact": {
+      "hash": "d6031941c4d2f8e3f6ae8870dfed4a5615eeff9efe68826bc5f58303ddc25b8a",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DGA.Cone": {
+      "hash": "3e2b8a1c7dbf24fdaa68f415fbe92aaebd2367754d0cb1aa2dd458023a4d2c8b",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DGA.ConeMap": {
+      "hash": "6d8b138e948c927c8b2baf91e0001632140c95428d398311361bd0bd2bd6b3cd",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DGA.ConeRotate": {
+      "hash": "71a05f490111846a54ffa9cd4084d59b4d6306b27c9e7a9c21c28098f78d6a82",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DGA.ConeShift": {
+      "hash": "826cdb5c42d0ca346dd045f8f9ac553014901dadde39e1a0ad67a356dc8f1d48",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DGA.ConeTriangle": {
+      "hash": "3558c070208042e62a64b04be99b72184dc5f168e96e16824edfb2d0ef506e46",
+      "tag": "local-13708-13835"
+    },
     "StacksFrontier.Algebra.DGA.DGCategory": {
       "hash": "7607edba59820a15c8d7e5cf892b5125c84fef479834ba254c8cd0e95d73a161",
       "tag": "proof-51185208925-1"
+    },
+    "StacksFrontier.Algebra.DGA.HomotopyCategoryShift": {
+      "hash": "3c1f0b6d16ee6b1c121e218967a6b4bd0930f297625e47810f72e8e61c425dc6",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DGA.Pretriangulated": {
+      "hash": "2ac7ec8ebee1966a2ed99b7489beb0a2571162e66aebdce98e218c536033d642",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Basic": {
+      "hash": "35563977b8dba4cfd61dc248ca3f68218e918126e5cc687b421bcac588cb0bbe",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.DerivedCategory.HomotopyCategoryShift": {
+      "hash": "f761ffefd8f5d0fde87f00f652529f0d7a8b9128a324ec6479128219e87ed9df",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.DerivedCategory.Octahedron": {
+      "hash": "4ec5450eaf42d5bccbf550e9eecbca6a83d7234a67989ee4ee5b30cb17560306",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Endomorphism.AlgebraHom": {
+      "hash": "c533ac34604691d86bd90c7659aacc5eee03d9f614558fbe28c93221cc494385",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Endomorphism.Basic": {
+      "hash": "8d61987acea52067bf229cdc1377237b5dccbbc5742e377b81019852d9e30fc7",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Endomorphism.Bimodule": {
+      "hash": "88c98534262f587a383c337387676e6b11c9a7c188c48ca826cf7d7b389b3ab2",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Endomorphism.BimoduleDefs": {
+      "hash": "738560043d4cb255843aeab5be16e6e15f547a68a0013333903f38efe18b1f5e",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Endomorphism.BimoduleTensorInclusion": {
+      "hash": "6a1bd6e58a7e818e4045e82fb0fa4d409225a2f944c64c22788bc553511261de",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Endomorphism.BimoduleTotalization": {
+      "hash": "faeaa38eb28b54885804fb3b4323d42dc8b54e8d5195a68c724cc9ae4f735ec4",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Endomorphism.CochainDGCategory": {
+      "hash": "16aad361680ff9ec8884f3c40cdfe56db90ba4e35a6abebe45a2293403bfe847",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Endomorphism.Defs": {
+      "hash": "f0c7338ee2a605500a1d8ac0b7f4b713f4baabe0a425b21edd5a6d19e80a56e8",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Endomorphism.LeftModule": {
+      "hash": "20a4da02ef2399143df997ddb74022759e049c470cbb23ca1021bfab60d43797",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.LeftModule": {
+      "hash": "ac6c021e65b207c6d26ce9e2bbece5048e3d0eff12de02d608449ccb7b675127",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.Abelian": {
+      "hash": "d825dd3a283c67e6bb8db650344ae0d4b1c15b7a762b7ce8662da1a3d4a5a4d0",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.Admissible": {
+      "hash": "28a0474c44247cf54ad879818a62f8dd83808aaffc75a01b3ae054210196d2a2",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.AdmissibleCokernel": {
+      "hash": "e97d061d007e63c1d73f9c11bca74e3d585ba50f721da131cdd9808428a47718",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.AdmissibleCriterion": {
+      "hash": "de0785f634fc1c3ec2e96e81a79871d8c8936899b90f053ff1b35519db38cb00",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.AdmissibleFactorization": {
+      "hash": "967ecfb92ec6b6084e99c96e8cd5ca10875d25fe20a23f0976eb628fc921d4e4",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.Bijective": {
+      "hash": "b45ae11599497fcf997689753a02f347bddd2da66b4ad1c4419153a23765bffc",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.BimoduleTensor": {
+      "hash": "e2dc7ac4249d23532a971589f4a0964e099f25c0c751b5846a263745a961bbfe",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.BimoduleTensorShift": {
+      "hash": "d0dc479afad6623f80199f9eb2fc324f5af50853b022f36be066917fe2d43857",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.CochainComplex": {
+      "hash": "8c73224ae4f4da535294d357017e75998b2f8ee083b3fd5e3d589fa1e1d29c83",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.ComplexesHomotopySquare": {
+      "hash": "7bc25ba19694f314278cacb2d3802b56405dc0f9748a261a05af3273b1a68e8a",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.ConnectingHom": {
+      "hash": "e4537c98f11f4f67eefc560b5f114fa01fb1dd0b6ec3bae5db057ccefd9b8a05",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.DGCategory": {
+      "hash": "0fd70ee6f9d62ab42ff9b80a36088edd8a5fb2df98fc4f9c9ccdd916efcb2ff2",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.DGCategoryClosedMaps": {
+      "hash": "5d040894a094a492c452fdb55492ccc40ec9285d8aed9883bf5a219ff3cff0fa",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.DGCategoryComp": {
+      "hash": "c7c4c4d48d0146496bb031ecc10079c364b3c24846e286d6501cebf517e0c332",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.DGCategoryHomotopyCategory": {
+      "hash": "d3511d085c18b9ee3c08d00257acff685711bb4e949bebaae2f6db8312d0d431",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.DerivedCategory": {
+      "hash": "8a8315258e1ae4ccad95ec943de7445cb6b7d9bf4920643dba4de293ab13c4bc",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.DerivedFunctorCriterion": {
+      "hash": "c100a17b75397b9873ef06527d722df74dcca8ab11d3780a53d9e97672a4f915",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.DerivedHom": {
+      "hash": "f1b508243f4fbcc9615536d05b4f4c871dbf247d5507055818c2b3e58f35243b",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.DerivedRestriction": {
+      "hash": "c227e7cc8b7e052e50ba36068784da0ca7d3912157f83f116d68a57897b265c5",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.DerivedTensor": {
+      "hash": "45fb37265fbdc6be0a7e9fab445d063dd5e80c3817983641ed8140f6047137ef",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.DirectSumHomotopy": {
+      "hash": "f68ce25ad76836ecbe3fbacf98df8e5bd1d1b3dd96338ef589434193945f88f9",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.DistinguishedTriangle": {
+      "hash": "eb6b27bfddc90c6adb8c0d821b59fe1a0ebd406299544c18b4e22cab158cf7ed",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.EvaluationAtOne": {
+      "hash": "b8d73835dfe823b07c0719547615c7dd65786293a461004c9e3a65cf318e2d56",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.HasShift": {
+      "hash": "1492b2d7dbe77503ad0c52a2b9900acb271add4c2747c9c8f6e1fa3edef8e3ad",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.HomTotal": {
+      "hash": "1e88cb70d027d004090854c82e57c64d33dfc5cfb16bc83ef1158eb5677ddf3d",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.Homotopy": {
+      "hash": "04a2947f39ad9c5d87c7c515b07e4de6fca131bf1604c616a2b5ab20be13f795",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.HomotopyCategory": {
+      "hash": "699ae8a8a94bfc4063195b91ca9e66ea5dcbe6c78f80cf0f1850c7eba40b930c",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.HomotopyCategoryLimits": {
+      "hash": "ae67b713b2010514ef8cf92287d404d0ea61f10869c60fb429689ddd687a79a7",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.HomotopyExtension": {
+      "hash": "d65c9bb4e8f80f46a18811c3d13baf7339b2a035f853b3f907a3d854dfba50ad",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.HomotopyRectification": {
+      "hash": "98c42f33faa80d25ab4c04ad8b7fa9b51db495d97ffc3addc83d75089295bfc3",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.InternalHom": {
+      "hash": "4c910cf981416a237a516af31eb0843af111f940ee2326fa26f2294f5949a24f",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.InternalHomFunctor": {
+      "hash": "5f05d81916674a08f8267e5a1cb3adc132165d03959043ce98ee0ee989c14dd8",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.InternalHomPresentation": {
+      "hash": "63e51dac5646aee767e87f22f6dcea46c76c55a462f6bc767bc67d90ce525639",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.LeftOrthogonalAcyclic": {
+      "hash": "06207e5ac90b73163838a6434b5ccc94b2cad52839313f6c45cdde519a311504",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.LongExactSequence": {
+      "hash": "af2a9a58770d3b425c7276b6e6bb2fcb058800daea9b8371362505695bd9692e",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.MappingConeAdmissible": {
+      "hash": "b1f0563372a4519614bc96cdcc6e7bf0a2d2446d2f56f9a8f5cd0179224d17b3",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.MappingConeFunctorial": {
+      "hash": "5b44caf30a8cefeb9d3255f4a9e1383573b86d13e1b520970df564daec189585",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.MappingConeHomotopyEquivalence": {
+      "hash": "4a25036441a9f80d04686170fff88ad897b1109bbac60697060328ecf0dc1fde",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.MappingConeRotation": {
+      "hash": "a6ff1d63b74227d7e3174456c68438747cd96d9b02e00cdea22f7fd9bf41adbc",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.MappingConeTriangle": {
+      "hash": "71bde2449dc3c62fff277c8a1f731ac0ab398b2cc21f67b1c8d51c217d667377",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.OrthogonalAcyclic": {
+      "hash": "304361cdb97f3e47b7ee72be1b5e4c79ed32993119a0f4ede86d76ca97daaf8b",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.Pretriangulated": {
+      "hash": "92d7a00e303187f88ee78751c1390cca27cda49950275efd8ee35fd5af8a0b42",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.PropertyP": {
+      "hash": "686017a9c93ea870e6cba9f7500f6f0fa7dfb9029fec6a463a1434772d499794",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.QuasiIsomorphism": {
+      "hash": "90909655f3c13c717128a231face9a7be16b315eceb299aef832d34865d1fc99",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.RegularModuleHom": {
+      "hash": "6faac2567fb1cb9acae5ff8103118cdb4033af28088ba8c29eee963afaed3495",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.Restriction": {
+      "hash": "9a0324233b3a381e49df6a568112202b4ab2d84b377bea59c6cdfa22ca19780d",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.RestrictionDGFunctor": {
+      "hash": "842cd5d66401dbe4ebc5faddc88565370353fb6564a975a25e6803f19e89cebc",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.Shift": {
+      "hash": "cd4f3ceeca76b0fcde485a7dea98464d84d6bdab88c64bb00cee6de5a5460d27",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.ShiftCancel": {
+      "hash": "42cf1f964021efc0f54a2047bafeb165f53cf64849d667d5b11ab52aa58b312b",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.Subquotient": {
+      "hash": "a0e3556be69e28e789bfa9fa592992a50f9ebc4e44f9d28b0a86632442ddbb66",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Module.Triangulated": {
+      "hash": "22cae804798d51a0aaacc3c017b9a4c9d5bf8c7f2cd6c7ae59ab629c7b4d4b03",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.NativeCover": {
+      "hash": "8cee019483e899f1c3ccbf268d9b541c272fbebf2a617013be4bad60219edc1c",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.NativeCover.Assembly": {
+      "hash": "0c21dc36fce199cd6782f2bd4736171daafb2938abb911934c26343fb1182304",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.NativeCover.CocycleCover": {
+      "hash": "8085c8f84b22f91de66d41c35fb5764e43303de1e664a8b30e14907937574c59",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.NativeCover.DirectSumOfShifts": {
+      "hash": "f617ccae45ee2ccfd53b521d38a47e4c13e37967e5e3e4db3b86d7c420c846f4",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.NativeCover.SurjectiveCover": {
+      "hash": "56173d42c3c52c8ac10b9a581482606f62e8a48da35a7065923f60ad2fc4bef6",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Opposite": {
+      "hash": "689bc5b9b01c05f9b2d29cdb5251b1ce674d9836ee5018a1b80bf1a1671aa456",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.PropertyPResolution": {
+      "hash": "d8a2d4d36b5b016067ff03485b49b06e2da4087e83d8ce516703d7154f062fe4",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.Sign": {
+      "hash": "0c8cc10467329f4bda34c1f43b681d310e2a9bcdcdf95df5eb06dce15446fdbd",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.DifferentialGraded.TensorProduct": {
+      "hash": "3c283caca8aa0803544615c54564de4bcaf3486012042cb366e449c4fda1f01b",
+      "tag": "local-13708-13835"
     },
     "StacksFrontier.Algebra.DirectSum.ExternalGrading": {
       "hash": "30d24624c53cb3345e219cca66d723e97081997b735c1a1dc2f936db07d3233e",
@@ -18786,6 +19400,10 @@
       "hash": "489e3cb10db8417b32eadf44f0be419e829f5231b0e8cf9640f29f6e417fb138",
       "tag": "proof-51156772821-1"
     },
+    "StacksFrontier.Algebra.Homology.Int12AsTotalComplex": {
+      "hash": "a9832e30b47c1c1603d5c5915dafac1f4ab6f05775b3540f772a9e7b00b15326",
+      "tag": "local-13708-13835"
+    },
     "StacksFrontier.Algebra.Homology.InternalHomComplex": {
       "hash": "741065e91d1c6d70fde9c4160c677f56eb43789fdff69f7d27809506182fbf26",
       "tag": "proof-51111649396-1"
@@ -19093,6 +19711,14 @@
     "StacksFrontier.Algebra.Homology.TriangleOfSESHomology": {
       "hash": "eaeda694c0f24872a5773a1b7095a39c6af68a56d6c234d3fc4e0fee8162f7e1",
       "tag": "proof-51090627750-1"
+    },
+    "StacksFrontier.Algebra.Homology.TricomplexHomology": {
+      "hash": "14209214270c0a1ddf0ea1658874abb86c5c065c9ad25ccaa8c2ef03bbd6c06c",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Algebra.Homology.TricomplexRotation": {
+      "hash": "909712e64133ea319d4426d560777b04bf7328b069db0043a14d20d8c6547797",
+      "tag": "local-13708-13835"
     },
     "StacksFrontier.Algebra.Homology.WeakSerreRightDerivedOfAcyclicComplex": {
       "hash": "c3b2c49f11f2dab3d91c042ce55da3eba418e293d7bd49ef70c9c22b5461be07",
@@ -54174,6 +54800,14 @@
       "hash": "a1061340319f1e9aebb3d94022bf70c7ed41504c1a2a173de363d89b6d416b8f",
       "tag": "proof-51170989866-1"
     },
+    "StacksFrontier.CategoryTheory.Adjunction.UniqueCompApp": {
+      "hash": "cd5df27359b01f6e7f3fb2a08927657e7ca9099c62b9ae0f53deeb5b4368493f",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.CategoryTheory.Adjunction.UniqueCompTranspose": {
+      "hash": "08026c8f29a1360e8322aa063e7c63a4022e0370a69f8b1bd7d16882c1f6332e",
+      "tag": "local-13580-13707"
+    },
     "StacksFrontier.CategoryTheory.Adjunction.UnitOfRightAdjointIsoId": {
       "hash": "d051be677741727e388dfb947f40229fc4f2bd8c9d08b6a143a79502be3c4646",
       "tag": "proof-51170989866-1"
@@ -54222,9 +54856,29 @@
       "hash": "86c19faa8743ced73d79c3415f793569238d8d37e39212e1c44d2883848524a0",
       "tag": "proof-51185208925-1"
     },
+    "StacksFrontier.CategoryTheory.DifferentialGraded.EndomorphismAlgebra": {
+      "hash": "e4023381e12477b7cc2458361d6e852b424a40f988fa4f485a442100919983c7",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.CategoryTheory.DifferentialGraded.HomRepresentation": {
+      "hash": "9e3fcf4f32ce26e418ffe622322e5eed2ab5dc063be02f28cb50238dc76335dd",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.CategoryTheory.DifferentialGraded.Representable": {
+      "hash": "60443fb4b30794c6c3670b9529358115575e3169c2a01b46ecf229f64729f074",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.CategoryTheory.DifferentialGraded.RepresentableFunctor": {
+      "hash": "1456ca614deddfd31102dd83b0e33b442dcf06258486cebc203cb07e6cc9ef79",
+      "tag": "local-13708-13835"
+    },
     "StacksFrontier.CategoryTheory.EqToHomAbsorption": {
       "hash": "400b3c2b06991670ed8dbed90261ecb60863282466b817db2ac11dda6f81bdda",
       "tag": "local-11788-11915"
+    },
+    "StacksFrontier.CategoryTheory.Equivalence.InverseMapTranspose": {
+      "hash": "4bcf96b1d40e7b280f3fe87301cb5dfa4460495cfd18183b443d4068fc949958",
+      "tag": "local-13580-13707"
     },
     "StacksFrontier.CategoryTheory.Equivalence.Pow": {
       "hash": "f28e3d39adcd54711452839fea3ffad6c0eae066eeee56d579be76d793ef5b66",
@@ -54829,6 +55483,10 @@
     "StacksFrontier.CategoryTheory.Localization.DerivingAdjoints": {
       "hash": "2d8d403fad1fe7352f3a09575d14f85604819bc1abc954faff54de812d1c2c86",
       "tag": "proof-51079706941-1"
+    },
+    "StacksFrontier.CategoryTheory.Localization.EquivalenceAdjunction": {
+      "hash": "fc16946e549aaedf74ff767a572796ce098afbbf23bd620714409202a132245f",
+      "tag": "local-13580-13707"
     },
     "StacksFrontier.CategoryTheory.Localization.LeftDerivedByResolutions": {
       "hash": "3f2158245ec675412f582775cbe89eb326db03f3b7993bf1614212bb9c6891bb",
@@ -59130,6 +59788,10 @@
       "hash": "a158264a29513a847314030d4dedf215ea5abd96ad9546f706f85bbcdc664bf9",
       "tag": "proof-51156772821-1"
     },
+    "StacksFrontier.Homology.ExtendScalars.Monoidal": {
+      "hash": "137b3e0cc4ab6b514d3562816d63edbd1c1a1de7ad21059cc8badf9845159306",
+      "tag": "local-13580-13707"
+    },
     "StacksFrontier.Homology.FilteredDerivedCategory.Basic": {
       "hash": "12654b633093accc65c1866d35bd442d17985a67167deef22e79f3672bf30b60",
       "tag": "proof-51170989866-1"
@@ -59162,9 +59824,17 @@
       "hash": "1f969c633739c2108220cbf9db63cc69946d3ac14d3d20bd139c79c88ebc37a8",
       "tag": "proof-51126821363-1"
     },
+    "StacksFrontier.Homology.HomComplex.DerivedAdjunctionHomMapTail": {
+      "hash": "4db96c4cf7004353262369fcd3f3c342c04e78402f430796c995f9028f77dbf0",
+      "tag": "local-13580-13707"
+    },
     "StacksFrontier.Homology.HomComplex.DerivedAdjunctionResolution": {
       "hash": "7c0c1e531ad189a1c309a7fbbc2eb587d5b9b7d1613b99269f7d9ff00467d168",
       "tag": "proof-51170989866-1"
+    },
+    "StacksFrontier.Homology.HomComplex.DerivedAdjunctionTensorPrefix": {
+      "hash": "3d5d8def9ab6339b749cc35399a766472eeb368e849a9ac0ca8ae6acb012b1bb",
+      "tag": "local-13580-13707"
     },
     "StacksFrontier.Homology.HomComplex.DerivedAdjunctionTransport": {
       "hash": "55032d0f4a682f0515e383d7ff1151408861d184b330987af058e3cfc09c0562",
@@ -59210,6 +59880,10 @@
       "hash": "bbffcbf391d7b7b2209416b127d5b288acee3778e745581b6980758ffa04fb03",
       "tag": "proof-51156772821-1"
     },
+    "StacksFrontier.Homology.HomComplex.Evaluation.UncurryTranspose": {
+      "hash": "c9dd1f32c921264f57288f377a65e0032127979e8c8073836eb498dec82a3022",
+      "tag": "local-13580-13707"
+    },
     "StacksFrontier.Homology.HomComplex.KoszulBraiding": {
       "hash": "850ece41b6ffa435a4c79d9334e044e52e8762beb46f6a71c6bc96eaf16a6c10",
       "tag": "proof-51090627750-1"
@@ -59254,6 +59928,82 @@
       "hash": "2ca1cb6bf54dcfb05fd3cd9115a4ef4e3d1f03999405697206ff965bcd34f764",
       "tag": "proof-51156772821-1"
     },
+    "StacksFrontier.Homology.HomComplex.RHom.BaseChangeLiftIso": {
+      "hash": "df70f652045fc2e3ea6c0a22646d5a96b270ebaee5f80d14fba1d851f132a86a",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.HomComplex.RHom.ChangeOfRingsModelIsoMonoidal": {
+      "hash": "d4e5f2951a17160685bf0d125b2ae7070b8fcdbf1cecdd2980ed54a98da602c7",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.HomComplex.RHom.ChangeOfRingsModelIsoMonoidalInverse": {
+      "hash": "f064c89d046b8e3af34d48c6646964c8e755e1a4976b040bcf5e282964f195f5",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.HomComplex.RHom.ChangeOfRingsModelIsoRestrictedEvaluation": {
+      "hash": "7375fc0b235fe7049ba808453bc63a085a32da76940facbce8a6fcc29116876a",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.HomComplex.RHom.ChangeOfRingsTensorHomTranspose": {
+      "hash": "a9e083960b993a88155607719ee4e4e8d0b922306eb2849ee36ec4bdc1c3b06b",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.HomComplex.RHom.ChangeOfRingsTensorSide": {
+      "hash": "22ec1b90e9c548f1803e2b9c5d9a4e5ceae5c853d5a3596b1e9fc9e0fdc213a1",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.HomComplex.RHom.ChangeOfRingsTransposeLocalization": {
+      "hash": "c6315df14cf597f4253f4654b3fcc52ac76a3de90e25885ea64462282fba3320",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.HomComplex.RHom.ChangeOfRingsTransposePin": {
+      "hash": "7eac6d7831a3f2e7c426cbbe3dbe97a55dfc58a9d44a6366c99c715c3bcfd6b4",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.HomComplex.RHom.RestrictScalarsLaxTensorAssoc": {
+      "hash": "51064c6fd8b8aeda4b97fa5233e540ab7e171f77ad060fe954100b46aff55922",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.HomComplex.RHom.RestrictScalarsLaxTensorFactored": {
+      "hash": "d9eeecac33a42148a385bd06462a47d62a56a0dae08a2d17421c46897761b113",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.HomComplex.RHom.RestrictScalarsLaxTensorHom": {
+      "hash": "4f745156d0a06ad940e26ec88debc4eaaf5d8d78481be26bc80e8b210e51922d",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.HomComplex.RHom.RestrictScalarsLaxTensorMate": {
+      "hash": "211f1b32ba822ef852541292b20657090d1f11b96eff988e195148057c27e2ff",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.HomComplex.RHom.RestrictScalarsLaxTensorResidue": {
+      "hash": "ed9e7fea03216e3e1f07fa86151467d00dd5572cfcf45913adc1ace86545d2f7",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.HomComplex.RHom.RestrictScalarsLaxTensorTranspose": {
+      "hash": "30545328e730715e58b2ad466e1c1b4622688e7f954f33be65a65268d988b7ae",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.HomComplex.RHom.ScalarRestrictionComponent": {
+      "hash": "987cc1a78cde3f2f41f334ac8739e9fb7a01cbf64bfa6a701db4f737a8fe6aa5",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.HomComplex.RHom.ScalarRestrictionTransport": {
+      "hash": "e4e8f9296e8bc9391b00b8e2868a827c63d535ec9737a949e572a982029c0919",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.HomComplex.RHom.ScalarRestrictionTransportPrefix": {
+      "hash": "8cae9eb4953bd233fcc9e1e899ab1a802b77cb04941153f6cc9922efcaf67e55",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.HomComplex.RHom.ScalarTransportReconciliation": {
+      "hash": "9050ec835a5392ed7ebf85dc075a5b3f6edd51d191e6d0fdb46a6208444e07ca",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.HomComplex.RingEquivTransport": {
+      "hash": "2af2517ac9a259180a1f66568b842e5caa63d29963385ad6d4456229eb4a5b68",
+      "tag": "local-13580-13707"
+    },
     "StacksFrontier.Homology.HomComplex.ShiftHom": {
       "hash": "9f876d87e37846844627495d86655c469c36ea27db9a81a57069f877201070b6",
       "tag": "proof-51156772821-1"
@@ -59261,6 +60011,10 @@
     "StacksFrontier.Homology.HomComplex.TensorHom": {
       "hash": "25f66c172ff14a43fd97621386dda5c5521c1c3bf3474b5072a3205e04ea9678",
       "tag": "proof-51126821363-1"
+    },
+    "StacksFrontier.Homology.HomComplex.TransportHomEquivValue": {
+      "hash": "303bd01b393b8abf7335e160662d45733e46a2aede05bf3e22da5379a425fce3",
+      "tag": "local-13580-13707"
     },
     "StacksFrontier.Homology.HomologyColimit": {
       "hash": "22fbe30351288b79bb646195df53a61ecd03cfdd3aa27374bb5df86471946ee3",
@@ -59514,6 +60268,26 @@
       "hash": "84450c7825afd4e6368d43ee52742f4602ddd26a5509c0893c574657a88ae3b3",
       "tag": "proof-51126821363-1"
     },
+    "StacksFrontier.Homology.Perfect.Duality": {
+      "hash": "0c7a9da5ccc768f57c2a52c22bfd5ec4b91702c297309e695103521f4a90038f",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.Perfect.Duality.Biduality": {
+      "hash": "19d48fc037ceadeddc62ad020e90bb21ef67160906e67697fac096340cbd32bb",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.Perfect.Duality.DerivedDual": {
+      "hash": "a7beea51e749ec56fe1caf9a6a47e2d1d2fc708e372c6361f7d8999be8af81f6",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.Perfect.Duality.TensorHom": {
+      "hash": "b4b99dd568d8331be511b451e1d47cf7ea6aaf0735dbac9e38e8d4f935db6dbd",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.Perfect.Duality.TensorProductTorAmplitude": {
+      "hash": "27ea35e935886f23bf0d640d413109412a9819926b9c433fa32a351a911912e8",
+      "tag": "local-13580-13707"
+    },
     "StacksFrontier.Homology.Perfect.FibreCriterion": {
       "hash": "126826db4baa951285a99125367bb000acadad7a209fb4a722c1a45e2ed78b8f",
       "tag": "proof-51145531258-1"
@@ -59601,6 +60375,10 @@
     "StacksFrontier.Homology.Perfect.SingleDegreeFibre": {
       "hash": "1845f333f3707427c75b704a6043cbed55bf2c9ed5cd8e2690574e06fcb69e62",
       "tag": "local-11148-11275"
+    },
+    "StacksFrontier.Homology.Perfect.SystemDuality": {
+      "hash": "450af3cf02aab1a9cebbf1007b3ca9649a44ea5e02dc584aa0eaaf547712890b",
+      "tag": "local-13580-13707"
     },
     "StacksFrontier.Homology.ProductTotalComplex": {
       "hash": "5792284c2eef65c91b2cca4393c28421c496aa1aecbdaa154ed6c073ff52bc22",
@@ -59705,6 +60483,10 @@
     "StacksFrontier.Homology.PseudoCoherent.RelativelyPerfect": {
       "hash": "f001fac2278d2392b54e5f502503c800bf91f196501993f57727149f970f0303",
       "tag": "proof-51126821363-1"
+    },
+    "StacksFrontier.Homology.PseudoCoherent.Tensor": {
+      "hash": "b2b3e00ee39ec30c15caadfdb638dac13f4beb9dbcb53750934b3e5dc3b7da00",
+      "tag": "local-13708-13835"
     },
     "StacksFrontier.Homology.PseudoCoherent.Triangle": {
       "hash": "692ffb02f9b3f83168821d413d3955a3ec6594b52b2a4f45375ef9f5a9000e83",
@@ -59870,6 +60652,10 @@
       "hash": "c6462a4aa2f567da4fc54a6da3a565e195c7c759e4432c321def63bcb1fbdf53",
       "tag": "proof-51156772821-1"
     },
+    "StacksFrontier.Homology.Tor.BaseChangeExtendScalarsLift": {
+      "hash": "788ba9c9c7e332fce9e28f734f917690092e121939ceb873d71aee54d10849d6",
+      "tag": "local-13580-13707"
+    },
     "StacksFrontier.Homology.Tor.BaseChangeIndependence.ComparisonComplexEquations": {
       "hash": "adb5d985e3e93d994de007c20873f8638c93c5213a696f5ab2e1d5a0f97bf25a",
       "tag": "local-13452-13579"
@@ -59881,6 +60667,18 @@
     "StacksFrontier.Homology.Tor.BaseChangeTensorIso": {
       "hash": "5acd429fc2b9f8b73b44dec121614a0b85d4fab13b1188afbe346cdb03c31780",
       "tag": "proof-51156772821-1"
+    },
+    "StacksFrontier.Homology.Tor.BaseChangeTensorMonoidalIso": {
+      "hash": "e47fc1a402bfbec04eeca1112465609d30cd9bbb69cf7b2110f539ea829a0d35",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.Tor.BaseChangeTensorMonoidalTransport": {
+      "hash": "55975f1359c15c0e739bcf50bfdaaf77eba54fbb7e663fc6593370a04d6f868f",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.Homology.Tor.BaseChangeTensorScalarLift": {
+      "hash": "6364608dc8e88a4a22cc8ec0fbd9f76e9a6cbb2b5d6febf26929d87e0d55af6e",
+      "tag": "local-13580-13707"
     },
     "StacksFrontier.Homology.Tor.ChangeOfRingsSpectralSequence": {
       "hash": "e603ebd8a637ccbc97b1569ea4ce23ab1bca909e10561a915e1e9747053bb588",
@@ -59922,6 +60720,10 @@
       "hash": "36b7bff3399367b6b09b7fcd3a0254e365675dfd640fc485f0ca9a9758ca48e3",
       "tag": "local-13452-13579"
     },
+    "StacksFrontier.Homology.Tor.DerivedChangeOfRingsResolution": {
+      "hash": "c5e23b756de0f6c14fc6f50700489d05bc1ce4015ae4466db8721a9643d1345f",
+      "tag": "local-13580-13707"
+    },
     "StacksFrontier.Homology.Tor.DerivedExtensionScalars": {
       "hash": "bb3ce88219da82435cb34643d0794f447b1804fa366d40ee3d1f3edd2f4a2740",
       "tag": "proof-51126821363-1"
@@ -59929,6 +60731,10 @@
     "StacksFrontier.Homology.Tor.DerivedExtensionScalarsComp": {
       "hash": "647f6d3eb0e685f273b4e764c815652531c0ae681c621437af10f20f29b25b92",
       "tag": "local-10892-11019"
+    },
+    "StacksFrontier.Homology.Tor.DerivedExtensionScalarsModelComp": {
+      "hash": "5109ee71aa5e5d4f2eab51f01d88c2a5fbae3cb91d142115fb199e68f4d6949e",
+      "tag": "local-13580-13707"
     },
     "StacksFrontier.Homology.Tor.DerivedExtensionScalarsRestrictComp": {
       "hash": "da462c532c1dfe925c616b42dfddcaddcbeb5a24abd5e607548eaa79450e3525",
@@ -59965,6 +60771,14 @@
     "StacksFrontier.Homology.Tor.DerivedTensorFunctorLargeUniverse": {
       "hash": "efc811aed87b45e46db94da7d385f0dd73824dd77c3f8ac0ffb1925059053757",
       "tag": "proof-51145531258-1"
+    },
+    "StacksFrontier.Homology.Tor.DerivedTensorFunctoriality": {
+      "hash": "146d788575e1da9d5c3ef4c3bbc330bea43c5029283d32315459e32595d76288",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.Homology.Tor.DerivedTensorInvertibleScalar": {
+      "hash": "c6fed5eb31e7c1c8d0445adfec222d911e323c290ad9672665a6d5bf7638039f",
+      "tag": "local-13580-13707"
     },
     "StacksFrontier.Homology.Tor.DerivedTensorLargeUniverse": {
       "hash": "f605db3782fce09b603671ad7f8c2bbcedce9027847259783212042acbb6203f",
@@ -61578,6 +62392,22 @@
       "hash": "4e549919aabcc46cd928a2caaa1ca3e544dfed3d043d0f0a1cb040edd6af3c68",
       "tag": "local-13452-13579"
     },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.AlgebraActionTensorComparison": {
+      "hash": "10aacfd76c2c6aa4bb621cd1eac7aab331e075c1a08585ef800b49147ce284df",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.AlgebraBaseChangeResolution": {
+      "hash": "43a5efaf93d73f39eb3b15489e7be850dd50c813411ff1ad5edfc9312404bec8",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.AlgebraIsoComputation": {
+      "hash": "36d3ecd581c49e03bb02173ae8452c82580f8d0bd6d3f6a8628d5a7e41c9f246",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.BaseChangeSquareModels": {
+      "hash": "afbce9663d1b1e8d3b35b6dc2746c4b4e8d766b70fee45a15997ca88f08f2012",
+      "tag": "local-13580-13707"
+    },
     "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.BridgeA.Basic": {
       "hash": "3de305f9ab1c1bd1a785994566af457661b14577b83b44cdd2d058e897bd8b59",
       "tag": "local-13452-13579"
@@ -61590,13 +62420,77 @@
       "hash": "5787d4c4fb66107ffdb37ef27bd18f19283e6f8c5b17952972ad179d6d81fae4",
       "tag": "local-13452-13579"
     },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.BridgeComponent": {
+      "hash": "35ff3300ab0c87e4eabc4b4200931abb5c732908c567d6322f78fb6116e19f57",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ComparisonMate": {
+      "hash": "45e85acdf9582feee9c828b112c216242af877f1b4412104919f0eb056c42d8c",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ComparisonMateDualizing": {
+      "hash": "bfc8d74daf539898d2a4c215d0dfd4bb5f135a693bd22562802a5c8b45fd3415",
+      "tag": "local-13580-13707"
+    },
     "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ComparisonSquare": {
       "hash": "ad855cb1a02260ea599350fa7ec86f0a3c94ca3088cf17e730671ab8a3ed0c53",
       "tag": "local-13452-13579"
     },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ComparisonSquareOfProjection": {
+      "hash": "1b2b92b0bbffbdc69c6900642e57bc5de070c5a5bc742f3a28f5cfcd5c321937",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ExtensionModelIsoComponent": {
+      "hash": "6c137c656d40510c08087df678ba4c61c24a29e4c8e03f59b625e4d743122a12",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ExtensionSquareMate": {
+      "hash": "5924b88523f3263e44d76ba1de39142535814eb2bd4db338f2426cb800efa57d",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ExtensionSquareMateDerived": {
+      "hash": "5e2d20255df1ae1cb72a4b46b28485d9253da56b4168a63bda09118101d20325",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ExtensionSquareMateUnit": {
+      "hash": "0fc7fb2ad2fe0bc21a41d403afcd4e19e15321e9a9afc10fb8cc54a2368fd320",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ExtensionSquareMateUnitSquare": {
+      "hash": "7c040e93e6ddf6a2acdd95d46cd48d3a9679af93bc7380a787aed6fd42277118",
+      "tag": "local-13580-13707"
+    },
     "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.FiniteTorDimension": {
       "hash": "28a483793d20988b6dcd22214d2941031eced2d6952a18e1e67de971f7fb5ba9",
       "tag": "local-13452-13579"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.HomRestrictScalarsComponent": {
+      "hash": "f2e619e1a0b05e6b484fe97d1d9ce1e4befec09683fbc9513a0f9e92a45385db",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.HomRestrictScalarsTransportClass": {
+      "hash": "2f8dd3fd2bb725c092226b3e757a7786b6f61efc8dd035184a78449a64013cc1",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.HomRestrictScalarsTranspose": {
+      "hash": "177873f8ca0d5a024bc6a1a0f982965a6eca457cda54fc7dd52501554f34d512",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.HomRestrictScalarsTransposeCollapse": {
+      "hash": "070757b3927f32c72b9bbc3fca0a4eb0a8930a97e3ac8b4df2e577e57bfa0bfb",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.HomRestrictScalarsTransposeModel": {
+      "hash": "dfd9b8de5e8891ac8a67625256b70bd79e769d4f5a98f337abcc92e4656e9875",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.HomRestrictScalarsTransposeSplit": {
+      "hash": "da7a8701fe709dbceb4b2458b0ea044abba62184254a6e43dad609966cf767a0",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.KFlatKInjectiveJoin": {
+      "hash": "bc08712978ddecab0d06bf884d75d294e4b7f4c1a41701271fbee82c3a352201",
+      "tag": "local-13580-13707"
     },
     "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.MateReduction": {
       "hash": "b8e69d35e85e3b5367c6e565af3329f4e98114dacf0d671ef80409d701c3489e",
@@ -61614,9 +62508,193 @@
       "hash": "1068d8bcd12a57c8dba822bdfd6d60812ea64de1fec91f3ef6f32a2b727f6dfb",
       "tag": "local-13452-13579"
     },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ResolvedProjectionFormula": {
+      "hash": "c23e7a33e4d70db43edaf066cc148641eaf12367c2ac805d20ba230b2a212d15",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.RestrictScalarsDerivedLax": {
+      "hash": "acb9bc90b754690f2db91c6b9f894e51a745477e5a3b18e97055636d2b6ef023",
+      "tag": "local-13580-13707"
+    },
     "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.RestrictionIsoComputation": {
       "hash": "7ee9d1944f9fb0bd3d3668f6bbea8d7a94de5d89bc579ceeb8474c07242eceb0",
       "tag": "local-13452-13579"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ScalarLiftExtendComparison": {
+      "hash": "ad057bb0a084d1ba23a4308b7490df146c2903c59537798e9a221849ca213c39",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ScalarLiftExtendComparisonValue": {
+      "hash": "e1bc890a8bf15a5f79d01ddf2bdaf5b276a080aa787d14cb1c7012dd1c8a634f",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ScalarLiftUnitChain": {
+      "hash": "5e3f3a0cac6324c65e9425be59fdf5f08ad207a4418788d8f3c3a875af82d1e3",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeBridge": {
+      "hash": "2cf334a5da2b12631df601d06b075ee017efaf34adb2af25c5fb3c7d6f3df5b1",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeCanonicalValue": {
+      "hash": "d70e6c41290de53bc35769f2000d80f34f7eb0aa8f5066060f586efffd74d43e",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeIdentification": {
+      "hash": "d12b836bcf51f3319a126ca7e253bd00f07ef1a176b62c4085fa0a5184b0b7fc",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeKeystoneChainLevel": {
+      "hash": "aa68af92f972964c610bf538a6a75e511ee491a5d83b32fd74c86cfcbf0d714f",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeMateInverse": {
+      "hash": "4455bac6fc2eb264b30a96bb9693af7d808a0e4eb074012fae7984eadebd34b3",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeMonoidalChainLevel": {
+      "hash": "3d60a1b0f240a2d50d3ef71e3f53017d6f9c4d63f4ce70290aa9bfe7770cde49",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeMorEqLax": {
+      "hash": "95b4e13d59de23d35a37692d3c4c4a896e4a33759d0c9beeebb827e28befdc98",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeMorEqLax.LaxIdentification": {
+      "hash": "75bd32a0973cc467a713f9ac3c06392026531f492b530320e4c74dcb611e9331",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeMorEqLax.ScalarLiftComparisons": {
+      "hash": "4d1f6bed7afc5b2172b448b985eefe1a2f3548df2daf2dbbdfbab3f15185095f",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangePrefixChainMap": {
+      "hash": "4217d5a8f72c797ff11cce779cf99f4c6b5875c87f9343ee40eb38b8866bfdf7",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangePrefixExists": {
+      "hash": "f6b5ea8e9d26832fce8ea610446b82933518221c9b3caadddbbb1c81a3283f23",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeScalarLift": {
+      "hash": "02d0ff5e02a48d11b99af92b561cf066288060d8da557cbaf50f177d01e5de48",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeScalarLiftEvaluation": {
+      "hash": "6e310a0423c50dac0bd329f1eb05976432b7f76d17cf919fc31e435a17538e25",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeScalarLiftEvaluationPresentation": {
+      "hash": "904e0292969e01296927156b8f1359d1060532cc1880203f59ff94bd9f18b56c",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeScalarLiftTranspose": {
+      "hash": "0987adb3041ee0c693eccace74a31f18797deebf0bc27a3ecf01cfed8699e72c",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeStrong": {
+      "hash": "b7ee627fed384062e82f56f2201a76aa3d5384c9a9f4369eb684e06496e28dbb",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeTensorTranspose": {
+      "hash": "13ac9f41aa62f9f92fc84e0a21d72f9a3261a06f0cc1bcd793935950944b4184",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeTransposeCovariantSlot": {
+      "hash": "929553b7df6c0421d517ff0c10f17ed34862825789a193774763b945dce659e7",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeTransposeKFlat": {
+      "hash": "243f23ce62340889b682ccf8aa93e546ebcdf409156650909ba25b6eb27f07f5",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeTransposedTensorSide": {
+      "hash": "f04221eb373ff7847f58c1bc7209a3fa99482cf0446737bdad6f4b00ed073072",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeUnitChainPrefix": {
+      "hash": "66d04286bdc35528a714c372c57ab09624d0e45902e08ab6c380d3b58fb9e4c0",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeUnitChainValue": {
+      "hash": "fab9c1b912935ea9946c17b549e9398144357061d2895eb9fcdaaee9de47b914",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeValuedPrefix": {
+      "hash": "d98ed6c8406e0942d689011828d09d4c8020efa10c1c295a9de15f6e6c617126",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeValuedPrefixExplicit": {
+      "hash": "40ba6b238e364610ef7357fd7b9f5eacc9d963089d19e8ce6e42d55ea0429247",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBaseChangeValuedPrefixTransported": {
+      "hash": "740fccc23e4824010524b6c28f482fb1f44c913cacc60e8cab449879abfbce4a",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBifunctorIso": {
+      "hash": "e58cf33ca29abdedc184d7c310b31948547667496ee5533fd17b19aad0b37095",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorBifunctorIsoGeneral": {
+      "hash": "033ebb5a5453c3df15fd963793cb3dc2aceeb5910a37c482b9a75b634ee1a34f",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorComparisonChainIdentity": {
+      "hash": "b820d95dbbb287dfa3323297fc86b2a7032461793d033f91c88f06f41590e5df",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorComparisonChainIdentityBaseChange": {
+      "hash": "6b6d6efc428924953def37f8f0ce17d2a4b5c98ee66e12a921400a21eaa42ad9",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorComparisonChainIdentityGlue": {
+      "hash": "145fa57134cbfcc84792b49771d2689788fac03419972716892c5cbf8335a4fc",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorComparisonChainIdentityPieces": {
+      "hash": "2ced4b57dd77fecc604a58716b7890c5defb2ca1ceff2a8fa4aafc15ff6b0e8e",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorComparisonChainIdentitySwap": {
+      "hash": "a25c11d74e2ebeb93e3a26854447169a577576a3ac468f28e2dcf97d205729e4",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorComparisonChainIdentityVanishing": {
+      "hash": "5b6d44e5b5de94985ad42d16900d1e6d4d95985197070f7fb5e6be6a3e7e55b8",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorComparisonFactors": {
+      "hash": "86a56461ef97405aa704e23e75895fb1b8ff2a9005975b11d15df982842e3c13",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorComparisonReduction": {
+      "hash": "13da5db1fa1b7958ed7b687d6c046cee83b83bddf400021b29d3f1dcf0039a7d",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorComparisonResolved": {
+      "hash": "1fc80b5eecd600f9946c38b2af389c6753cf39c1dbb99cdb69669fbb25591f93",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorCovariantKFlatLift": {
+      "hash": "2c2421e74c185feee1e57e4797fd04058506485f964eef3f3bdcef773a3ef492",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorCovariantKFlatLiftCollapse": {
+      "hash": "2cf112bb2dbb7edbf84efb8540dad50d289684a708fda5f059fc77e74fd52cfe",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorCovariantKFlatLiftInverse": {
+      "hash": "f1c0b54b3e347a148ce68bf5be0254cac5e1f08e603a0756c205f900edfb607e",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorHomTransposeScalarLift": {
+      "hash": "fe323f03480806ca6569b102a9182c8e2a94b2909240a7ae83bc8d812b83b9f8",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorHomTransposeScalarLiftEvaluation": {
+      "hash": "1464eb602dd24c535d03431d2dc006a2ab94c9d5292f5bea2677fe9b9ab46869",
+      "tag": "local-13580-13707"
     },
     "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorMate": {
       "hash": "0c5a1fabddb7fffc3b7d1a1ae8ad0912df0872b9e1ad417adadb9fd986076ab6",
@@ -61625,6 +62703,30 @@
     "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorMateFormula": {
       "hash": "82ba416068258594d99a96a540b16b6c9ff7b215177e02f7dd4e75e9f94d6941",
       "tag": "local-13452-13579"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorMateUnit": {
+      "hash": "40146db7c02508b18d01a8769e809d0d381297841dcd41458db6d664e8a3f2e5",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorUnitSideTranspose": {
+      "hash": "6faa9a68920d2c6d3e8ccd781241d43df08957f7ae986af8078e191603bbf1af",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TransportedMonoidalTailPosition": {
+      "hash": "ad253550a0313d5b96039f09ab91dc9dfcf2f895cd0e4924a58fc9a525118d79",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TransportedMonoidalUnitChain": {
+      "hash": "c4755d172564d9d950c1fd4a4ca1e78a936b147951d35fd28f87d18822d6cec8",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.UnitBridgeTranspose": {
+      "hash": "7e8d169a743dc64574e7d481dae05195c012c7c221a0b05822e45dbadabd11a0",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.UnitTensorKFlatValue": {
+      "hash": "17f07e1160b197d9ac8fabe6c965d8eba086d6ca4d2387e55d4e07779c2b97dd",
+      "tag": "local-13580-13707"
     },
     "StacksFrontier.RingTheory.Dualizing.Biduality": {
       "hash": "3f6f28e87e05e92f2a12e91652380e35bfcd1a2b680fc6c28e83bc959f0c08f1",
@@ -61658,6 +62760,10 @@
       "hash": "bba59d59210369713a8113b1f30e836fe387da671bed37b301e1ccc35ffd52a1",
       "tag": "local-13452-13579"
     },
+    "StacksFrontier.RingTheory.Dualizing.Depth": {
+      "hash": "d9a478a7fb7f40f7e4aafbe6a5cffeca4e9d4952fb9e5975663918f8bd26432d",
+      "tag": "local-13708-13835"
+    },
     "StacksFrontier.RingTheory.Dualizing.DepthLemmas.Ext": {
       "hash": "9f70036f02ef51d77635950b6626c6251e66a56f11063da0c904d7b3139f1b78",
       "tag": "proof-51079706941-1"
@@ -61674,9 +62780,29 @@
       "hash": "9ec6a021e85a1d351287a58867fca24dcb3e46372aefc8ad8f01a329325619f2",
       "tag": "proof-51156772821-1"
     },
+    "StacksFrontier.RingTheory.Dualizing.DerivedHomBaseChange.DiagonalLargeUniverse": {
+      "hash": "cbf59a88672619dfb45a8edfe68dbeb2610a18cec06d797b1596adbf945a4304",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.DerivedHomBaseChange.ModelCriterion": {
+      "hash": "e41ba13594391f76c373ddd21b4580a911c53dae145712fa568d0e1064109470",
+      "tag": "local-13580-13707"
+    },
     "StacksFrontier.RingTheory.Dualizing.DerivedHomDuality.Duality": {
       "hash": "a1132be0cc6c5cea6421ff727591b5a8ecbe4e12cbf49798cb042359ba1a3312",
       "tag": "proof-51156772821-1"
+    },
+    "StacksFrontier.RingTheory.Dualizing.DerivedHomDuality.ExtComparison": {
+      "hash": "aef254d9275c0b70b21b606749863380c4c98cb135d01bb5d4c042e0b0dd8e47",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.DerivedHomDuality.HomShift.CochainShift": {
+      "hash": "6053566f699c42827e56cd3af7984ee55e1dcace516544bb5d35ac18f07f4a63",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.DerivedHomDuality.HomShift.DerivedShift": {
+      "hash": "261685b8e340806356d7f6d0d004d72895b966c2c53c925d0ce1e1715786cb8c",
+      "tag": "local-13708-13835"
     },
     "StacksFrontier.RingTheory.Dualizing.DerivedHomDuality.Homothety": {
       "hash": "3288dfe5b041c0f6dbe3e3373b48e5bc7371bdd643d98060322f3031c811e43b",
@@ -61698,9 +62824,21 @@
       "hash": "84678dd080e4a31dea57194b9389965d423257d078446befbb27b597d7c92a0a",
       "tag": "proof-51156772821-1"
     },
+    "StacksFrontier.RingTheory.Dualizing.DerivedHomothety.CoextensionDuality": {
+      "hash": "408e5c710c60589d1d93b44dfd082452b669bc7e283aef45b684f634b9c1d57d",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.DerivedHomothety.CoextensionHomothety": {
+      "hash": "a04bc2311a1f13047fab81aff507ae2cea09541b4ded7883d306b187df4f4030",
+      "tag": "local-13708-13835"
+    },
     "StacksFrontier.RingTheory.Dualizing.DerivedHomothety.DerivedCoextensionIsDualizing": {
       "hash": "cded9c4de27e084b668bc7ec07c34c75f140de8fe31881f70e28376dcc05f064",
       "tag": "proof-51156772821-1"
+    },
+    "StacksFrontier.RingTheory.Dualizing.DerivedHomothety.DiagonalModelHom": {
+      "hash": "bd57457d8b46b62d0c69786053b729c2df897de17d91870917ed7c01a486f40c",
+      "tag": "local-13708-13835"
     },
     "StacksFrontier.RingTheory.Dualizing.DerivedHomothety.Equivariance": {
       "hash": "9bcdff2b5e61fdfee8b9bbb59d6d1c33bc068a8f76a25e3e5f75727659737827",
@@ -61742,6 +62880,10 @@
       "hash": "dce4ab894cc8c5c9af93e869fcbcf553661b69b05031172213c963ac9000d9f8",
       "tag": "local-13452-13579"
     },
+    "StacksFrontier.RingTheory.Dualizing.DualizingComplexes.FieldExtensionBaseChange": {
+      "hash": "3de2c763dde66efa327cdaa2436b8959a424de373714c230c771099aa69a33e6",
+      "tag": "local-13580-13707"
+    },
     "StacksFrontier.RingTheory.Dualizing.DualizingComplexes.MvPolynomialBaseChange": {
       "hash": "1053dca6626d7f4e49234e2e40ae0a29282713c0e81a6b266b30e84bf61daa94",
       "tag": "proof-51156772821-1"
@@ -61765,6 +62907,10 @@
     "StacksFrontier.RingTheory.Dualizing.DualizingComplexes.PolynomialBaseChange.IsDualizingComplex": {
       "hash": "3b357d9e5f846c2d4c1166241f2253eb6b14211bb49e600b19bcefb9b5397627",
       "tag": "proof-51156772821-1"
+    },
+    "StacksFrontier.RingTheory.Dualizing.DualizingComplexes.SyntomicBaseChange": {
+      "hash": "ba0b3405f0225dd3f05383034942ea129239b7088d0eb8dad5215b077b528263",
+      "tag": "local-13708-13835"
     },
     "StacksFrontier.RingTheory.Dualizing.DualizingDerivedHom": {
       "hash": "ff834b87292cc1caa2f5855117a40f19707c423af011855c7fb8ca805f9296d5",
@@ -61794,9 +62940,17 @@
       "hash": "28ed9284605efb39db93a7880baf2bf097fa329ab8ca142555b4f756088fba87",
       "tag": "proof-51156772821-1"
     },
+    "StacksFrontier.RingTheory.Dualizing.GorensteinCriteria": {
+      "hash": "f467f9c1fe011be600277652b6714e3f7e406b61388a86de657e2e29c5650b27",
+      "tag": "local-13708-13835"
+    },
     "StacksFrontier.RingTheory.Dualizing.GorensteinRingDualizing": {
       "hash": "b6f855d2ad8f8e4af4ae052280d625b084af309a2254aa6e9d4b44fadb6cd9eb",
       "tag": "local-13452-13579"
+    },
+    "StacksFrontier.RingTheory.Dualizing.InvertibleTransport": {
+      "hash": "2718139a1d6d79aa318561a687312235b3ec553a2c175650c82a68f67162b058",
+      "tag": "local-13580-13707"
     },
     "StacksFrontier.RingTheory.Dualizing.LocalCohomology.Basic": {
       "hash": "d48463869b93e3018df607c21c493a9071d78736fa1c03870863e92f9ee82dca",
@@ -61826,6 +62980,10 @@
       "hash": "c16a4dd4b99192fe9494388b8d6d9974d5ad7f012649c05b030f369ebf7242a1",
       "tag": "local-13452-13579"
     },
+    "StacksFrontier.RingTheory.Dualizing.LocalizedExt": {
+      "hash": "815a846bd5f7f8be81797ed3c6ea2b1ff4ef46e86259a59942f4636dae30e586",
+      "tag": "local-13708-13835"
+    },
     "StacksFrontier.RingTheory.Dualizing.LocallyShiftedSingle": {
       "hash": "8739fbc64fbd7377e44370594e3c59d3f3b2b835806847823e286b012295be5c",
       "tag": "local-13452-13579"
@@ -61854,6 +63012,10 @@
       "hash": "8df35bc2efc6230c09b526f46ccb80f6c08f646ddb06a1bdeab140f910af1edc",
       "tag": "proof-51126821363-1"
     },
+    "StacksFrontier.RingTheory.Dualizing.Relative": {
+      "hash": "baf8e4b8414abf3d120b86d44a47aa3e390d4e3224a1dd1b66dc5e3704f3f767",
+      "tag": "local-13708-13835"
+    },
     "StacksFrontier.RingTheory.Dualizing.ResidueFieldShift": {
       "hash": "5438f85df9628e54e6c9c550e338929a00e5a1c45fc9dd5e37f027fc285c87d5",
       "tag": "proof-51156772821-1"
@@ -61870,6 +63032,18 @@
       "hash": "1f20f066d285083e3ddc0c855bf1af0b28ac65a7697fc4700911da4051bf01fd",
       "tag": "local-13452-13579"
     },
+    "StacksFrontier.RingTheory.Dualizing.TrivialDuality.BaseChangeIsomorphism": {
+      "hash": "d195eaba29277e7727b89aae0f73c5be361892487cb6d2091d5b797b9d58acb4",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.TrivialDualityInvertibleKernel": {
+      "hash": "a91f58e3fea1bac12970a6f5af086d2a55a1aadd1791b1b2202b8448797ac57b",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.TrivialDualityKFlat": {
+      "hash": "689dfa40b5fa328fceca14b6974e10d555d815eb3566482551513c305f0e3423",
+      "tag": "local-13708-13835"
+    },
     "StacksFrontier.RingTheory.Dualizing.TrivialDualityRing.Basic": {
       "hash": "1a62fb9317239e6aad2e5044f8fd3e055759b543b63c6aa3387fbbd8a8e6196d",
       "tag": "proof-51156772821-1"
@@ -61878,6 +63052,26 @@
       "hash": "377e9b5ee34bed1cbddbb87cd4242515c7f7a4b21e1850afe3e4a92d5ecbb55c",
       "tag": "proof-51156772821-1"
     },
+    "StacksFrontier.RingTheory.Dualizing.UbiquityDualizingComplexes.FlatBaseChange": {
+      "hash": "fb4c0d219dbb2fe7ab98009b78e9e1879a4a30503751f6d877bc5b9f306bac11",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UbiquityDualizingComplexes.SingleComplexHomology": {
+      "hash": "2cff2f05b1e5a4600a48c0300e075943a8f2f567155a4bee989bf0fdb647493b",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.Bounded": {
+      "hash": "a1799d8ef813993e2796650340e71f0981f05bca09f760eb2287db078c3e715d",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.Composition": {
+      "hash": "0372fe87ccb943a75c209a6a0a7709c1a11042c22b19eaf7ccccf6fb893dba4a",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.CompositionGeneral": {
+      "hash": "faaf38cc6f5ca205a896776d5d66df7c4192c1eb845fcac8cdab8ef1261d5c9c",
+      "tag": "local-13708-13835"
+    },
     "StacksFrontier.RingTheory.Dualizing.UpperShriek.Defs": {
       "hash": "555e802a4bdb0676ea0d3f807d4d6adb8d5dd67464a379d16c03f8c2c5914494",
       "tag": "proof-51156772821-1"
@@ -61885,6 +63079,106 @@
     "StacksFrontier.RingTheory.Dualizing.UpperShriek.Dualizing": {
       "hash": "43f31b7d55e95edbd0c8e8bca989f6f87f5f78362777bba63841f57a860a90a1",
       "tag": "proof-51156772821-1"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.FibreDimensionBound": {
+      "hash": "64dd5855998aff58fde9dddf6bf2b4ccaadf1be54b3fea6bf51005e202d77712",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.FibreDimensionBoundUpper": {
+      "hash": "e289420885415873ddb166c394b2ab69982fb5a59cc4633b2e970d4a2ba1b45a",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.FibreDimensionVariableCount": {
+      "hash": "d679a2d50794dd6643ed12a07527afc3a3fb24d7003182109048261225521b6b",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.FlatAlgebraBaseChange": {
+      "hash": "b65f2a4ae2d1f8220dd7e80f8d92fd45bcf7127901ebcf80ff0e677c221c7cf5",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.FlatBaseChange": {
+      "hash": "fdd2361d284705df28af4d57bb75a45f0dd6d4d358290b25a9a13f815a55f98f",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.FlatBaseChangeHomology": {
+      "hash": "1ac531769aa339b1f1c36f822694759b5749be8d6559aa3689b64e177755415d",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.FlatBaseChangeIso": {
+      "hash": "6d47fbda2cdffd85e91f44672f8c51d41a47ab5da3805bbb98a72a32c30419a8",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.FlatBaseChangeUnconditional": {
+      "hash": "66c2d1f7f04b3ff0b8410b37f11159752925f876283ba24eaf83b1b69ac6da05",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.GorensteinFibres": {
+      "hash": "528f8da66b254dcdf3de2895d2b44a19603daea482cea7e2b90a19f6e92b8c93",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.PerfectCoextension": {
+      "hash": "77afe9a04b3bfed836b85461e708a4793a6180d311b2628dbaae971e70370830",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.PolynomialBaseChangeIso": {
+      "hash": "d0d71fe8d59d80147960db7a1f10a0767e2f49bd49dff070dbceb061712fa878",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.PolynomialExtension": {
+      "hash": "e554388bdd242ce2b90f6d5758871fa38fa5e2f4d495d4033f43e58af637e44e",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.ProjectionFormula": {
+      "hash": "796027e5d9254553aefbe137ce3b1e2c95e08f129f790f2ba0f5ae5fbf46614d",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.ProjectionFormulaComponent": {
+      "hash": "e61ce35c369a45e9f0cb49c91a998a44009f51da6012aa6bb4de086d81eb5b8e",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.RelativeDualizing": {
+      "hash": "f48905b74d7f2a74bff0f7f98b0597076c1d97ef6bfafddf1e0c8e5a94f5a2b1",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.RelativeDualizingBaseChange": {
+      "hash": "04d552495576b1294348e2d3c26304c729f42cee2faf327f7e740e3a30ec5f7e",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.RelativeDualizingBaseChangeHomology": {
+      "hash": "1a929a8c9e95a5c1c00b4f6b7784d42e6ab514afa93cc3db9e23eabbb903de19",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.RelativeDualizingBaseChangeVanishing": {
+      "hash": "3b441f5f62596f749225b557570d72a1a89405d1946d97fa447aadf1816c9e9e",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.RelativeDualizingFiniteTorDimension": {
+      "hash": "8f4b54ad1b11d33a641790c69c3f8c03b4dcff5b80ac522d60bc544f4c489121",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.RelativeDualizingTorAmplitudeVariableCount": {
+      "hash": "90fc5c685b3ffc43a28d0ed64cd716abf3d004fb753e9f9089127dcfb745739f",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.RelativePerfection": {
+      "hash": "3a9d92ce3f7e0b0365d274f741ce8d2937c93981886c17eaf781a3dbcf9e8a1c",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.RingEquivIso": {
+      "hash": "06e5011991b36c5a53c2dbab9f65c1f0be008b835379885560caf0811930a72e",
+      "tag": "local-13580-13707"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.RingEquivIsoLarge": {
+      "hash": "cea5b5248fc9f924bc833aa41db376bca7030c699981becf4e6b38f566804023",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.Surjective": {
+      "hash": "825ce4a790de039b6364c6499f54a7200ff20a5f8dad39f7b14486d8ef6ac95e",
+      "tag": "local-13708-13835"
+    },
+    "StacksFrontier.RingTheory.Dualizing.UpperShriek.TorIndependentBaseChange": {
+      "hash": "9ff6fca8efa2f4320d757b0e4e779c45e36ab9bed4fd45300ab67fcc53d0425a",
+      "tag": "local-13580-13707"
     },
     "StacksFrontier.RingTheory.ElementaryDivisorDomain.Bezout": {
       "hash": "57dab39d02ca254f0c2bf9b8a6f9f6e54a9233220dc2d65a20cc8200406115ae",
@@ -68257,6 +69551,6 @@
   ],
   "smoke": false,
   "source": "d759079eeb1f37f8ae49e7c725b6b6838ac64a9e",
-  "tag": "local-13452-13579",
+  "tag": "local-13708-13835",
   "total": 17945
 }
