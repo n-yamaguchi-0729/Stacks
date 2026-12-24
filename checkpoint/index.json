@@ -3510,6 +3510,141 @@
       "seconds": 435,
       "sha256": "d4a3ce725458f950664b17262d56ce7a7ceb4a0fb46b3b230b36cf720a7974f5"
     },
+    "local-13452-13579": {
+      "bytes": 29009114,
+      "modules": [
+        "StacksFrontier.AlgebraicGeometry.Chow.ChangeBaseScheme.FilteredLimitDescent",
+        "StacksFrontier.AlgebraicGeometry.Limits.EmptyFibreAtStage",
+        "StacksFrontier.AlgebraicGeometry.Chow.ChangeBaseScheme.FilteredLimitCycles",
+        "StacksFrontier.AlgebraicGeometry.Chow.UniversalPrincipalDivisorCycles.AmbientFibreDifference",
+        "StacksFrontier.AlgebraicGeometry.Chow.PreparationProperPushforward.Basic",
+        "StacksFrontier.AlgebraicGeometry.Chow.FibreCycles.FamilyFibreDifferenceExistence",
+        "StacksFrontier.AlgebraicGeometry.Chow.FibreCycles.FibreDifferenceCarrier",
+        "StacksFrontier.AlgebraicGeometry.Chow.ChangeBaseScheme.ChowPullback",
+        "StacksFrontier.AlgebraicGeometry.Chow.ChangeBaseScheme.ClosedSubschemeCycleRules",
+        "StacksFrontier.AlgebraicGeometry.Chow.FieldSituation.FlatPullbackVariety",
+        "StacksFrontier.AlgebraicGeometry.Chow.Bivariant.FlatPullbackClass",
+        "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.RationalPointExteriorProduct",
+        "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.SmashPower",
+        "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.SmashPowerExpansion",
+        "StacksFrontier.AlgebraicGeometry.Variety.Defs.Product",
+        "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.SmashPowerChernCap",
+        "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.SmashPowerFibrePower",
+        "StacksFrontier.AlgebraicGeometry.Chow.Gysin42.ChernCap",
+        "StacksFrontier.AlgebraicGeometry.Chow.ChernCapCommutativity",
+        "StacksFrontier.AlgebraicGeometry.Chow.ChernCapCommutativityInvertible",
+        "StacksFrontier.AlgebraicGeometry.Chow.GenuineChern.FirstChernComm",
+        "StacksFrontier.AlgebraicGeometry.Chow.ChernWhitney.FilteredAdditivity",
+        "StacksFrontier.AlgebraicGeometry.Chow.SplittingPrinciple.TensorChernClasses",
+        "StacksFrontier.AlgebraicGeometry.Chow.SplittingPrinciple.PowerSumCapProducts",
+        "StacksFrontier.AlgebraicGeometry.Chow.SplittingPrinciple.TensorPowerSumsDischarge",
+        "StacksFrontier.AlgebraicGeometry.Chow.RelativeCycles.CompletelyDecomposedCover",
+        "StacksFrontier.AlgebraicGeometry.Chow.ChernCapDimensionInduction",
+        "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.ChernCapSquareZero",
+        "StacksFrontier.AlgebraicGeometry.Chow.SplittingPrinciple.PicardFirstChernShift",
+        "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.Hinge",
+        "StacksFrontier.AlgebraicGeometry.Chow.SplittingPrinciple.FlatPullbackFirstChernShift",
+        "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.IteratedChernCapBridge",
+        "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.PushPull",
+        "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.SmashPowerTorsion",
+        "StacksFrontier.AlgebraicGeometry.PicardGroup.PullbackHom",
+        "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.SmashPowerSymmetricPower",
+        "StacksFrontier.AlgebraicGeometry.ProjectiveBundle.Section",
+        "StacksFrontier.AlgebraicGeometry.ProjectiveBundle.Sections",
+        "StacksFrontier.AlgebraicGeometry.ProjectiveBundle.TautologicalBaseChange",
+        "StacksFrontier.AlgebraicGeometry.ProjectiveBundle.TautologicalInvertible",
+        "StacksFrontier.AlgebraicGeometry.ProjectiveBundle.TautologicalRankTwo",
+        "StacksFrontier.AlgebraicGeometry.Duality.GorensteinMorphisms.Basic",
+        "StacksFrontier.AlgebraicGeometry.Duality.GorensteinSchemes.Basic",
+        "StacksFrontier.AlgebraicGeometry.Duality.GorensteinMorphisms.Fibres",
+        "StacksFrontier.AlgebraicGeometry.Duality.RelativeDualizing.DualizingComplexScheme",
+        "StacksFrontier.AlgebraicGeometry.Duality.RelativeDualizing.CoherentCohomology",
+        "StacksFrontier.RingTheory.Dualizing.LocalizationAwayDualizing",
+        "StacksFrontier.CategoryTheory.Triangulated.GeneratorAdjunction",
+        "StacksFrontier.AlgebraicGeometry.Duality.OpenImmersion.DerivedRestrictAdjunction",
+        "StacksFrontier.AlgebraicGeometry.FiniteLocallyFree.Pullback",
+        "StacksFrontier.AlgebraicGeometry.ModuleLimits.EventualProjective",
+        "StacksFrontier.AlgebraicGeometry.ModuleLimits.FiniteLocallyFreeAffine",
+        "StacksFrontier.Topology.Sheaves.Cohomology.ExtensionByZero.MayerVietorisTriangle",
+        "StacksFrontier.Topology.Sheaves.Cohomology.MayerVietoris.ExtSequence",
+        "StacksFrontier.AlgebraicGeometry.DerivedQCoh.EventualExtVanishing",
+        "StacksFrontier.AlgebraicGeometry.Duality.RelativeDualizing.DualizingComplexAffineCover",
+        "StacksFrontier.RingTheory.Dualizing.LocalizationTransport",
+        "StacksFrontier.AlgebraicGeometry.Duality.RelativeDualizing.DualizingComplexCoverCriterion",
+        "StacksFrontier.AlgebraicGeometry.Perfect.Coherator.DerivedAdjunctionOfExactLeftAdjoint",
+        "StacksFrontier.AlgebraicGeometry.Perfect.Coherator.QuasiCoherentPushforward",
+        "StacksFrontier.AlgebraicGeometry.QuasiCoherent.Coherator.FlatPullback",
+        "StacksFrontier.Homology.Injectives.DerivedCategory.ArbitraryModel",
+        "StacksFrontier.AlgebraicGeometry.QuasiCoherent.Coherator.FlatPushforward",
+        "StacksFrontier.AlgebraicGeometry.Perfect.Coherator.FlatPushforwardCoherator",
+        "StacksFrontier.AlgebraicGeometry.Perfect.DerivedStalk.DerivedStalkPushforwardComponents",
+        "StacksFrontier.AlgebraicGeometry.Perfect.DerivedStalk.DerivedStalkPushforwardLocalRing",
+        "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.ClosedImmersionBaseChangeStalkTarget",
+        "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.ClosedImmersionBaseChangeStalkSource",
+        "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.ClosedImmersionBaseChangeStalkSourceComparison",
+        "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.ClosedImmersionBaseChangeStalkEquality",
+        "StacksFrontier.CategoryTheory.Adjunction.MateOfUnitSquare",
+        "StacksFrontier.Homology.Tor.DerivedChangeOfRingsAdjunctionUnit",
+        "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.DerivedStalkPushforwardMate",
+        "StacksFrontier.AlgebraicGeometry.Perfect.DerivedStalk.StalkSpellingGermUnit",
+        "StacksFrontier.Topology.Sheaves.Cohomology.DerivedPushforward.AdjunctionUnitOnKFlat",
+        "StacksFrontier.AlgebraicGeometry.Perfect.DerivedStalk.ClosedImmersionPushforwardUnit",
+        "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.DerivedStalkPushforwardUnitSquare",
+        "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.ClosedImmersionBaseChangeCounitChase",
+        "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.ClosedImmersionBaseChangeAssembly",
+        "StacksFrontier.Homology.Tor.BaseChangeIndependence.ComparisonComplexEquations",
+        "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.ClosedImmersionBaseChangeLocalIdentity",
+        "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.ClosedImmersionBaseChangeLocalReduction",
+        "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.ClosedImmersionBaseChangeMergeCoherence",
+        "StacksFrontier.AlgebraicGeometry.PseudoCoherent.RelativeTorIndependentBaseChange",
+        "StacksFrontier.Homology.Tor.Products",
+        "StacksFrontier.Homology.Tor.CrossProduct.System",
+        "StacksFrontier.Homology.Tor.CrossProduct.ChainComparison",
+        "StacksFrontier.Homology.Tor.CrossProduct.DerivedProductAgreement",
+        "StacksFrontier.Homology.Tor.CrossProduct.Canonical",
+        "StacksFrontier.Homology.Tor.CrossProduct",
+        "StacksFrontier.Homology.Tor.GradedAlgebra.Defs",
+        "StacksFrontier.Homology.Tor.GradedAlgebra.ResolutionProduct",
+        "StacksFrontier.Homology.Tor.GradedAlgebra.Existence",
+        "StacksFrontier.Homology.Tor.GradedAlgebra.Functoriality",
+        "StacksFrontier.Homology.Tor.GradedAlgebra",
+        "StacksFrontier.Homology.Tor.DerivedObjectProduct",
+        "StacksFrontier.RingTheory.Dualizing.Complexes.Uniqueness",
+        "StacksFrontier.RingTheory.Ext.BaseChange",
+        "StacksFrontier.Homology.PseudoCoherent.HomFlat",
+        "StacksFrontier.RingTheory.Dualizing.FlatLocalGorenstein",
+        "StacksFrontier.RingTheory.Dualizing.LocalCriterionInvertible",
+        "StacksFrontier.RingTheory.Dualizing.Complexes.TensorInvertible",
+        "StacksFrontier.RingTheory.Dualizing.DualizingComplexes.FaithfullyFlatDescent",
+        "StacksFrontier.Algebra.Module.InjectiveHull.FieldExtensionInjectiveDimension",
+        "StacksFrontier.RingTheory.Dualizing.LocallyShiftedSingle",
+        "StacksFrontier.RingTheory.Dualizing.GorensteinRingDualizing",
+        "StacksFrontier.RingTheory.Dualizing.TrivialDuality.BaseChange",
+        "StacksFrontier.CategoryTheory.Triangulated.RightAdjointCoproducts",
+        "StacksFrontier.Homology.Perfect.CompactObjectAnyModel",
+        "StacksFrontier.Homology.Devissage.DerivedHomCoproductsLargeUniverse",
+        "StacksFrontier.RingTheory.Dualizing.DerivedHomBaseChange",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.BridgeA.Basic",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.BridgeA.Tensor",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.MateReduction",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.BridgeA.MateSquare",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorMate",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ComparisonSquare",
+        "StacksFrontier.Homology.TorAmplitude.NilpotentCertified",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.FiniteTorDimension",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ProjectionCompatibility",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ProjectionCompatibilityCanonical",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ProjectionCompatibilityReduction",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.AlgebraActionReduction",
+        "StacksFrontier.CategoryTheory.Adjunction.BaseChangeSquareAction",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.RestrictionIsoComputation",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorMateFormula",
+        "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.AlgebraActionKFlat"
+      ],
+      "seconds": 647,
+      "sha256": "d33f98eb8ab7cd1da33a133c89a9dfde5d2456557b4d167cb8965b18403566e5"
+    },
     "local-8968-8971": {
       "bytes": 883616,
       "modules": [
@@ -19123,6 +19258,10 @@
       "hash": "67a259bd52bcf7bbe15a6f749ae2cfb5fb08590354a8de37d1e92db017c4e36c",
       "tag": "local-12812-12939"
     },
+    "StacksFrontier.Algebra.Module.InjectiveHull.FieldExtensionInjectiveDimension": {
+      "hash": "1c65a4d3fe94c7e7a9d373e5f8fb0a776be0d424c03fc06102848370840ca790",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.Algebra.Module.InjectiveHull.Injective": {
       "hash": "b8f0e6cff37b43728dd0febaddc0c2cc0a05ab5e04c3528c7892afc9c96d23bc",
       "tag": "proof-51156772821-1"
@@ -20407,6 +20546,26 @@
       "hash": "fd364d15d6e04b67802193181bf2e1af8645732ec0df94cb1a8cad5e365297a2",
       "tag": "local-10892-11019"
     },
+    "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.ClosedImmersionBaseChangeAssembly": {
+      "hash": "993d6fabfc629c600c49d57af763151857f153c3e9e02d3c4ff286a28d8693c5",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.ClosedImmersionBaseChangeCounitChase": {
+      "hash": "26c55975b379902c081e97484ce19b1bb75ab78b2d125600ba30e98f7fa44620",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.ClosedImmersionBaseChangeLocalIdentity": {
+      "hash": "8e14776dc90e1eb7161c1f6b401349907a4ed675fa71e0c82f70fae0ee8718a6",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.ClosedImmersionBaseChangeLocalReduction": {
+      "hash": "9892a7690ba3170e1c3bb40b7dde02275eba8413efab59d51872a81c29a7953c",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.ClosedImmersionBaseChangeMergeCoherence": {
+      "hash": "587093b53cb5e39207c2a15ace1f82cbf29edaa278400d58acab2416bd2c56d1",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.ClosedImmersionBaseChangeOnImage": {
       "hash": "c650db3d6a335370c0b3a083e7d441934970c1dd95e276d178256ccf2fbedc78",
       "tag": "local-10892-11019"
@@ -20415,9 +20574,25 @@
       "hash": "9e4d32b98daf242799f9e2e4719ea6ecd7dd67cdb77350c928d7e4c2b2b68fc6",
       "tag": "local-10892-11019"
     },
+    "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.ClosedImmersionBaseChangeStalkEquality": {
+      "hash": "97c68786f9dd876ad935d4881d72c2fa5441bc9c4185274db9c0d5f713df5b7d",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.ClosedImmersionBaseChangeStalkRings": {
       "hash": "309f72669dac48012b19e4e048b15f67a237d504bc7dd59b9150e405eb6e9436",
       "tag": "local-10892-11019"
+    },
+    "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.ClosedImmersionBaseChangeStalkSource": {
+      "hash": "00c62025fd3914d62655b3786fcf0b7d1b1056a91a652c2c1c501b508fdc3ca9",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.ClosedImmersionBaseChangeStalkSourceComparison": {
+      "hash": "dea1bf1f132373f52b3c90470ff6e714fa2c96c8411d26efb006d42a02af8d7b",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.ClosedImmersionBaseChangeStalkTarget": {
+      "hash": "279b3be2cf0926fb80dd7508aed5cc7fd33124d9d05c7322a1cc51ff5add8949",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.ClosedImmersionBaseChangeTorIndependent": {
       "hash": "fcbd01ca6f5990f38486de89de56f5337949d6e5970786e127bde397cfde7699",
@@ -20462,6 +20637,14 @@
     "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.DerivedStalkNatTrans": {
       "hash": "c330255e5ed0019385557051c38a29ead837bae60de8c2f9d56170bcb6c46413",
       "tag": "local-11020-11147"
+    },
+    "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.DerivedStalkPushforwardMate": {
+      "hash": "970bbb55197dc6f7af66f5491ecca9a1533c759d3b9e21b1fa1bc2bd93cc9fd2",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.DerivedStalkPushforwardUnitSquare": {
+      "hash": "9599529541e4526ca04bb689bdcb2d8bf860203a790152211e64e1c453b062f4",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.BaseChange.TorIndependence.GlobalBaseChange": {
       "hash": "ddad91d8aa79284eb4db6d4be95801fe9330312486cfe2a0a65e243e5ee6a231",
@@ -21071,6 +21254,10 @@
       "hash": "7a426e8453f1dd605ca97fcbd9a43d5be12ec88ad9844e23b2a4af036eb4fa01",
       "tag": "local-13324-13451"
     },
+    "StacksFrontier.AlgebraicGeometry.Chow.Bivariant.FlatPullbackClass": {
+      "hash": "e937660de72e5df151fb5b6ebaf3db773563d69eb77d6f0f71e44678ef987412",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.AlgebraicGeometry.Chow.Bivariant.ProperPushforward": {
       "hash": "4d0a80f84224a7511e9c2ffdbee29202b3a288f7a240fc483ac4334785c109f8",
       "tag": "local-13324-13451"
@@ -21183,6 +21370,14 @@
       "hash": "2df36c85431eb7b5d4b6a16817194754b40070720eab21a2f7f70e68368e296f",
       "tag": "local-13324-13451"
     },
+    "StacksFrontier.AlgebraicGeometry.Chow.ChangeBaseScheme.ChowPullback": {
+      "hash": "92f556cb3c4208423402b1a2ed84d3adaa507cd20dccc08a238a571f4277fb68",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.ChangeBaseScheme.ClosedSubschemeCycleRules": {
+      "hash": "5336ddc2c55edbd234d398c9e8d00bc851acf5cddfb11dd207c039c9a6e9e292",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.AlgebraicGeometry.Chow.ChangeBaseScheme.ClosedSubschemeProjection": {
       "hash": "effe473c64f3b690d08a23e794ba024b470f4bae6e44af0d674e370b035b8f39",
       "tag": "local-13324-13451"
@@ -21202,6 +21397,14 @@
     "StacksFrontier.AlgebraicGeometry.Chow.ChangeBaseScheme.FilteredLimit": {
       "hash": "6f1bf2dc075f750b97d9b84cd2fdecc77b00372e74768cdec43bb70816ad47a1",
       "tag": "local-13324-13451"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.ChangeBaseScheme.FilteredLimitCycles": {
+      "hash": "5a2696bf6686c80f7481d3fec83378373a11eff14d105e00322444d63df5567c",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.ChangeBaseScheme.FilteredLimitDescent": {
+      "hash": "f2d295a30755726af0a48ebe6245724ac29dd308739c369fb94bf4bbff92a62e",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.Chow.ChangeBaseScheme.Injective": {
       "hash": "506b6db3cd80dd19e27c285ef176d34a2aa7bbc453d24456f5b763a4aaee3350",
@@ -21238,6 +21441,18 @@
     "StacksFrontier.AlgebraicGeometry.Chow.ChernCapClosedImmersionInvertible": {
       "hash": "646847683f42a0ae14bdd5eff5f1f40cdffc9bbadac3b80044bc43d3c0119802",
       "tag": "local-10124-10251"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.ChernCapCommutativity": {
+      "hash": "ae1c28acb58c5c6b0e9452948d1d783a78c1cd35fcf8333f4208dfe53f7e4e92",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.ChernCapCommutativityInvertible": {
+      "hash": "80a9ed9e0c3e96d29891a4d399e82889c80b6272e42b29e7ff778856c2b236a6",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.ChernCapDimensionInduction": {
+      "hash": "d6cbca3aff66ab8e7c319cebaa4ef1750a1f7c290f4d8cd4db8c63cba1b28959",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.Chow.ChernCapDimensionVanishing": {
       "hash": "027ad191997652613379af9918276f5aece813ee5fb2822d453e6ac4fc90c69f",
@@ -21354,6 +21569,10 @@
     "StacksFrontier.AlgebraicGeometry.Chow.ChernWhitney.CapProductRelation": {
       "hash": "6fdc4fb5850061be3ff70bd7abda32991c46aa36ca4b91c7325cb0efc05fb4eb",
       "tag": "local-9996-10123"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.ChernWhitney.FilteredAdditivity": {
+      "hash": "31ae5e2b94769b2867057b3841cdd3c10d53eb1bdab9811caaa144af1d40564f",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.Chow.ChowGroupsEnvelopes.Basic": {
       "hash": "57fefd32b0124c1605a77840da34ea14ca94901d4aafc2a1186d9cb3eaa8122e",
@@ -21711,6 +21930,10 @@
       "hash": "ead30beb03b7153c60b1420cb3d32dd1c028c28e20004db2050e5044dfeffe1d",
       "tag": "local-9868-9995"
     },
+    "StacksFrontier.AlgebraicGeometry.Chow.FibreCycles.FamilyFibreDifferenceExistence": {
+      "hash": "f40c59489c0020eedba27d80a83e40a5b5e832869797f089d95ce4d93e5ac1d4",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.AlgebraicGeometry.Chow.FibreCycles.FibreCoefficientSum": {
       "hash": "df715c89a0fd09b3a39f34e23abee55af5caf02aa5d156c7b435daaf0a06b150",
       "tag": "local-9996-10123"
@@ -21718,6 +21941,10 @@
     "StacksFrontier.AlgebraicGeometry.Chow.FibreCycles.FibreComparison": {
       "hash": "28ba3440135b5d50875d85180339633815de0315c500249a059ab08fded61cc5",
       "tag": "local-9996-10123"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.FibreCycles.FibreDifferenceCarrier": {
+      "hash": "1209d12f9058bcb3288811a62b124af41d699e2abf8425ac0b6dee594fcae666",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.Chow.FibreCycles.FibreDifferencePushforward": {
       "hash": "9d998c192b8e45f093683320c71914a8049c750a4e53b7221fb386cb63064663",
@@ -21766,6 +21993,10 @@
     "StacksFrontier.AlgebraicGeometry.Chow.FieldSituation.Base": {
       "hash": "a778ef1cf42625f7701eedbfabe8a242823fc3b83f3df90d2a707339f6ea892c",
       "tag": "proof-51185208925-1"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.FieldSituation.FlatPullbackVariety": {
+      "hash": "9ad7c26bb881cdf48c62db9bb5163b8c242a7537915d439604e97237e366b3c0",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.Chow.FirstChernClass": {
       "hash": "22ad16ef2714258bac62d80ad3d1d508c13abb091cc1638f0d47fec4481eccc1",
@@ -21855,6 +22086,10 @@
       "hash": "e1d315ba0ba4bd3a79c0a7bcd76cb4c11ace0165138e1580273b1587a049c817",
       "tag": "local-9868-9995"
     },
+    "StacksFrontier.AlgebraicGeometry.Chow.GenuineChern.FirstChernComm": {
+      "hash": "caff18023cfa31bd5914f2b601f64320c2f85e59281e5a98899d8dffdc9ce370",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.AlgebraicGeometry.Chow.GenuineChern.IteratedCap": {
       "hash": "c5febebe234f48d81acdeed60b59a103e7d41abc0dfe8f5c239e6a5a0d2c4e22",
       "tag": "local-13324-13451"
@@ -21874,6 +22109,10 @@
     "StacksFrontier.AlgebraicGeometry.Chow.GoodSequenceTwoPointSupport": {
       "hash": "c8eab2fc9c5788bd2097461fef18cd7cd5e324176f9cc55bee45389fa9965dd4",
       "tag": "local-10124-10251"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.Gysin42.ChernCap": {
+      "hash": "1fbabcfefc46fabb9948275f14a9cb992733a63bc65906026f2340cfb6c023b4",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.Chow.Gysin42.FlatPullback": {
       "hash": "60aaa58c56878c24269aac2b9928b72d3f095c250da01e8821c39654347609d2",
@@ -22315,6 +22554,10 @@
       "hash": "8ea0e1b9b6bd4c9efa264fabb875dff019fbefb346a24e4005274f5176300694",
       "tag": "local-10252-10379"
     },
+    "StacksFrontier.AlgebraicGeometry.Chow.PreparationProperPushforward.Basic": {
+      "hash": "04491709a3ac9db70ca4d541dc3271dcc17dffb12fd99a31a125a7f192cef935",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.AlgebraicGeometry.Chow.PreparationTameSymbols.Basic": {
       "hash": "b1e640465f697881cdc946c5a51ed99578e24a4f18fff9b7ccc4bc6222b35d05",
       "tag": "local-10124-10251"
@@ -22651,6 +22894,10 @@
       "hash": "5790f54ff6a67c9f00f7d559376b4e19062a436dd3a6062a829a5c481a9417c3",
       "tag": "local-9996-10123"
     },
+    "StacksFrontier.AlgebraicGeometry.Chow.RelativeCycles.CompletelyDecomposedCover": {
+      "hash": "6b50fedd362107827366cfe7c4ad8c985b56814275fbcc67e5bfe327c2422d39",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.AlgebraicGeometry.Chow.RelativeCycles.Effective": {
       "hash": "fbd66355c16df3a0449f4b3aaa33114e0116535546fe9c60b9a4af5b8663954c",
       "tag": "local-13324-13451"
@@ -22766,6 +23013,26 @@
     "StacksFrontier.AlgebraicGeometry.Chow.Setup.JacobsonDimension": {
       "hash": "f0717d7bd12cb59fcba083615447f7c5d308c31e5a0c7e9652f9d1f3d4de5091",
       "tag": "local-9100-9227"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.SplittingPrinciple.FlatPullbackFirstChernShift": {
+      "hash": "8bb3855bcd2dd37f660c067f4b9f566855f0f21cea6238c31e04975e940c47e4",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.SplittingPrinciple.PicardFirstChernShift": {
+      "hash": "7835f9df3de61f331dab7ae860daf31967fa7b3f2b21adf6c4a75c7dd841e7a4",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.SplittingPrinciple.PowerSumCapProducts": {
+      "hash": "23bfd4bfcdd8bc797b0058fba8ca031a8326703250b673b4a6923ab754dbfad3",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.SplittingPrinciple.TensorChernClasses": {
+      "hash": "fc4f986cdad2f7726038ce3b0edb2018a0e4445ded05fc855b5bbd0d6e5cae14",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.SplittingPrinciple.TensorPowerSumsDischarge": {
+      "hash": "9f7728c5b794d4ee208363f0be41da74647ec6c0f02582019d3d6e9639ae442a",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.Chow.StalkLocalSituation.KrullDimension": {
       "hash": "0bcd58b753b3ce0990fc16a43886dd89ad2e9b4f45948b01fcffeb4d007cd664",
@@ -22891,6 +23158,10 @@
       "hash": "8c811a199668e8a4380268682c06e095495a47f0b16de9c3d8e7fc2432e2d618",
       "tag": "local-9996-10123"
     },
+    "StacksFrontier.AlgebraicGeometry.Chow.UniversalPrincipalDivisorCycles.AmbientFibreDifference": {
+      "hash": "658f9c64a5d4aa80355da3020509b894e3f7833feab5faea5c9dc3a66cba2c89",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.AlgebraicGeometry.Chow.UniversalPrincipalDivisorCycles.FibreDifference": {
       "hash": "473ad748e3ed07de66e100470e4f2bff2230b757da99564d76c6459c3e0bf0eb",
       "tag": "local-9996-10123"
@@ -22907,9 +23178,21 @@
       "hash": "c5f9b7d7ad91c2426714b69929dd38df2ce6307aff8f2d10246563cdb12d6302",
       "tag": "proof-51111649396-1"
     },
+    "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.ChernCapSquareZero": {
+      "hash": "8dd95ef6dc6961232f2f570396baee800e50d8d9d7245b3c89709e962eff9ada",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.FibrePowerPermutation": {
       "hash": "21d51a5a1af217b718da0b6f4b52a30c8373c2bd9d737bec0e61913b0b49e9f7",
       "tag": "local-13324-13451"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.Hinge": {
+      "hash": "68b3fef7b17884dad6599a3102eda590af912fa2bfa90b2507d3750d5c73bec2",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.IteratedChernCapBridge": {
+      "hash": "b738949e81ff3f89654988e4fda05917b90a153bccd1873781a1858902165823",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.NormGroupProduct": {
       "hash": "dfe1741ce5e2c4985c98ba6af15fb042fad4ef9ae7853cd7d1a75bebc52f097f",
@@ -22926,6 +23209,38 @@
     "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.NormGroupTensorChart": {
       "hash": "2b727767cc6529ed5c62d2be5f067e5a939ef0052988b28a0a06b5b057da9ef3",
       "tag": "local-13324-13451"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.PushPull": {
+      "hash": "683b947257980f17447111f127ff8131a82605142c0cdc8eecba23fd8b584469",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.RationalPointExteriorProduct": {
+      "hash": "7e311e9d6b9f88edeece18f1ab7324daff0922b8eed475d9e485be1169bc03bb",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.SmashPower": {
+      "hash": "4678a72ddf26c2ff1bf0732131a26026c015591a2166c4a49397a8ba2334842f",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.SmashPowerChernCap": {
+      "hash": "633213db90872610b30212054da0f44717f57404f59ba8bc92973afb502735b6",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.SmashPowerExpansion": {
+      "hash": "bf02a17c798326057ff880cd351e3a634c59898e4e202619527a47d6cb115a75",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.SmashPowerFibrePower": {
+      "hash": "bd4744efd1334380635c5fcb89e60d7574886d87adeaa8995fe9925338b7abd0",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.SmashPowerSymmetricPower": {
+      "hash": "3b172f87aacef77dc5baf2bbae223ac1cc204a992eac07a2b76dd1fe516e8023",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.SmashPowerTorsion": {
+      "hash": "b993a4b0f2500cae19e0f828bd1eee17290fe4645d9d81ae0390f7f9af213335",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.Chow.VoevodskyNilpotence.SquareZeroSumPow": {
       "hash": "b754acf1d678e6e9f9701e820c62f5438ed258e3536c28dca8c09827c6f70307",
@@ -25490,6 +25805,10 @@
     "StacksFrontier.AlgebraicGeometry.DerivedQCoh.DerivedEquivalence": {
       "hash": "ad8595de8bbd935ba96dc1c35c5fa01f21eb1f8c85d2b7766b480734127d7f10",
       "tag": "local-10764-10891"
+    },
+    "StacksFrontier.AlgebraicGeometry.DerivedQCoh.EventualExtVanishing": {
+      "hash": "4421c2ddd314dc600746433c20ef4c08452562051b4526b427fac2746153bfd0",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.DerivedQCoh.Inclusion": {
       "hash": "fc065257716c4bb4b8a504eebb85ccdb49bc3cb661fa1fdee3d8c2ee35fb2925",
@@ -28187,6 +28506,18 @@
       "hash": "4ae95938af3309b9e7845bb9229db120f1b9720d263faa0c9bf188e1d3a0f3bd",
       "tag": "proof-51079706941-1"
     },
+    "StacksFrontier.AlgebraicGeometry.Duality.GorensteinMorphisms.Basic": {
+      "hash": "564ea39a4d7f12e937a141925cd2b09965217f0b2d0dbfe8f48751b268b9be44",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Duality.GorensteinMorphisms.Fibres": {
+      "hash": "cabf2e629ea970585f9d2f10f9e091d925fca9133fd278e80a731a4c3fa1c31d",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Duality.GorensteinSchemes.Basic": {
+      "hash": "dbf09e6cf2cfed92fb077b2c645324340c93f48925d4df9973796d57ca893806",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.AlgebraicGeometry.Duality.IdealPowerDegreeFiltration": {
       "hash": "df4b6ccfc4e8e426cd2ed53b3ee37fd9e57ee9f185816ba960f3d1ea718e6c89",
       "tag": "local-12172-12299"
@@ -28194,6 +28525,10 @@
     "StacksFrontier.AlgebraicGeometry.Duality.IdealPowerSubmoduleArtinRees": {
       "hash": "e56a6c641e4a8c3a0e267f1e56582117e9cfd47b51483be7e8ca2b786edc7bcc",
       "tag": "local-12172-12299"
+    },
+    "StacksFrontier.AlgebraicGeometry.Duality.OpenImmersion.DerivedRestrictAdjunction": {
+      "hash": "ef6fe95b63a8c47784b2c53dd22c5e2bf7e5b7fcf8e5ed50cf271c874c99edfd",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.Duality.ProjectionFormulaAffineBase": {
       "hash": "20d9cbb1c06c5f84fa0a1edf0aa290c3cfbefa747ba1eb8544b0e377df136d43",
@@ -28230,6 +28565,22 @@
     "StacksFrontier.AlgebraicGeometry.Duality.QuasiCoherentPushforwardAdjoint": {
       "hash": "067d9238bf8cd7eb876ece43a4b2119513faef96b4ab4721ba944c6da72efd63",
       "tag": "local-10636-10763"
+    },
+    "StacksFrontier.AlgebraicGeometry.Duality.RelativeDualizing.CoherentCohomology": {
+      "hash": "9196d836547b39d915f70d1a38a6df38f175cac7737906c6dbd32ad7d23c2e55",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Duality.RelativeDualizing.DualizingComplexAffineCover": {
+      "hash": "26e7747a99a76dd018fb0140d87a564e67bc4815f883b664d143027c4c6f7664",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Duality.RelativeDualizing.DualizingComplexCoverCriterion": {
+      "hash": "7545c8cf7139936e694c45008d6d71f3e6b6a6b7710826800e28c30c87594bcd",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Duality.RelativeDualizing.DualizingComplexScheme": {
+      "hash": "40e3a217c1039c1be3147e99c6d409fb08acf8d69bcab6aba9bcb882cf6cfd50",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.Duality.RightAdjointLemmas.DerivedAdjunction": {
       "hash": "f86e2a70b18b7b8235edcf553aa831917c7cef61a325ea41a1898448e692ce0e",
@@ -30478,6 +30829,10 @@
     "StacksFrontier.AlgebraicGeometry.FiniteLocallyFree.Module": {
       "hash": "c4fab8f3ea34a7395e9e3adc72663ca95f6d56a99ceea5c2d0d522a56624d484",
       "tag": "proof-51090627750-1"
+    },
+    "StacksFrontier.AlgebraicGeometry.FiniteLocallyFree.Pullback": {
+      "hash": "7391190c60d73d22ca2b2a952f1521ed7a5aea79175a8e5e3cfa9ea76f6a0148",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.FiniteLocallyFree.Rank": {
       "hash": "8834f630ed5145cf5a011d987cda84939d71362981e7a20c1311767d28681992",
@@ -34647,6 +35002,10 @@
       "hash": "83784cf560f937ac5a9bf638c7ffa1cc588654be55bdf233b6224b884235c696",
       "tag": "proof-51075182450-1"
     },
+    "StacksFrontier.AlgebraicGeometry.Limits.EmptyFibreAtStage": {
+      "hash": "7f8012fe2f44622143c575269ba2107de515d6b7c83b4b3eda3bb7a7854e7c8e",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.AlgebraicGeometry.Limits.EventuallyAffine": {
       "hash": "0c79c777b418271bf269cbafb87d530749d4520208db1935a40fccb7d0842c02",
       "tag": "proof-51170989866-1"
@@ -35183,6 +35542,10 @@
       "hash": "8da2a7b4762f58203e6f50b05d0c56f5cddc4d9d2e3f093963b0c0749afc57dc",
       "tag": "proof-51090627750-1"
     },
+    "StacksFrontier.AlgebraicGeometry.ModuleLimits.EventualProjective": {
+      "hash": "f2196a9ccf65ae5fde081b348fc43af1d01b33ebce9b3bc306650075b31d3d7c",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.AlgebraicGeometry.ModuleLimits.ExtendScalarsCancel": {
       "hash": "4ea4502bd13ae974ebc36b701a214a8b18c6eda2b41afa392c3102099c90733c",
       "tag": "proof-51090627750-1"
@@ -35190,6 +35553,10 @@
     "StacksFrontier.AlgebraicGeometry.ModuleLimits.FilteredColimitFP": {
       "hash": "4b1adb329f16cb2b65f6d89ba590d060de46e7de5f3d4af79b32651f63ccc9f5",
       "tag": "local-13196-13323"
+    },
+    "StacksFrontier.AlgebraicGeometry.ModuleLimits.FiniteLocallyFreeAffine": {
+      "hash": "790cbda6afb3043b2ced5fe7e8acdcf81ecaa55f5336f691bd6e6daec4f4ede6",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.ModuleLimits.HomGlue": {
       "hash": "750ff2e7eeaeabbf1f6b49c71bad5a6efc3150681c1759cc0a072ce1f1e57b59",
@@ -38427,6 +38794,14 @@
       "hash": "71e3dca029fdcf2cd8bc0395aeaef6b6949707280b7d5a394512e36e41811e24",
       "tag": "local-11148-11275"
     },
+    "StacksFrontier.AlgebraicGeometry.Perfect.Coherator.DerivedAdjunctionOfExactLeftAdjoint": {
+      "hash": "6167cfa4a116c9c2a60dc15ad25cf1e994f6692abc244b1e6091a0eab6928b03",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Perfect.Coherator.FlatPushforwardCoherator": {
+      "hash": "6ab125a9aa332a72e8d65764ac17a8247bccb0eae3bf169bb11a186b4b962998",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.AlgebraicGeometry.Perfect.Coherator.QcqsQuasiCoherentDerivedPushforward": {
       "hash": "d5ff6564d4377852605b497219355d22b6d8d674d660f27896735dc2f1685349",
       "tag": "local-11020-11147"
@@ -38434,6 +38809,10 @@
     "StacksFrontier.AlgebraicGeometry.Perfect.Coherator.QuasiCoherentDerivedPushforward": {
       "hash": "3761c4a1d4afbb05548017106aa7e5f6b8b0fb5eab0c5c324e398957cd752fe8",
       "tag": "local-11020-11147"
+    },
+    "StacksFrontier.AlgebraicGeometry.Perfect.Coherator.QuasiCoherentPushforward": {
+      "hash": "1f906c657f6993807210862b4d9cf6bd65efaaa1b1b575b69d4e13386630b05f",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.Perfect.CoherentDerivedCategory": {
       "hash": "5abb51234e647e5e61143d142f4cd62f3f0b04097512859f2f37ac1762383f98",
@@ -38459,6 +38838,10 @@
       "hash": "df985389e322313a612f278b257dbc3afeb7dbbe04c928d621dae71790edcc16",
       "tag": "proof-51111649396-1"
     },
+    "StacksFrontier.AlgebraicGeometry.Perfect.DerivedStalk.ClosedImmersionPushforwardUnit": {
+      "hash": "02cf79845969f37f0bd46f19216042e0ea469fb8559617612c0afc8b6f33885f",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.AlgebraicGeometry.Perfect.DerivedStalk.ClosedImmersionStalkOnImage": {
       "hash": "88d3ba0ea25f577b5a8d904506537ac161f5f99c76a27964171670a0bf5ba637",
       "tag": "local-10892-11019"
@@ -38470,6 +38853,14 @@
     "StacksFrontier.AlgebraicGeometry.Perfect.DerivedStalk.DerivedPushStalkLocalRing": {
       "hash": "3384ff6a82026a185eac89e70f3bfdd4fe62a8035d3bdb2de820fc95bacecf02",
       "tag": "local-10892-11019"
+    },
+    "StacksFrontier.AlgebraicGeometry.Perfect.DerivedStalk.DerivedStalkPushforwardComponents": {
+      "hash": "74b536a394e8709c6dc4001e529cc80b005e6cb9bebe8df6d8176b17d6d97d4e",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.Perfect.DerivedStalk.DerivedStalkPushforwardLocalRing": {
+      "hash": "dd7005f1ffa7bcbd62e5e09317eccd47c66b0053bc1e9c394dbf36b111e36022",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.Perfect.DerivedStalk.LocalRingPushout": {
       "hash": "660c034d89d490162ec2aefd70d808fedf50161be2fd7179fcec89196497338a",
@@ -38486,6 +38877,10 @@
     "StacksFrontier.AlgebraicGeometry.Perfect.DerivedStalk.StalkSpellingGermBridge": {
       "hash": "507a65e93f45a87e7c77c18845f371438328f3a5b8159ba7061ac78f2f8be69d",
       "tag": "local-10892-11019"
+    },
+    "StacksFrontier.AlgebraicGeometry.Perfect.DerivedStalk.StalkSpellingGermUnit": {
+      "hash": "51a90e3d20f5f005ad162771e892ab74bfb1b4f1208f9a1083a1484429655084",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.Perfect.DerivedStalk.StalkwiseIsomorphism": {
       "hash": "e0f332c942d8ac619a88fc6b8d98c42f3f6c7ceb03bdceb2f10469fc2e98c717",
@@ -39022,6 +39417,10 @@
     "StacksFrontier.AlgebraicGeometry.PicardGroup.Pullback": {
       "hash": "4f624e2312ce5e234a31b331f74ff4c7725e9be7a286d1adf66523dff88e50ed",
       "tag": "local-13324-13451"
+    },
+    "StacksFrontier.AlgebraicGeometry.PicardGroup.PullbackHom": {
+      "hash": "be8e10ee9cfaec485b738ebaa6043e9af6d617e364ae2de55363a4b3243cd2a4",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.PicardGroup.RationalEquivalenceNormalVariety": {
       "hash": "ccc2c77467eef336b541ddd9aea7d35821174c510f5426a7a0814df43d479fd4",
@@ -39791,6 +40190,10 @@
       "hash": "aa923280094a2f5bf86481653bd56b1824ab52be1f39f63a1ca5fc53091014ab",
       "tag": "proof-51126821363-1"
     },
+    "StacksFrontier.AlgebraicGeometry.ProjectiveBundle.Section": {
+      "hash": "760f9f4d382abd2cd9a47e47b21c4db39b64b9e43ec220efec745a23d10dab71",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.AlgebraicGeometry.ProjectiveBundle.SectionClosedImmersion": {
       "hash": "d7c20b0dcaf5d29bc95a34a2305b427748c11898902e9dba0f76bf005aa9ed73",
       "tag": "proof-51111649396-1"
@@ -39798,6 +40201,22 @@
     "StacksFrontier.AlgebraicGeometry.ProjectiveBundle.SectionRings": {
       "hash": "08c7e594995671d10663a5d3d8023193504b8a89bc6284b3377f41a694791aa0",
       "tag": "proof-51126821363-1"
+    },
+    "StacksFrontier.AlgebraicGeometry.ProjectiveBundle.Sections": {
+      "hash": "da921331c9333b955980f5f9507ff6e2fd6274442bafc872fbf2cc365826a6d5",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.ProjectiveBundle.TautologicalBaseChange": {
+      "hash": "bbe4fd6c5788cc5eb2a0fb85808ff1c6c1a5f5e89bc3b76ccabfc023f3db901a",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.ProjectiveBundle.TautologicalInvertible": {
+      "hash": "f7f3d625601f4beb6facc9235ad63c2d912b3d539f285b7dc1bd0b2e42294efb",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.ProjectiveBundle.TautologicalRankTwo": {
+      "hash": "0b89b7c678662548e0381b3165844e686736182acd455f0d1e778141e3274aaf",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.ProjectiveBundleProperFiniteType.Basic": {
       "hash": "62e02ddabb1f7a1a69522689e54f7bcd694beafea8b12f82744084e2a3a47c14",
@@ -40679,6 +41098,10 @@
       "hash": "42a96daaf830672787bb5355778315ef35f9de9f4e099bba6ce6e714bb60717f",
       "tag": "local-11148-11275"
     },
+    "StacksFrontier.AlgebraicGeometry.PseudoCoherent.RelativeTorIndependentBaseChange": {
+      "hash": "f42ae1f5c062318f9e55d0fe8d76c96a98dc758a8a8d94a4735e3ffbbfa81020",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.AlgebraicGeometry.PseudoCoherent.RelativeTriangle": {
       "hash": "e07b925ca097389dc1cc2b085913da52b06a0e93c637cb0570a28223ff45f6ae",
       "tag": "local-11148-11275"
@@ -41130,6 +41553,14 @@
     "StacksFrontier.AlgebraicGeometry.QuasiCoherent.Coherator.Basic": {
       "hash": "e727bc51eb4ab215165b92188193c347fcaf90c809b8c1dc94c8426f14ec42fc",
       "tag": "proof-51156772821-1"
+    },
+    "StacksFrontier.AlgebraicGeometry.QuasiCoherent.Coherator.FlatPullback": {
+      "hash": "4c79dc7c6d16389d7804f275bbed7d7dbcea324b8fe9900e08e98b459d95aefa",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.AlgebraicGeometry.QuasiCoherent.Coherator.FlatPushforward": {
+      "hash": "7ae43e2fbedd1242ac52f88d7ff2ac8e2da36a54aa6974438b20c75466f2bdc1",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.AlgebraicGeometry.QuasiCoherent.Coherator.GabberSubmodule": {
       "hash": "dab33b06630d2fa94d7284ed01bf460512ffb9c3b06e0e3290e987c4e9946754",
@@ -53027,6 +53458,10 @@
       "hash": "470bf8ff5653ebfbc61a8094d36b89d9e23fa0f979d1ef6a80728195c795f924",
       "tag": "local-12428-12555"
     },
+    "StacksFrontier.AlgebraicGeometry.Variety.Defs.Product": {
+      "hash": "0348dbf2f2d22dfd9b3f35038987f45c44aa1f3b2cadd36e2222fd37c7c71258",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.AlgebraicGeometry.Variety.Defs.Projective": {
       "hash": "9e4a773f73b74e32f7b020e2e3223bca28c7e0af70c3e8354e9dc92ef95068a0",
       "tag": "local-10380-10507"
@@ -53687,6 +54122,10 @@
       "hash": "f5932a90782537894253f3c35fe99e8fd9158039e5ec48bceea4e3ef6467b95f",
       "tag": "proof-51170989866-1"
     },
+    "StacksFrontier.CategoryTheory.Adjunction.BaseChangeSquareAction": {
+      "hash": "2252042ff2ffd5a21f8a44495ff4e90a1fd55a9b296cae968d7a0a8c699c0bf1",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.CategoryTheory.Adjunction.ConjugateCoproduct": {
       "hash": "9bcb43b1b064903e02f1a0ce23a6f131eb878ac0fe8981f904863e3a45aa40e2",
       "tag": "proof-51090627750-1"
@@ -53706,6 +54145,10 @@
     "StacksFrontier.CategoryTheory.Adjunction.LeftAdjointUniqTranspose": {
       "hash": "c588950216e568cbaf473670362b5b7b47e5eb212dbe2ac3b8fcbf7f2ac7f07c",
       "tag": "local-10508-10635"
+    },
+    "StacksFrontier.CategoryTheory.Adjunction.MateOfUnitSquare": {
+      "hash": "cf9507f09ccbde7eb282c8394ae594e4816e53fae4e54e4e8742c3d5e7d9eda0",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.CategoryTheory.Adjunction.MatePaste": {
       "hash": "c10c64119e3af02a7c989e2aa076930fe606601d4a10a8bea6121fd9d787e713",
@@ -57691,6 +58134,10 @@
       "hash": "0d19a083bd6840db0e7a0175fdef7ff8f805357b385f5c09deb6d0b789d826ad",
       "tag": "proof-51075182450-1"
     },
+    "StacksFrontier.CategoryTheory.Triangulated.GeneratorAdjunction": {
+      "hash": "ca722e37e9db6244d162fe16867efae6c59631e8941373d1e722508a91654721",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.CategoryTheory.Triangulated.Generators": {
       "hash": "4b53045d93a4ec046545ef4c6dacce5f4d51c6830f38c14dedb1eb88cf880ca2",
       "tag": "proof-51145531258-1"
@@ -57734,6 +58181,10 @@
     "StacksFrontier.CategoryTheory.Triangulated.Quotient": {
       "hash": "6a6018b8d3d776c124fe17747e816a7002b269940547800115bada57ea3c7fa4",
       "tag": "proof-51075182450-1"
+    },
+    "StacksFrontier.CategoryTheory.Triangulated.RightAdjointCoproducts": {
+      "hash": "665dc96fb88901c91783b6da9d779386720e46c6b9fed4e5d764d84b5df45975",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.CategoryTheory.Triangulated.WeakBrownRepresentability": {
       "hash": "b2921cb015c2db11e1f040f8d7869b376ffe29d4d59854c9b37bb6fe4b34150a",
@@ -58631,6 +59082,10 @@
       "hash": "aa5549f3f221ff045e09bf766a9eb8855c14e846c835936a3f43cdacdb420190",
       "tag": "local-10508-10635"
     },
+    "StacksFrontier.Homology.Devissage.DerivedHomCoproductsLargeUniverse": {
+      "hash": "05c88638e30789f2ee006a65553d939b9a5e4955100a012c414943d6e8678cc6",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.Homology.Eta.Cohomology": {
       "hash": "0d2f7e332802f70741be4db926390185b4e21d402af4f217beb2268e2d91f51c",
       "tag": "local-10252-10379"
@@ -58818,6 +59273,10 @@
     "StacksFrontier.Homology.HomotopyCategoryFiveLemma": {
       "hash": "d258822215c3cd8375ec014c0ff4aa7cfbf6947c5ad6fe4e5e442e3ea4bbfbd8",
       "tag": "proof-51185208925-1"
+    },
+    "StacksFrontier.Homology.Injectives.DerivedCategory.ArbitraryModel": {
+      "hash": "13824992def99824214c14347b497b15bce3b5cc9b5721541881836af69332fb",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.Homology.Injectives.DerivedCategory.DerivedLimit": {
       "hash": "09f196332266a2ec319c8f20e870db26d3520640c7fb16fc274caa76cc05ad90",
@@ -59047,6 +59506,10 @@
       "hash": "8b5aed32b0a4620a4c13b9f1ea8feb7b6cb7c9935064fd4451f3722d1eefcd6c",
       "tag": "proof-51145531258-1"
     },
+    "StacksFrontier.Homology.Perfect.CompactObjectAnyModel": {
+      "hash": "e42a1f4849b81f5213dd322c5bcd2904effe0d9b1cf769fd40f9b19f51dd2729",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.Homology.Perfect.Defs": {
       "hash": "84450c7825afd4e6368d43ee52742f4602ddd26a5509c0893c574657a88ae3b3",
       "tag": "proof-51126821363-1"
@@ -59170,6 +59633,10 @@
     "StacksFrontier.Homology.PseudoCoherent.FiniteFree": {
       "hash": "763bdf52942ae89baf744ed9feb4f9d894e99f7ecebb2b6bc4cb2b0981f16155",
       "tag": "proof-51126821363-1"
+    },
+    "StacksFrontier.Homology.PseudoCoherent.HomFlat": {
+      "hash": "db938a86cf7592e64f84af13764ddbcc4e36727af316803b413cf78f13dd368c",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.Homology.PseudoCoherent.Homology": {
       "hash": "9d7daa66ac8e82d6aa2fbeace8c463e8cd584ba133fc3d77cb2e3f686ddced6d",
@@ -59403,6 +59870,10 @@
       "hash": "c6462a4aa2f567da4fc54a6da3a565e195c7c759e4432c321def63bcb1fbdf53",
       "tag": "proof-51156772821-1"
     },
+    "StacksFrontier.Homology.Tor.BaseChangeIndependence.ComparisonComplexEquations": {
+      "hash": "adb5d985e3e93d994de007c20873f8638c93c5213a696f5ab2e1d5a0f97bf25a",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.Homology.Tor.BaseChangeIndependence.ComparisonEquations": {
       "hash": "8bb7a3741731c5628277c53aa94e079f0c8876f1c697e99447259717d4ea986a",
       "tag": "local-10892-11019"
@@ -59419,6 +59890,26 @@
       "hash": "f0c23fb5592025ca93ac11b45acada5a9881abe28841b3a172c3ad92ead94878",
       "tag": "proof-51170989866-1"
     },
+    "StacksFrontier.Homology.Tor.CrossProduct": {
+      "hash": "1fb42c2e7618dd794a3c0594ad0c26f30380e8167bd016714e359c30cc0c36dd",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.Homology.Tor.CrossProduct.Canonical": {
+      "hash": "58e0ef38a484db12141e9404d7294ef3661c2bde73e7a78dfe3c26623b02a198",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.Homology.Tor.CrossProduct.ChainComparison": {
+      "hash": "f4ad0a560594db55c0865b5b4ae18295dabdb9039829f09eabf6b28e5eb8488c",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.Homology.Tor.CrossProduct.DerivedProductAgreement": {
+      "hash": "6c87adaedb1d58337508b6dd09567a3d5562721b323551564ee3b6c01a4b8542",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.Homology.Tor.CrossProduct.System": {
+      "hash": "9208804dc79667d0c7611915758a5b55c03c3248e7ae436cc3ac6e9de9d08392",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.Homology.Tor.DerivedChangeOfRings": {
       "hash": "e85de4463a0fdc8e7cfa82279155540adc91b6bad8231e860d1e1365ca813f0e",
       "tag": "proof-51145531258-1"
@@ -59426,6 +59917,10 @@
     "StacksFrontier.Homology.Tor.DerivedChangeOfRingsAdjunction": {
       "hash": "91f88334d27f8c1ca54d1ab7bc7f3c3b47afd62b2324ec53c4ae6fde4f66ec60",
       "tag": "proof-51156772821-1"
+    },
+    "StacksFrontier.Homology.Tor.DerivedChangeOfRingsAdjunctionUnit": {
+      "hash": "36b7bff3399367b6b09b7fcd3a0254e365675dfd640fc485f0ca9a9758ca48e3",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.Homology.Tor.DerivedExtensionScalars": {
       "hash": "bb3ce88219da82435cb34643d0794f447b1804fa366d40ee3d1f3edd2f4a2740",
@@ -59451,6 +59946,10 @@
       "hash": "ff61b59a881fb7efab54a196d4a07e8ea72742c9705990fe8641ad15285d2a00",
       "tag": "proof-51170989866-1"
     },
+    "StacksFrontier.Homology.Tor.DerivedObjectProduct": {
+      "hash": "aa72439655e5288c5731d3c471df10cbdd61730c16652fa65de467ea241b9765",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.Homology.Tor.DerivedTensor": {
       "hash": "0c4f97b50569473827d89fbf6a96032164bf2009f9d01008550cd78049bc5100",
       "tag": "proof-51126821363-1"
@@ -59474,6 +59973,26 @@
     "StacksFrontier.Homology.Tor.DerivedTensorUniverse": {
       "hash": "032aaee4ec222dc0fffef93577b718100c4703079e03d62632c7d66e1e59f965",
       "tag": "proof-51126821363-1"
+    },
+    "StacksFrontier.Homology.Tor.GradedAlgebra": {
+      "hash": "e3f8faaa7fab314a5d5350ee2da44f4dbeac9712d6e79f036c9a081ae2f99f76",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.Homology.Tor.GradedAlgebra.Defs": {
+      "hash": "11a4561ea476405b52eb611c2909fac1707228274c922c2fa7d2e887fb764e15",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.Homology.Tor.GradedAlgebra.Existence": {
+      "hash": "bf8f51159712eae178a138aa0ba5295240d28d4614b2bc923693f61809dae349",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.Homology.Tor.GradedAlgebra.Functoriality": {
+      "hash": "18cc604d6277098c6ecb3ed1e7756a04602adf68d16225bf3fab2309760ed14a",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.Homology.Tor.GradedAlgebra.ResolutionProduct": {
+      "hash": "9ed5a03522b6c8fc737cbce56c7014f489f3d944c02c0ec43910266d4c9f7fe6",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.Homology.Tor.Independence": {
       "hash": "4746b2776840a2d1b4bdbed65cefd5cd0f4268e7f8b2a19aff4d42810b0f583e",
@@ -59502,6 +60021,10 @@
     "StacksFrontier.Homology.Tor.ProZero": {
       "hash": "15d9930d6f4a28d40d8988dc46c2d239693576b8ea49b7692d45232ac79bdc07",
       "tag": "proof-51079706941-1"
+    },
+    "StacksFrontier.Homology.Tor.Products": {
+      "hash": "4eb83c99a2d57e32b43d2d92a9712425aa6d45b343c463c91f6f432767cf1913",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.Homology.TorAmplitude.BaseChange": {
       "hash": "20feeb5e96bc6c0f4b5067f3ba01635881d6ad9b2b2ee7a5ef217c046c31029c",
@@ -59570,6 +60093,10 @@
     "StacksFrontier.Homology.TorAmplitude.Nilpotent": {
       "hash": "4bc562a8d36d7943594984f3d3d5874293bf4869d271d1b4ac5c05ec4c95c0d0",
       "tag": "proof-51185208925-1"
+    },
+    "StacksFrontier.Homology.TorAmplitude.NilpotentCertified": {
+      "hash": "53508c162a2098bba473ebbd5bd1276fa067959b728132a99639bfc63094f68d",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.Homology.TorAmplitude.ProjResKFlat": {
       "hash": "cd602adf8a0e0eddcd0b94d9cc9c194713892dc29c2a2c7d86d6880813da39ba",
@@ -61039,6 +61566,66 @@
       "hash": "05560b1dc1adb8f761792d2bcfb28a6c88a1aaa0bae293fa42b5827d5db9ae7f",
       "tag": "proof-51156772821-1"
     },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison": {
+      "hash": "860e2f340f64c41e3a0c012ffa47d75cb572e4a10a3a5444f8f5c3632eda01ea",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.AlgebraActionKFlat": {
+      "hash": "43b0eb71a10a9416919831a9adae66d6b77d283e689af56dec7821c16d843fcf",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.AlgebraActionReduction": {
+      "hash": "4e549919aabcc46cd928a2caaa1ca3e544dfed3d043d0f0a1cb040edd6af3c68",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.BridgeA.Basic": {
+      "hash": "3de305f9ab1c1bd1a785994566af457661b14577b83b44cdd2d058e897bd8b59",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.BridgeA.MateSquare": {
+      "hash": "0381acebb5ba8381077c54f15372460fbea1876291bd6442ffd18859ef13e576",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.BridgeA.Tensor": {
+      "hash": "5787d4c4fb66107ffdb37ef27bd18f19283e6f8c5b17952972ad179d6d81fae4",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ComparisonSquare": {
+      "hash": "ad855cb1a02260ea599350fa7ec86f0a3c94ca3088cf17e730671ab8a3ed0c53",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.FiniteTorDimension": {
+      "hash": "28a483793d20988b6dcd22214d2941031eced2d6952a18e1e67de971f7fb5ba9",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.MateReduction": {
+      "hash": "b8e69d35e85e3b5367c6e565af3329f4e98114dacf0d671ef80409d701c3489e",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ProjectionCompatibility": {
+      "hash": "d77487aea02a73fa3d2aee3afd3c247282abf3427f8ae9d586aae2b00304b064",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ProjectionCompatibilityCanonical": {
+      "hash": "b6739b3a3e30c6a5f126ac752b2aaa428e1e7111400602403c927a2fee8d96f8",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.ProjectionCompatibilityReduction": {
+      "hash": "1068d8bcd12a57c8dba822bdfd6d60812ea64de1fec91f3ef6f32a2b727f6dfb",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.RestrictionIsoComputation": {
+      "hash": "7ee9d1944f9fb0bd3d3668f6bbea8d7a94de5d89bc579ceeb8474c07242eceb0",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorMate": {
+      "hash": "0c5a1fabddb7fffc3b7d1a1ae8ad0912df0872b9e1ad417adadb9fd986076ab6",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.RingTheory.Dualizing.BaseChangeComparison.TensorMateFormula": {
+      "hash": "82ba416068258594d99a96a540b16b6c9ff7b215177e02f7dd4e75e9f94d6941",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.RingTheory.Dualizing.Biduality": {
       "hash": "3f6f28e87e05e92f2a12e91652380e35bfcd1a2b680fc6c28e83bc959f0c08f1",
       "tag": "proof-51156772821-1"
@@ -61063,6 +61650,14 @@
       "hash": "a2ebd7bae998e23e84aed2aeb981b4ee03403448b15c4e2e00e3a9304ef9acff",
       "tag": "proof-51156772821-1"
     },
+    "StacksFrontier.RingTheory.Dualizing.Complexes.TensorInvertible": {
+      "hash": "8c3ab3d433cbe6b1e890844d727323abf399321affe4ecbe7b25a01b8fea57eb",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.RingTheory.Dualizing.Complexes.Uniqueness": {
+      "hash": "bba59d59210369713a8113b1f30e836fe387da671bed37b301e1ccc35ffd52a1",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.RingTheory.Dualizing.DepthLemmas.Ext": {
       "hash": "9f70036f02ef51d77635950b6626c6251e66a56f11063da0c904d7b3139f1b78",
       "tag": "proof-51079706941-1"
@@ -61070,6 +61665,10 @@
     "StacksFrontier.RingTheory.Dualizing.DerivedHomAnyModel": {
       "hash": "a316dddae9d11682c009f8b3fc4bc39f505d008c8f3f4248bec29d43b3e7fb32",
       "tag": "proof-51156772821-1"
+    },
+    "StacksFrontier.RingTheory.Dualizing.DerivedHomBaseChange": {
+      "hash": "b313273f559d732bb407be61829194e2349cdf818ee2f7c3efe092ef8ae763d7",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.RingTheory.Dualizing.DerivedHomBaseChange.Conservative": {
       "hash": "9ec6a021e85a1d351287a58867fca24dcb3e46372aefc8ad8f01a329325619f2",
@@ -61139,6 +61738,10 @@
       "hash": "341632f0f3cb0a20e357dbbc36a597847f92367b4388266186d5d18f98d3feb2",
       "tag": "proof-51156772821-1"
     },
+    "StacksFrontier.RingTheory.Dualizing.DualizingComplexes.FaithfullyFlatDescent": {
+      "hash": "dce4ab894cc8c5c9af93e869fcbcf553661b69b05031172213c963ac9000d9f8",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.RingTheory.Dualizing.DualizingComplexes.MvPolynomialBaseChange": {
       "hash": "1053dca6626d7f4e49234e2e40ae0a29282713c0e81a6b266b30e84bf61daa94",
       "tag": "proof-51156772821-1"
@@ -61179,6 +61782,10 @@
       "hash": "8db6226b12a524a2d54bf6527b834234424545230f5f8236b1a28a44922be518",
       "tag": "proof-51156772821-1"
     },
+    "StacksFrontier.RingTheory.Dualizing.FlatLocalGorenstein": {
+      "hash": "24dfa8df1803f71bd9afc4aaf2190a0dc37fc493b4df2e038bcd7ea6b9a29b3c",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.RingTheory.Dualizing.Gluing": {
       "hash": "bddecb78aaf38fe98ef3eb459800bcaca5c4c8b41386e6250ce84990e43ce040",
       "tag": "proof-51156772821-1"
@@ -61186,6 +61793,10 @@
     "StacksFrontier.RingTheory.Dualizing.Gorenstein": {
       "hash": "28ed9284605efb39db93a7880baf2bf097fa329ab8ca142555b4f756088fba87",
       "tag": "proof-51156772821-1"
+    },
+    "StacksFrontier.RingTheory.Dualizing.GorensteinRingDualizing": {
+      "hash": "b6f855d2ad8f8e4af4ae052280d625b084af309a2254aa6e9d4b44fadb6cd9eb",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.RingTheory.Dualizing.LocalCohomology.Basic": {
       "hash": "d48463869b93e3018df607c21c493a9071d78736fa1c03870863e92f9ee82dca",
@@ -61199,9 +61810,25 @@
       "hash": "9f11ef6f5752304f1896c006bb2e1849c788012566489376b89fc0a9d54fbaa5",
       "tag": "proof-51126821363-1"
     },
+    "StacksFrontier.RingTheory.Dualizing.LocalCriterionInvertible": {
+      "hash": "03104600fb26840f7c085090a1f37f9cac4e02f42dadae18e475ff01200bf4cf",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.RingTheory.Dualizing.LocalizationAwayDualizing": {
+      "hash": "2eb3d3fd8e3b146d3e66e1a17193a3d3ed029c66edce4524f6666c12e4bcfb8d",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.RingTheory.Dualizing.LocalizationCriterion": {
       "hash": "7ec28337e50d427279396da74a9fbba81faa9d557775668c4c29760847d4287a",
       "tag": "proof-51156772821-1"
+    },
+    "StacksFrontier.RingTheory.Dualizing.LocalizationTransport": {
+      "hash": "c16a4dd4b99192fe9494388b8d6d9974d5ad7f012649c05b030f369ebf7242a1",
+      "tag": "local-13452-13579"
+    },
+    "StacksFrontier.RingTheory.Dualizing.LocallyShiftedSingle": {
+      "hash": "8739fbc64fbd7377e44370594e3c59d3f3b2b835806847823e286b012295be5c",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.RingTheory.Dualizing.MapDerivedCategory": {
       "hash": "c45056613299d13a19d8ce1d0ac7878c784f89e76367e238847165647da1b258",
@@ -61238,6 +61865,10 @@
     "StacksFrontier.RingTheory.Dualizing.TrivialDuality": {
       "hash": "2ed58a36a3e6174a4882aca701be9bcacca8dd2a5e4c3b79e33cb2bfa60d2efe",
       "tag": "proof-51156772821-1"
+    },
+    "StacksFrontier.RingTheory.Dualizing.TrivialDuality.BaseChange": {
+      "hash": "1f20f066d285083e3ddc0c855bf1af0b28ac65a7697fc4700911da4051bf01fd",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.RingTheory.Dualizing.TrivialDualityRing.Basic": {
       "hash": "1a62fb9317239e6aad2e5044f8fd3e055759b543b63c6aa3387fbbd8a8e6196d",
@@ -61406,6 +62037,10 @@
     "StacksFrontier.RingTheory.Excellent.Basic": {
       "hash": "6488d5321cd4ec716663d18f0cc7302b46968f13e7cdeae4c8515cd9fc35faa1",
       "tag": "proof-51170989866-1"
+    },
+    "StacksFrontier.RingTheory.Ext.BaseChange": {
+      "hash": "257dbe4f9dedb20526ffcffc9c10adb7142b765807ae46c9f0bd04ea5ba7045a",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.RingTheory.Ext.DerivedHomFiniteness": {
       "hash": "4c637959ca23fdd1d36038020df2eccc797987603481bba5b0d63bee7a1d4cdc",
@@ -66207,6 +66842,10 @@
       "hash": "6c62289d6d816503aea1516e331fe4fa9e77c16714d93cdca9c5f1c337250269",
       "tag": "proof-51156772821-1"
     },
+    "StacksFrontier.Topology.Sheaves.Cohomology.DerivedPushforward.AdjunctionUnitOnKFlat": {
+      "hash": "5730f59729806b837636dfcc2dd7a15556dcca677240037209f12031379cd915",
+      "tag": "local-13452-13579"
+    },
     "StacksFrontier.Topology.Sheaves.Cohomology.DerivedPushforward.BaseChangeMap": {
       "hash": "41360663b63350bfb8417b8c3abcf575a6740796f0605aba99e00982d6a93fc9",
       "tag": "local-10636-10763"
@@ -66282,6 +66921,10 @@
     "StacksFrontier.Topology.Sheaves.Cohomology.ExtensionByZero.DerivedAdjunction": {
       "hash": "5afad9fb1129215ff00630c8fbb329d9287da2b75ce32be17c1e9c6ab97d3612",
       "tag": "proof-51126821363-1"
+    },
+    "StacksFrontier.Topology.Sheaves.Cohomology.ExtensionByZero.MayerVietorisTriangle": {
+      "hash": "f6bc81064b8111a9678b4850dcee7af5f4ea2bac974611c2ef5c10b59c897cea",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.Topology.Sheaves.Cohomology.ExtensionByZero.RestrictionOfKInjectives": {
       "hash": "a8a920eb36d33d40bdb347f808c1a3f9f17e914b18cc0ddf2bda4ea60dd7f401",
@@ -66494,6 +67137,10 @@
     "StacksFrontier.Topology.Sheaves.Cohomology.Locality.DegreeZeroSections": {
       "hash": "58196b6e6afc8b54b5042eaa67067596d0b38d55fec05a156321a9430602aedd",
       "tag": "local-11148-11275"
+    },
+    "StacksFrontier.Topology.Sheaves.Cohomology.MayerVietoris.ExtSequence": {
+      "hash": "2b5b5ca61d2c286cdd2d1113a85b73ac622a7d1a65a0b326ce90458206f0ea58",
+      "tag": "local-13452-13579"
     },
     "StacksFrontier.Topology.Sheaves.Cohomology.MayerVietoris.LongExactSequence": {
       "hash": "427c3a88685d854e47b6d1738b90233153458f6a1c67abf17bd83dd80ddf892f",
@@ -67610,6 +68257,6 @@
   ],
   "smoke": false,
   "source": "d759079eeb1f37f8ae49e7c725b6b6838ac64a9e",
-  "tag": "local-13324-13451",
+  "tag": "local-13452-13579",
   "total": 17945
 }
