@@ -15,6 +15,15 @@ import cache
 
 REPO = "n-yamaguchi-0729/Stacks"
 SOURCE = "d759079eeb1f37f8ae49e7c725b6b6838ac64a9e"
+TOTAL = 64216
+
+
+def full_plan():
+    # Preserve every previously published chunk by keeping the original roots first.
+    plan = cache.make_plan((TOOLS / "targets.txt").read_text().split() + ["Stacks"])
+    if len(plan["order"]) != TOTAL or plan["order"][-2:] != ["StacksFrontier", "Stacks"]:
+        raise ValueError("Unexpected Stacks dependency graph")
+    return plan
 
 
 def validate(index, progress, plan):
@@ -99,7 +108,7 @@ def main():
     os.environ["LAKE_ARTIFACT_CACHE"] = "false"
     index = json.loads((HERE / "index.json").read_text())
     progress = json.loads((HERE / "progress.json").read_text())
-    plan = cache.make_plan((TOOLS / "targets.txt").read_text().split())
+    plan = full_plan()
     order = validate(index, progress, plan)
     names = select(order, plan["deps"], args.roots)
     print(f"{len(order)}/{index['total']} modules available, {len(names)} selected", flush=True)
