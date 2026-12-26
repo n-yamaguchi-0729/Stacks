@@ -37,10 +37,30 @@ def validate(index, progress, plan):
         raise ValueError("Progress and index disagree")
     if progress["complete"] and done != total:
         raise ValueError("Incomplete checkpoint marked complete")
-    order = plan["order"][:done]
+    # Existing checkpoints retain their exact order. Subsequent batches may
+    # prioritize a dependency-closed subset, preserving the full graph order
+    # within each batch. Reconstruct that order from the numeric ranges.
+    prefix = min(18205, done)
+    order = plan["order"][:prefix]
+    rank = {name: i for i, name in enumerate(plan["order"])}
+    later = []
+    for tag, chunk in chunks.items():
+        match = re.fullmatch(r"local-([0-9]+)-([0-9]+)", tag)
+        if match and int(match[1]) > prefix:
+            later.append((int(match[1]), tag))
+    for first, tag in sorted(later):
+        if first != len(order) + 1:
+            raise ValueError(f"Gap or overlap at {tag}")
+        order.extend(sorted(chunks[tag]["modules"], key=rank.__getitem__))
+    if len(order) != done or set(order) != set(entries):
+        raise ValueError("Wrong module set or duplicate entry")
+    seen = set()
     for name in order:
         if name not in entries or entries[name]["hash"] != plan["hashes"][name]:
             raise ValueError(f"Missing or changed module: {name}")
+        if not seen.issuperset(plan["deps"][name]):
+            raise ValueError(f"Missing or out-of-order dependency: {name}")
+        seen.add(name)
     tags = list(dict.fromkeys(entries[n]["tag"] for n in order))
     if set(tags) != set(chunks) or tags[-1] != index["tag"]:
         raise ValueError("Inconsistent chunk list")

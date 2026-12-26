@@ -4,6 +4,9 @@ This branch tracks all 64,216 Lean modules at
 [AxiomMath/Stacks d759079eeb1f](https://github.com/AxiomMath/Stacks/tree/d759079eeb1f37f8ae49e7c725b6b6838ac64a9e).
 It keeps the original 17,945 modules for the [first 12 targets](../cache-ci/targets.txt)
 in dependency order, then adds the remaining dependencies of `Stacks`.
+Each checkpoint includes all local dependencies of its indexed modules.
+Use the index to check availability, since independent batches may be
+prioritized in a different order from the imports in the umbrella file.
 [Progress](progress.json) counts the verified modules available in this commit.
 The full checkpoint is complete only when `complete` is true and the total
 is 64,216, including `StacksFrontier` and `Stacks`.
