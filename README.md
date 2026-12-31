@@ -6,6 +6,25 @@
 
 A Lean 4 (v4.37.0) formalization of [the Stacks Project](https://stacks.math.columbia.edu/), the open-source reference work on algebraic geometry, built on [Mathlib](https://github.com/leanprover-community/mathlib4). We have formalized every tag of the Stacks Project with formalizable content, and declarations are also tagged with the items of Grothendieck's *Éléments de géométrie algébrique* (EGA) and *Séminaire de géométrie algébrique* (SGA) that they prove (see §[EGA and SGA references](#ega-and-sga-references)). Examples, exercises and remarks that are not yet formalized are left as tasks for contributors (see §[Contributing](#contributing)). Lean's kernel checks every proof. There is no `sorry` and no `native_decide`.
 
+## Lean 4.37.0 proof cache
+
+This fork publishes incremental [Stacks releases](https://github.com/n-yamaguchi-0729/Stacks/releases).
+Use the source checkout on this branch with its pinned Lean and Mathlib versions,
+Python 3.11 or later, and `zstd`. The restore command needs no GitHub credentials.
+
+```sh
+lake exe cache get Mathlib
+python3 -B cache-release/restore.py --check-sources StacksFrontier.AlgebraicGeometry.Morphisms.Radicial
+python3 -B cache-release/restore.py StacksFrontier.AlgebraicGeometry.Morphisms.Radicial
+```
+
+The default [Linux ARM64 index](https://github.com/n-yamaguchi-0729/Stacks/releases/tag/stacks-4.37.0-arm64)
+includes the 36,577-module x86_64 baseline that was checked on ARM64, plus ARM64 additions.
+For Linux x86_64, use `--tag stacks-4.37.0-base` with a module in that baseline.
+For example, `StacksFrontier.Algebra.C1573Port.Category.ModuleCat.Sheaf.OverTerminalFullyFaithful`
+is present in both. See [restore options](cache-release/README.md) for earlier checkpoints,
+offline use and the [Hard Lefschetz entry points](cache-release/hard-lefschetz.txt).
+
 ## Structure
 
 `import Stacks` brings in both tiers. Every proof in either tier is kernel-checked; the tiers differ in who has reviewed the code.
