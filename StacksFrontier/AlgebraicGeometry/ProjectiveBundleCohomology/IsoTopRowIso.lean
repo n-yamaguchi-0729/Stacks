@@ -681,14 +681,14 @@ public theorem higherDirectImageSheafHomIso_hom_eq (k : ℕ) {d : ℤ}
   have := isFiniteLocallyFree_piece E hqE hfree k
   have := Stacks.AlgebraicGeometry.ReflexiveModules.isFiniteLocallyFree_dualSheaf _
     (isFiniteLocallyFree_piece E hqE hfree k)
-  by dsimp only [higherDirectImageSheafHomIso, bundleAlgebra, bundle, bundlePushforward]; rfl
+  rfl
 
 /-- The diagram chase behind `topRowIso_naturality_of_le`. -/
 private theorem row_chase {C : Type*} [Category C] {P P₁ P₂ P₃ P₄ P₅ Q₁ Q₂ Q₃ R₁ Z Z' : C}
     {h₀ : P ⟶ P₁} {tw : P₁ ⟶ P₂} {c' : P₂ ⟶ P₃} {ψ' : P₃ ⟶ P₄} {i' : P₄ ⟶ P₅} {τ' : P₅ ⟶ Z'}
     {c : P ⟶ Q₁} {ψ : Q₁ ⟶ Q₂} {i : Q₂ ⟶ Q₃} {τ : Q₃ ⟶ Z} {m : Z ⟶ Z'} {h : Q₂ ⟶ R₁}
     {g : R₁ ⟶ P₄} {x : Q₃ ⟶ Z'}
-    (hI : c ≫ ψ ≫ h ≫ g = h₀ ≫ tw ≫ c' ≫ ψ') (hL₁ : h ≫ g ≫ i' ≫ τ' = i ≫ x)
+    (hL₁ : h ≫ g ≫ i' ≫ τ' = i ≫ x) (hI : c ≫ ψ ≫ h ≫ g = h₀ ≫ tw ≫ c' ≫ ψ')
     (hL₂ : i ≫ x = i ≫ τ ≫ m) :
     (h₀ ≫ tw) ≫ c' ≫ ψ' ≫ i' ≫ τ' = (c ≫ ψ ≫ i ≫ τ) ≫ m := by
   simp only [Category.assoc]
@@ -705,20 +705,36 @@ public theorem topRowIso_naturality_of_le {d : ℤ} (h : d ≤ -(n : ℤ) - 1) :
       (topRowIso E hqE D hn hfree d).hom ≫ topRowTargetMap hfree hfree' e d := by
   have := isQuasicoherent_of_isFiniteLocallyFreeOfRank E hfree
   have := isQuasicoherent_of_isFiniteLocallyFreeOfRank E' hfree'
-  have hA := isFiniteLocallyFree_piece E hqE hfree (-(n : ℤ) - 1 - d).toNat
-  have hA' := isFiniteLocallyFree_piece E' hqE' hfree' (-(n : ℤ) - 1 - d).toNat
-  have := Stacks.AlgebraicGeometry.ReflexiveModules.isFiniteLocallyFree_dualSheaf _ hA
-  have := Stacks.AlgebraicGeometry.ReflexiveModules.isFiniteLocallyFree_dualSheaf _ hA'
-  have hk : (((-(n : ℤ) - 1 - d).toNat : ℕ) : ℤ) = -(n : ℤ) - 1 - d := by omega
-  have hd : d + (((-(n : ℤ) - 1 - d).toNat : ℕ) : ℤ) = -(n : ℤ) - 1 := by omega
-  have hd' : ((((-(n : ℤ) - 1 - d).toNat : ℕ) : ℤ)) + d = -(n : ℤ) - 1 := by omega
-  rw [topRowIso_hom_of_le E hqE D hn hfree h, topRowIso_hom_of_le E' hqE' D' hn hfree' h,
-    higherDirectImageIsoMap,
-    higherDirectImageSheafHomIso_hom_eq hfree D hn _ hk hd',
-    higherDirectImageSheafHomIso_hom_eq hfree' D' hn _ hk hd']
-  exact row_chase (topRowCurry_iso' hfree hfree' e D D' _ hd)
-    (topRowProjectionTail_iso hfree hfree' e D D' hn _ hk)
-    (topRowDualTail_iso hfree hfree' e D D' hn _ hk)
+  -- Work at an arbitrary nonnegative degree until the last substitution.
+  have factored (k : ℕ) (hk : (k : ℤ) = -(n : ℤ) - 1 - d)
+      (hd : d + k = -(n : ℤ) - 1) (hd' : (k : ℤ) + d = -(n : ℤ) - 1) :
+      higherDirectImageIsoMap hfree hfree' e D D' (n : ℤ) d ≫
+          ((bundlePushforward E' hqE').rightDerivedPlus (n : ℤ)).map
+            (twistPairingCurry E' hqE' D' k d (-(n : ℤ) - 1) hd) ≫
+          (higherDirectImageSheafHomIso E' hqE' D' hn hfree' k d hd').hom =
+        (((bundlePushforward E hqE).rightDerivedPlus (n : ℤ)).map
+            (twistPairingCurry E hqE D k d (-(n : ℤ) - 1) hd) ≫
+          (higherDirectImageSheafHomIso E hqE D hn hfree k d hd').hom) ≫
+        topRowTargetMap hfree hfree' e d := by
+    have hA := isFiniteLocallyFree_piece E hqE hfree k
+    have hA' := isFiniteLocallyFree_piece E' hqE' hfree' k
+    have := Stacks.AlgebraicGeometry.ReflexiveModules.isFiniteLocallyFree_dualSheaf _ hA
+    have := Stacks.AlgebraicGeometry.ReflexiveModules.isFiniteLocallyFree_dualSheaf _ hA'
+    have combine {A B P Q Z Z' : S.Modules} {u : A ⟶ B} {v : Z ⟶ Z'}
+        {c : A ⟶ P} {c' : B ⟶ Q} {b f : P ⟶ Z} {b' f' : Q ⟶ Z'}
+        (hrow : u ≫ c' ≫ f' = (c ≫ f) ≫ v) (hb : b = f) (hb' : b' = f') :
+        u ≫ c' ≫ b' = (c ≫ b) ≫ v := by
+      rw [hb, hb']
+      exact hrow
+    have hI := topRowCurry_iso' hfree hfree' e D D' k hd
+    have hL₁ := topRowProjectionTail_iso hfree hfree' e D D' hn k hk
+    have hL₂ := topRowDualTail_iso hfree hfree' e D D' hn k hk
+    have hrow := row_chase hL₁ hI hL₂
+    exact combine hrow
+      (higherDirectImageSheafHomIso_hom_eq hfree D hn k hk hd')
+      (higherDirectImageSheafHomIso_hom_eq hfree' D' hn k hk hd')
+  rw [topRowIso_hom_of_le E hqE D hn hfree h, topRowIso_hom_of_le E' hqE' D' hn hfree' h]
+  exact factored (-(n : ℤ) - 1 - d).toNat (by omega) (by omega) (by omega)
 
 end Final
 
