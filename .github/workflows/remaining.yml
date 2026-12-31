@@ -1,0 +1,74 @@
+name: Stacks ARM64 remaining modules
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: stacks-arm64-release
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.repository == 'n-yamaguchi-0729/Stacks' && github.ref == 'refs/heads/main' && !github.event.repository.private
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 340
+    permissions:
+      contents: write
+    outputs:
+      more: ${{ steps.progress.outputs.more }}
+    env:
+      LAKE_ARTIFACT_CACHE: 'false'
+      LEAN_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Check disposable ARM64 runner and free space
+        run: |
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          test "$(uname -m)" = aarch64
+          df -h .
+          if (( $(df -Pk . | awk 'NR==2 {print $4}') < 70000000 )); then
+            sudo rm -rf -- /usr/local/lib/android /usr/share/dotnet /usr/local/.ghcup /usr/share/swift /opt/hostedtoolcache/CodeQL
+          fi
+          df -h .
+      - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c
+        with:
+          auto-config: 'false'
+          build: 'false'
+          test: 'false'
+          lint: 'false'
+          use-github-cache: 'false'
+          use-mathlib-cache: 'false'
+      - name: Restore pinned Mathlib
+        run: |
+          lean --version
+          lake exe cache get Mathlib
+          lake exe cache clean!
+          git diff --exit-code -- lakefile.toml lake-manifest.json lean-toolchain
+          df -h .
+      - name: Restore existing dependencies and publish only new modules
+        id: progress
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -Bu cache-release/remaining.py
+  advance:
+    needs: build
+    if: needs.build.outputs.more == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - name: Continue on a fresh runner from the newest published index
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for delay in 2 10 30; do
+            if gh workflow run remaining.yml -R "$GITHUB_REPOSITORY" --ref main; then exit 0; fi
+            sleep "$delay"
+          done
+          exit 1
