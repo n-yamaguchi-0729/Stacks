@@ -130,19 +130,13 @@ variable {X : TopCat.{u}} {Oc : Sheaf (Opens.grothendieckTopology ↥X) CommRing
   {F G H : SheafOfModules.{u} (ringSheafOfComm Oc)}
 
 /-- **The stalk map of a composite is the composite of the stalk maps**, read on an element of
-the stalk. Every element of a stalk is a germ, where both sides are the germ of the image of a
-section under the composite. -/
+the stalk. Apply preservation of composition by the stalk functor to the given element. -/
 theorem stalkMapL_comp (y : ↥X) (v : F ⟶ G) (w : G ⟶ H)
     (z : ↑(TopCat.Presheaf.stalk F.val.presheaf y)) :
     PresheafOfModules.stalkMapL y (v ≫ w).val z =
-      PresheafOfModules.stalkMapL y w.val (PresheafOfModules.stalkMapL y v.val z) := by
-  refine (TopCat.Presheaf.exists_germ_eq F.val.presheaf z).elim fun U h1 => h1.elim fun hU h2 =>
-    h2.elim fun s hs => ?_
-  subst hs
-  refine Eq.trans (PresheafOfModules.stalkMapL_germ y (v ≫ w).val U hU s) ?_
-  refine Eq.trans (PresheafOfModules.stalkMapL_germ y w.val U hU (v.val.app (op U) s)).symm ?_
-  exact congrArg (PresheafOfModules.stalkMapL y w.val)
-    (PresheafOfModules.stalkMapL_germ y v.val U hU s).symm
+      PresheafOfModules.stalkMapL y w.val (PresheafOfModules.stalkMapL y v.val z) :=
+  congrArg (fun φ : _ ⟶ _ => ModuleCat.Hom.hom φ z)
+    ((AlgebraicGeometry.SheafOfModules.stalkFunctor (ringSheafOfComm Oc) y).map_comp v w)
 
 /-- **A morphism of sheaves of modules all of whose stalk maps vanish is zero.** A section of a
 sheaf all of whose germs vanish is zero, and the germ of the image of a section is the stalk map
@@ -218,6 +212,28 @@ theorem stalkMapL_factorThruMono (u : H ⟶ G) (hu : Mono u) (v : F ⟶ G)
   exact congrArg (fun φ : F ⟶ G => PresheafOfModules.stalkMapL y φ.val z)
     (factorThruMono_comp u hu v hv)
 
+/-- The factorization packaged with its composition law. -/
+def factorWithLaw (u : H ⟶ G) (hu : Mono u) (v : F ⟶ G)
+    (hv : ∀ (y : ↥X) (z : ↑(TopCat.Presheaf.stalk F.val.presheaf y)),
+      ∃ q, PresheafOfModules.stalkMapL y u.val q = PresheafOfModules.stalkMapL y v.val z) :
+    { f : F ⟶ H // f ≫ u = v } :=
+  ⟨factorThruMono u hu v hv, factorThruMono_comp u hu v hv⟩
+
+private theorem stalkMapL_of_comp (u : H ⟶ G) (hu : Mono u) (v : F ⟶ G)
+    (f : F ⟶ H) (hcomp : f ≫ u = v)
+    (y : ↥X) (z : ↑(TopCat.Presheaf.stalk F.val.presheaf y))
+    (q : ↑(TopCat.Presheaf.stalk H.val.presheaf y))
+    (hq : PresheafOfModules.stalkMapL y u.val q = PresheafOfModules.stalkMapL y v.val z) :
+    PresheafOfModules.stalkMapL y f.val z = q := by
+  have hmono := (AlgebraicGeometry.SheafOfModules.mono_iff_injective_stalkMap u).1 hu y
+  have hinj : Function.Injective (PresheafOfModules.stalkMapL y u.val) := fun a b hab =>
+    hmono (((SheafOfModules.stalkMap_hom_eq_stalkMapL y u a).trans hab).trans
+      (SheafOfModules.stalkMap_hom_eq_stalkMapL y u b).symm)
+  refine hinj (Eq.trans ?_ hq.symm)
+  refine Eq.trans (stalkMapL_comp y f u z).symm ?_
+  exact congrArg (fun φ : F ⟶ G => PresheafOfModules.stalkMapL y φ.val z)
+    hcomp
+
 end Factor
 
 /-! ### The quotient arrow of the filtration, and short exactness -/
@@ -274,6 +290,15 @@ theorem stalkMapL_exteriorPowerMap_projFormsStalkEquiv_symm (p : ℕ)
     ((projFormsStalkEquiv R n p x).apply_symm_apply _)) ?_
   exact (eulerWedgeStalkEquivSelf_stalkMapL_eulerWedgeContraction R n p x w).symm
 
+/-- The Euler quotient with its defining equality. -/
+def eulerWedgeQuotientWithLaw (p : ℕ) :=
+  factorWithLaw (Oc := ProjectiveSpectrum.Proj.structureSheaf (polyGrading R n))
+    (Scheme.Modules.exteriorPowerMap (X := AlgebraicGeometry.Proj (polyGrading R n))
+      (eulerFirstArrow R n) ((p : ℕ) : ℤ))
+    (mono_exteriorPowerMap_eulerFirstArrow R n p)
+    (eulerWedgeContraction R n p)
+    fun y q => ⟨_, stalkMapL_exteriorPowerMap_projFormsStalkEquiv_symm R n p y q⟩
+
 /-- **The quotient arrow `b : ⋀^{p+1}(𝒪_X(-1)^{⊕ (n+1)}) ⟶ ⋀^p Ω_{X/R}` of the exterior-power
 filtration of the Euler sequence.**
 
@@ -283,12 +308,7 @@ value of the contraction is a value of that monomorphism, by
 `stalkMapL_exteriorPowerMap_projFormsStalkEquiv_symm`. -/
 @[sga "7 XI 1.1"]
 def eulerWedgeQuotient (p : ℕ) :=
-  factorThruMono (Oc := ProjectiveSpectrum.Proj.structureSheaf (polyGrading R n))
-    (Scheme.Modules.exteriorPowerMap (X := AlgebraicGeometry.Proj (polyGrading R n))
-      (eulerFirstArrow R n) ((p : ℕ) : ℤ))
-    (mono_exteriorPowerMap_eulerFirstArrow R n p)
-    (eulerWedgeContraction R n p)
-    fun y q => ⟨_, stalkMapL_exteriorPowerMap_projFormsStalkEquiv_symm R n p y q⟩
+  (eulerWedgeQuotientWithLaw R n p).val
 
 /-- **The defining property of the quotient arrow**: followed by `⋀^p` of the first arrow of the
 Euler sequence it is the Koszul contraction. That arrow is a monomorphism, so this determines
@@ -297,7 +317,7 @@ theorem eulerWedgeQuotient_comp_exteriorPowerMap (p : ℕ) :
     eulerWedgeQuotient R n p ≫ Scheme.Modules.exteriorPowerMap
         (X := AlgebraicGeometry.Proj (polyGrading R n)) (eulerFirstArrow R n) ((p : ℕ) : ℤ) =
       eulerWedgeContraction R n p :=
-  factorThruMono_comp _ _ _ _
+  (eulerWedgeQuotientWithLaw R n p).property
 
 /-- **The stalk of the quotient arrow is the stalkwise projection of the filtration**, under the
 comparison isomorphism `(⋀^p Ω_{X/R})ₓ ≅ ⋀^p(Ω_x)` of Tag 01CH. Every statement about the
@@ -310,10 +330,16 @@ theorem projFormsStalkEquiv_stalkMapL_eulerWedgeQuotient (p : ℕ)
       eulerWedgeStalkProj R n p x w := by
   have h : PresheafOfModules.stalkMapL x (eulerWedgeQuotient R n p).val w =
       (projFormsStalkEquiv R n p x).symm (eulerWedgeStalkProj R n p x w) :=
-    stalkMapL_factorThruMono (Oc := ProjectiveSpectrum.Proj.structureSheaf (polyGrading R n))
-      _ _ _ _ x w _ (stalkMapL_exteriorPowerMap_projFormsStalkEquiv_symm R n p x w)
-  refine Eq.trans (congrArg (projFormsStalkEquiv R n p x) h) ?_
-  exact (projFormsStalkEquiv R n p x).apply_symm_apply _
+    stalkMapL_of_comp (Oc := ProjectiveSpectrum.Proj.structureSheaf (polyGrading R n))
+      (Scheme.Modules.exteriorPowerMap (X := AlgebraicGeometry.Proj (polyGrading R n))
+        (eulerFirstArrow R n) ((p : ℕ) : ℤ))
+      (mono_exteriorPowerMap_eulerFirstArrow R n p)
+      (eulerWedgeContraction R n p)
+      (eulerWedgeQuotient R n p) (eulerWedgeQuotient_comp_exteriorPowerMap R n p)
+      x w ((projFormsStalkEquiv R n p x).symm (eulerWedgeStalkProj R n p x w))
+      (stalkMapL_exteriorPowerMap_projFormsStalkEquiv_symm R n p x w)
+  exact (congrArg (projFormsStalkEquiv R n p x) h).trans
+    ((projFormsStalkEquiv R n p x).apply_symm_apply (eulerWedgeStalkProj R n p x w))
 
 /-- **The exterior-power filtration is a complex**: `⋀^{p+1}` of the first arrow of the Euler
 sequence followed by the quotient arrow is zero. Vanishing is stalkwise, and at a stalk this is
