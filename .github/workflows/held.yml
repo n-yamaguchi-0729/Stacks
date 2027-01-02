@@ -1,0 +1,62 @@
+name: Stacks isolated ARM64 builds
+on:
+  push:
+    branches: ['build/arm64-held-63010']
+permissions:
+  contents: read
+jobs:
+  check:
+    if: github.repository == 'n-yamaguchi-0729/Stacks' && !github.event.repository.private
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 225
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [1, 2, 3, 4, 5, 6, 7]
+    env:
+      LEAN_NUM_THREADS: '1'
+      LAKE_ARTIFACT_CACHE: 'false'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Prepare disposable ARM64 runner
+        run: |
+          set -euo pipefail
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          test "$(uname -m)" = aarch64
+          if (( $(sysctl -n vm.max_map_count) < 1048576 )); then sudo sysctl -w vm.max_map_count=1048576; fi
+          if (( $(df -Pk . | awk 'NR==2 {print $4}') < 70000000 )); then
+            sudo rm -rf -- /usr/local/lib/android /usr/share/dotnet /usr/local/.ghcup /usr/share/swift /opt/hostedtoolcache/CodeQL
+          fi
+          df -h .
+          free -h
+      - uses: leanprover/lean-action@f061402b660e0c34644504b324e830f2991d4865
+        with:
+          auto-config: 'false'
+          build: 'false'
+          test: 'false'
+          lint: 'false'
+          use-mathlib-cache: 'false'
+          use-github-cache: 'false'
+      - name: Restore pinned Mathlib
+        run: |
+          set -euo pipefail
+          lean --version
+          lake exe cache get Mathlib
+          lake exe cache clean!
+          git diff --exit-code -- lean-toolchain lakefile.toml lake-manifest.json
+          df -h .
+      - name: Build each selected target and recheck Lake traces
+        run: |
+          ulimit -s 65536
+          python3 -Bu cache-release/held.py ${{ matrix.group }}
+      - name: Retain verified objects and diagnostics
+        if: always() && !cancelled()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: arm-held-${{ matrix.group }}
+          path: collected/
+          retention-days: 7
+          compression-level: 0
+          if-no-files-found: warn

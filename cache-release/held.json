@@ -1,0 +1,37 @@
+{
+  "1": {
+    "StacksFrontier.AlgebraicGeometry.ProjectiveBundle.Completion.VectorBundle": "a8d9a52c928f017967be02aa0cfefa48506c6fca9c31aeddf2fd4a3997ffa3c5",
+    "StacksFrontier.AlgebraicGeometry.Constructions.ProjConeTwistPuncturedGlobalMap": "fe3beea14005a34cf5af3d74f8d909bbfab8a376bf59883238cefa98e486702c",
+    "StacksFrontier.AlgebraicGeometry.ProjThetaCompare.ChartRefine": "94b1db92c383e9cb512159d156946a3dd9b9b8099bdb17f727cdc4fa42bea30f"
+  },
+  "2": {
+    "StacksFrontier.Topology.Sheaves.Modules.ModuleGlueing.RelativeProjTwistChartRefine": "1d17124560ed2613b6f62e32467576b7b48a4626c7090876c8d2380e2e0bb213",
+    "StacksFrontier.AlgebraicGeometry.TwistTensor.VeroneseChartBidegree": "f5cc525dae602e7c3a84b7169dfa0f1d9fd8761c78ca994f90ddd9436e9e52e3",
+    "StacksFrontier.AlgebraicGeometry.SectionRingProjTheta.TwistSquare": "16499a87fa9e8d18349fc6dd28cf0686a3f2e404beb180a666ed660e765953f7"
+  },
+  "3": {
+    "StacksFrontier.AlgebraicGeometry.Chow.ProjectiveCompletionChern.ChartBase": "7d0820ea558f8acf98cde8b25286120f000433a927dd38843afa8deeb26d56c8",
+    "StacksFrontier.AlgebraicGeometry.Spaces.RepresentedDefiningIdealSheafObject": "ca60b43ef53d002c925f4d179c274e738a915d227b95be743fdff79fa27684ba",
+    "StacksFrontier.AlgebraicGeometry.SectionRingProjQuasicoherent.PushforwardComparison": "e9c86ea6963f894369fb766e78255f6068914b36a00380c40ae65455db865e49"
+  },
+  "4": {
+    "StacksFrontier.AlgebraicGeometry.Quot.CoherentStackDeformationBridge.PullbackKernelSquare": "0d4dddee97a2b89b7844c365ff3150914083baf60ceb09f2164a764f8f3dd724",
+    "StacksFrontier.AlgebraicGeometry.Spaces.Perfect.ResolutionPropertyFinitePresentationReduction": "5eeb3dfd79998d65e516f428690e2688658d22225700b36dd0363da35e1cdfaa",
+    "StacksFrontier.AlgebraicGeometry.EtaleCohomology.BaseChangeHigher.StalkDeltaFunctors": "64b53c84d0e184c4f9d835007672c4b3f2b5dd7165eae0499cf37deb4b9d5605"
+  },
+  "5": {
+    "StacksFrontier.AlgebraicGeometry.EtaleCohomology.Trace.CompactSupportDegreeZeroBridgeTrace": "33fb8e1562a03f6cc3eb50ecf28e60a180b956a91c6eb557d03148645b68b08d",
+    "StacksFrontier.AlgebraicGeometry.EtaleCohomology.BaseChangeHigher.UnboundedHigherBaseChangeComparison": "3069719f0b4d59d8a37434ab1a3a921025002f698c8128f01542e6cc90374d7a",
+    "StacksFrontier.AlgebraicGeometry.Crystalline.BigLevelMilnor": "d8e6c36312ff6215d299b074cc732fa72692a34b14d922387ba932ba2f49844b"
+  },
+  "6": {
+    "StacksFrontier.AlgebraicGeometry.AffinePullbackComparisonComp": "ff6e4b67d72961dfbfda20447d5e93b27b9a8e43a97cabcddf4212b017a04ab5",
+    "StacksFrontier.AlgebraicGeometry.Spaces.SimplicialSpaces.FppfDescent": "869f64903e78c4a9647cc1a2265fdcf2709281f36ef136af48e68d43f4a12043",
+    "StacksFrontier.AlgebraicGeometry.Spaces.SimplicialSpaces.EtaleAugmentationComparison": "47d1b606d6483a239a4cf69e8bb5e886bd7a6e9a1731bfe9e5c2a0641646bbe3"
+  },
+  "7": {
+    "StacksFrontier.CategoryTheory.Sites.Hypercovering.GlobalEdgeNaturality": "40e19fc549fcb7cea7d5bd562f75dd33ae8223f41a180bead0b8a8dd020e32e6",
+    "StacksFrontier.CategoryTheory.Sites.Simplicial.AugmentationSpectralSequence": "09343106d5b9b50c098ffa92378e107f84dbc245152f73f7ef97adcc94a2d554",
+    "StacksFrontier.Deformation.Artin.Obstruction.SectionsFirstFactorIdentity": "9f81cc7250d920120e57b2354f303fc70b4ad9a28b4f0b190e7725ebd32fc7f3"
+  }
+}
