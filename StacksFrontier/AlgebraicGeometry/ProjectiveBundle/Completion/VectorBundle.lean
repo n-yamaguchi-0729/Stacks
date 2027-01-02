@@ -143,13 +143,21 @@ theorem ι_toCompletion (U : X.affineOpens) :
         toCompletion E = chartToCompletion (E := E) U.property :=
   colimit.ι_desc _ _
 
-/-- The chart `Spec Γ(U, Sym(ℰ)) ⟶ P` lies over the affine open `U`. -/
-theorem chartToCompletion_comp_projectiveCompletionProj (U : X.affineOpens) :
-    chartToCompletion (E := E) U.property ≫ projectiveCompletionProj E =
-      Spec.map ((Scheme.Modules.symmetricAlgebraSheaf X E).hom.hom.app (op U.val)) ≫
-        U.property.isoSpec.inv ≫ U.val.ι := by
-  have hchart := ((relativeProj (completionAlgebra E)).chart_isPullback U.val U.property).w
-  have hring : CommRingCat.ofHom ((GradedRing.projZeroRingHom'
+private theorem chartProjection_comp {R S A B : CommRingCat.{u}}
+    {Z P U X : Scheme.{u}} (f : R ⟶ S) (g : S ⟶ A) (h : A ⟶ B) (r : R ⟶ B)
+    (a : Spec A ⟶ Z) (q : Z ⟶ Spec S) (i : Z ⟶ P) (p : P ⟶ X)
+    (e : Spec R ⟶ U) (j : U ⟶ X) (hring : f ≫ g ≫ h = r)
+    (hchart : i ≫ p = (q ≫ Spec.map f ≫ e) ≫ j)
+    (hzero : a ≫ q = Spec.map g) :
+    (Spec.map h ≫ a ≫ i) ≫ p = Spec.map r ≫ e ≫ j := by
+  have hs : Spec.map h ≫ Spec.map g ≫ Spec.map f = Spec.map r := by
+    rw [← Spec.map_comp, ← Spec.map_comp, Category.assoc, hring]
+  rw [Category.assoc, Category.assoc, hchart, Category.assoc q, Category.assoc (Spec.map f),
+    ← Category.assoc a q, hzero, ← Category.assoc (Spec.map g) (Spec.map f),
+    ← Category.assoc (Spec.map h) (Spec.map g ≫ Spec.map f), hs]
+
+private theorem chartRingHom_comp (U : X.affineOpens) :
+    CommRingCat.ofHom ((GradedRing.projZeroRingHom'
         ((completionAlgebra E).grading U.val)).comp ((completionAlgebra E).strHom U.val)) ≫
       CommRingCat.ofHom (HomogeneousLocalization.fromZeroRingHom
         ((completionAlgebra E).grading U.val) (Submonoid.powers (infinitySection E U.val))) ≫
@@ -174,51 +182,32 @@ theorem chartToCompletion_comp_projectiveCompletionProj (U : X.affineOpens) :
     exact (congrArg (chartRingEquiv U.property).symm
       ((congrArg (HomogeneousLocalization.fromZeroRingHom _ _) hc).trans hz.symm)).trans
         ((chartRingEquiv_symm_mk U.property 0 _ _).trans (sectionsDehomogenize_strHom U.property r))
-  have hι : U.val.ι = (𝟙 _) ≫ U.val.ι := (Category.id_comp _).symm
-  calc chartToCompletion (E := E) U.property ≫ projectiveCompletionProj E
-      = Spec.map (CommRingCat.ofHom
-            (R := HomogeneousLocalization.Away ((completionAlgebra E).grading U.val)
-              (infinitySection E U.val))
-            (S := ((Scheme.Modules.symmetricAlgebraSheaf X E).right.obj.obj (op U.val) :
-              CommRingCat)) (chartRingEquiv U.property).symm.toRingHom) ≫
-          Proj.awayι ((completionAlgebra E).grading U.val) (infinitySection E U.val)
-            (infinitySection_mem E U.val) one_pos ≫
-          ((relativeProj (completionAlgebra E)).chart U.val U.property ≫
-            (relativeProj (completionAlgebra E)).toBase) := by
-        unfold chartToCompletion
-        simp only [Category.assoc]
-        rfl
-    _ = Spec.map (CommRingCat.ofHom
-            (R := HomogeneousLocalization.Away ((completionAlgebra E).grading U.val)
-              (infinitySection E U.val))
-            (S := ((Scheme.Modules.symmetricAlgebraSheaf X E).right.obj.obj (op U.val) :
-              CommRingCat)) (chartRingEquiv U.property).symm.toRingHom) ≫
-          (Proj.awayι ((completionAlgebra E).grading U.val) (infinitySection E U.val)
-            (infinitySection_mem E U.val) one_pos ≫ Proj.toSpecZero _) ≫
-          Spec.map (CommRingCat.ofHom ((GradedRing.projZeroRingHom'
-            ((completionAlgebra E).grading U.val)).comp ((completionAlgebra E).strHom U.val))) ≫
-          U.property.isoSpec.inv ≫ U.val.ι := by
-        rw [hchart]
-        simp only [Category.assoc]
-        rfl
-    _ = Spec.map ((Scheme.Modules.symmetricAlgebraSheaf X E).hom.hom.app (op U.val)) ≫
-          U.property.isoSpec.inv ≫ U.val.ι := by
-        have hspec : (Spec.map (CommRingCat.ofHom
-              (R := HomogeneousLocalization.Away ((completionAlgebra E).grading U.val)
-                (infinitySection E U.val))
-              (S := ((Scheme.Modules.symmetricAlgebraSheaf X E).right.obj.obj (op U.val) :
-                CommRingCat)) (chartRingEquiv U.property).symm.toRingHom) ≫
-            Spec.map (CommRingCat.ofHom (HomogeneousLocalization.fromZeroRingHom
-              ((completionAlgebra E).grading U.val)
-                (Submonoid.powers (infinitySection E U.val))))) ≫
-            Spec.map (CommRingCat.ofHom ((GradedRing.projZeroRingHom'
-              ((completionAlgebra E).grading U.val)).comp ((completionAlgebra E).strHom U.val))) =
-            Spec.map ((Scheme.Modules.symmetricAlgebraSheaf X E).hom.hom.app (op U.val)) := by
-          rw [Category.assoc, ← Spec.map_comp, ← Spec.map_comp, Category.assoc]
-          exact congrArg Spec.map hring
-        rw [Proj.awayι_toSpecZero]
-        exact (Category.assoc _ _ _).symm.trans ((Category.assoc _ _ _).symm.trans
-          (congrArg (· ≫ U.property.isoSpec.inv ≫ U.val.ι) hspec))
+
+/-- The chart `Spec Γ(U, Sym(ℰ)) ⟶ P` lies over the affine open `U`. -/
+theorem chartToCompletion_comp_projectiveCompletionProj (U : X.affineOpens) :
+    chartToCompletion (E := E) U.property ≫ projectiveCompletionProj E =
+      Spec.map ((Scheme.Modules.symmetricAlgebraSheaf X E).hom.hom.app (op U.val)) ≫
+        U.property.isoSpec.inv ≫ U.val.ι := by
+  exact chartProjection_comp
+    (CommRingCat.ofHom ((GradedRing.projZeroRingHom' ((completionAlgebra E).grading U.val)).comp
+      ((completionAlgebra E).strHom U.val)))
+    (CommRingCat.ofHom (HomogeneousLocalization.fromZeroRingHom
+      ((completionAlgebra E).grading U.val) (Submonoid.powers (infinitySection E U.val))))
+    (CommRingCat.ofHom
+      (R := HomogeneousLocalization.Away ((completionAlgebra E).grading U.val)
+        (infinitySection E U.val))
+      (S := ((Scheme.Modules.symmetricAlgebraSheaf X E).right.obj.obj (op U.val) : CommRingCat))
+      (chartRingEquiv U.property).symm.toRingHom)
+    ((Scheme.Modules.symmetricAlgebraSheaf X E).hom.hom.app (op U.val))
+    (Proj.awayι ((completionAlgebra E).grading U.val) (infinitySection E U.val)
+      (infinitySection_mem E U.val) one_pos)
+    (Proj.toSpecZero ((completionAlgebra E).grading U.val))
+    ((relativeProj (completionAlgebra E)).chart U.val U.property)
+    (projectiveCompletionProj E) U.property.isoSpec.inv U.val.ι
+    (chartRingHom_comp E U)
+    ((relativeProj (completionAlgebra E)).chart_isPullback U.val U.property).w
+    (Proj.awayι_toSpecZero ((completionAlgebra E).grading U.val) (infinitySection E U.val)
+      (infinitySection_mem E U.val) one_pos)
 
 /-- **`j` lies over `X`**: `j ≫ π = p`. -/
 @[reassoc (attr := simp)]
