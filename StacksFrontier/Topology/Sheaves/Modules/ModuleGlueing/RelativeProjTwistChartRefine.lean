@@ -88,6 +88,32 @@ open Stacks.SheafOfModules
 
 attribute [local instance] ProjectiveSpectrum.isPrime
 
+private theorem chartSectionCancel : ∀ {X : Scheme.{u}} (M : X.Modules) {U U' : X.Opens}
+    (g₁ : (op U : (TopologicalSpace.Opens X)ᵒᵖ) ⟶ op U')
+    (g₂ : (op U' : (TopologicalSpace.Opens X)ᵒᵖ) ⟶ op U) (w : ToType (M.val.obj (op U))),
+    (M.val.presheaf.map g₂) ((M.val.presheaf.map g₁) w) = w := by
+  intro X M U U' g₁ g₂ w
+  obtain rfl : U = U' := le_antisymm (leOfHom g₂.unop) (leOfHom g₁.unop)
+  obtain rfl : g₁ = 𝟙 _ := Subsingleton.elim _ _
+  obtain rfl : g₂ = 𝟙 _ := Subsingleton.elim _ _
+  simp
+  rfl
+
+private theorem chartSectionResEq : ∀ {X : Scheme.{u}} (M : X.Modules) {A B : X.Opens}
+    (hle : A ≤ B) (he : A = B)
+    (a : ToType (M.val.obj (op B))),
+    ((M.val.presheaf.map (homOfLE hle).op) a) = ((M.val.presheaf.map (eqToHom he).op) a) :=
+  fun M _ _ _ _ a => congrArg (fun k => (M.val.presheaf.map (Quiver.Hom.op k)) a)
+    (Subsingleton.elim _ _)
+
+private theorem chartTransposeComp {C D : Type*} [Category* C] [Category* D]
+    (F : D ⥤ C) {X V W : C} {Y Z : D} {a : X ⟶ F.obj Y} {u : X ⟶ V}
+    {v : V ⟶ F.obj Y} {p q : Y ⟶ Z} {g : F.obj Z ⟶ W} {f : F.obj Y ⟶ W}
+    {r t : X ⟶ W} (ha : a = u ≫ v) (he : p = q) (hf : f = F.map q ≫ g)
+    (hr : u ≫ v ≫ f = r) (ht : t = r) :
+    a ≫ F.map p ≫ g = t := by
+  rw [ha, he, ← hf, Category.assoc, hr, ht]
+
 variable (s : Situation.{u}) (n : ℤ)
 
 /-! ### Reading a section of `𝒪(n)` through a chart -/
@@ -107,17 +133,7 @@ public theorem twistSheafChartIso_hom_map_eqToHom (W : s.base.affineOpens)
     (relativeProjChart s W ⁻¹ᵁ V₀) _) ?_
   refine Eq.trans (congrArg _ (twistSectionsIso_restrict (twistTransition s n) W hV
     (le_of_eq p) a)) ?_
-  have hself : ∀ {X : Scheme.{u}} (M : X.Modules) {U U' : X.Opens}
-      (g₁ : (op U : (TopologicalSpace.Opens X)ᵒᵖ) ⟶ op U')
-      (g₂ : (op U' : (TopologicalSpace.Opens X)ᵒᵖ) ⟶ op U) (w : ToType (M.val.obj (op U))),
-      (M.val.presheaf.map g₂) ((M.val.presheaf.map g₁) w) = w := by
-    intro X M U U' g₁ g₂ w
-    obtain rfl : U = U' := le_antisymm (leOfHom g₂.unop) (leOfHom g₁.unop)
-    obtain rfl : g₁ = 𝟙 _ := Subsingleton.elim _ _
-    obtain rfl : g₂ = 𝟙 _ := Subsingleton.elim _ _
-    simp
-    rfl
-  exact hself (twistChart s n W) _ _ _
+  exact chartSectionCancel (twistChart s n W) _ _ _
 
 /-- **Reading a section of `𝒪(n)` on the chart over `W`, over an open inside that chart.** This is
 `Stacks.RelativeProj.Situation.twistSheafChartIso_hom_map_eqToHom` with the transport written as
@@ -130,17 +146,12 @@ public theorem twistSheafChartIso_hom_map_homOfLE (W : s.base.affineOpens)
         (((twistSheaf s n).val.presheaf.map
           (homOfLE ((relativeProjChart s W).image_preimage_le V)).op) a)
       = (twistSectionsIso (twistTransition s n) W hV).hom a := by
-  have hthin : ∀ {X : Scheme.{u}} (M : X.Modules) {A B : X.Opens} (hle : A ≤ B) (he : A = B)
-      (a : ToType (M.val.obj (op B))),
-      ((M.val.presheaf.map (homOfLE hle).op) a) = ((M.val.presheaf.map (eqToHom he).op) a) :=
-    fun M _ _ _ _ a => congrArg (fun k => (M.val.presheaf.map (Quiver.Hom.op k)) a)
-      (Subsingleton.elim _ _)
   have hV' : relativeProjChart s W ''ᵁ (relativeProjChart s W ⁻¹ᵁ V) = V :=
     Stacks.AlgebraicGeometry.TwistUnique.image_preimage_eq_self (relativeProjChart s W)
       (hV.trans_eq (Scheme.Hom.image_top_eq_opensRange (relativeProjChart s W)).symm)
   exact (congrArg (fun z => ((twistSheafChartIso s n W).hom.val.app
         (op (relativeProjChart s W ⁻¹ᵁ V))).hom z)
-    (hthin (twistSheaf s n) ((relativeProjChart s W).image_preimage_le V) hV' a)).trans
+    (chartSectionResEq (twistSheaf s n) ((relativeProjChart s W).image_preimage_le V) hV' a)).trans
     (twistSheafChartIso_hom_map_eqToHom s n W hV hV' a)
 
 /-- **The chart-refinement law of the glueing of `𝒪(n)`, as an identity of morphisms into a direct
@@ -189,11 +200,10 @@ public theorem twistPushforwardMap_eq_pushforwardTwistMap_comp :
                   W'.property) n)
         ≫ (Scheme.Modules.pushforwardCongr (relativeProjChart_transition s h)).hom.app
             (twistChart s n W) :=
-  (whisker_eq _ (eq_whisker
-      (Stacks.AlgebraicGeometry.PushforwardCocycle.pushforwardComp_hom_app_eq_id
-        (projInclusionMap s W.val W'.val h W.property W'.property) (relativeProjChart s W')
-        (twistChart s n W)) _)).trans
-    (whisker_eq _ (Category.id_comp _))
+  -- Evaluate on a section before comparing the two composites.
+  _root_.SheafOfModules.hom_ext (PresheafOfModules.hom_ext fun V =>
+    ModuleCat.hom_ext (LinearMap.ext fun x =>
+      twistPushforwardMap_apply s n h (V := V.unop) x))
 
 /-- **The chart-refinement law of the glueing of `𝒪(n)`.** For an inclusion `W ≤ W'` of affine
 opens of the base, the identification of `(chart W)^* 𝒪(n)` with the inverse image along
@@ -223,21 +233,15 @@ public theorem pullbackCongr_inv_comp_twistMap :
         (relativeProjChart s W)
     (relativeProjChart_transition s h) (twistSheaf s n) (twistChart s n W') (twistChart s n W)
     _ _ _ rfl).symm).trans ?_
-  refine Eq.trans (eq_whisker (Stacks.AlgebraicGeometry.Tag07ZGTwist.transpose_restrictIso
-    (relativeProjChart s W') (twistSheaf s n) (twistChart s n W')
-    (twistSheafChartIso s n W')) _) ?_
-  refine Eq.trans (whisker_eq _ (eq_whisker (congrArg
-    (fun z => (Scheme.Modules.pushforward (relativeProjChart s W')).map z)
+  exact chartTransposeComp (Scheme.Modules.pushforward (relativeProjChart s W'))
+    (Stacks.AlgebraicGeometry.Tag07ZGTwist.transpose_restrictIso
+      (relativeProjChart s W') (twistSheaf s n) (twistChart s n W') (twistSheafChartIso s n W'))
     (Stacks.ProjTwistComparison.transpose_twistMap (gradedSectionRestriction s W.val W'.val h)
-      (irrelevant_le_map_gradedSectionRestriction s W.val W'.val h W.property W'.property)
-          n)) _)) ?_
-  refine Eq.trans (whisker_eq _
-    (twistPushforwardMap_eq_pushforwardTwistMap_comp s n h).symm) ?_
-  refine Eq.trans (Category.assoc _ _ _) ?_
-  refine Eq.trans (restrictUnit_comp_twistSheafChartIso_twistPushforwardMap s n h) ?_
-  exact (Stacks.AlgebraicGeometry.Tag07ZGTwist.transpose_restrictIso
-    (relativeProjChart s W) (twistSheaf s n) (twistChart s n W)
-    (twistSheafChartIso s n W)).symm
+      (irrelevant_le_map_gradedSectionRestriction s W.val W'.val h W.property W'.property) n)
+    (twistPushforwardMap_eq_pushforwardTwistMap_comp s n h)
+    (restrictUnit_comp_twistSheafChartIso_twistPushforwardMap s n h)
+    (Stacks.AlgebraicGeometry.Tag07ZGTwist.transpose_restrictIso
+      (relativeProjChart s W) (twistSheaf s n) (twistChart s n W) (twistSheafChartIso s n W))
 
 end Stacks.RelativeProj.Situation
 
