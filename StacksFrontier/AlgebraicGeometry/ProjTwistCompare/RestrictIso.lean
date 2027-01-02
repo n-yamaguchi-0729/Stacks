@@ -197,6 +197,26 @@ isomorphism. -/
 alias isIso_pullbackAdjunction_unit_of_isIso :=
   Stacks.AlgebraicGeometry.RelativeProjChain.isIso_pullbackPushforwardAdjunction_unit_app
 
+private theorem twistIsoFromUnit {C D : Type*} [Category C] [Category D]
+    {F : C ⥤ D} {G : D ⥤ C} (adj : F ⊣ G) {X : C} {Y : D} (g : X ⟶ G.obj Y)
+    (hu : IsIso (adj.unit.app X)) (hg : IsIso ((adj.homEquiv X Y).symm g)) :
+    IsIso g := by
+  have h := (adj.homEquiv X Y).apply_symm_apply g
+  rw [adj.homEquiv_unit] at h
+  rw [← h]
+  exact @IsIso.comp_isIso _ _ _ _ _ _ _ hu
+    (@Functor.map_isIso _ _ _ _ _ _ G _ hg)
+
+private theorem twistIsoFromCounit {X Y : Scheme.{u}} (f : X ⟶ Y) [IsIso f]
+    (M : Y.Modules) (N : X.Modules)
+    (g : M ⟶ (Scheme.Modules.pushforward f).obj N) (hg : IsIso g) :
+    IsIso (((Scheme.Modules.restrictAdjunction f).homEquiv M N).symm g) := by
+  have hc : IsIso ((Scheme.Modules.restrictAdjunction f).counit.app N) :=
+    NatIso.isIso_app_of_isIso (Scheme.Modules.restrictAdjunction f).counit N
+  rw [(Scheme.Modules.restrictAdjunction f).homEquiv_counit]
+  exact @IsIso.comp_isIso _ _ _ _ _ _ _
+    (@Functor.map_isIso _ _ _ _ _ _ (Scheme.Modules.restrictFunctor f) g hg) hc
+
 section Iso
 
 variable [IsIso (AlgebraicGeometry.Proj.map ψ hψ)]
@@ -225,14 +245,10 @@ public theorem isIso_twistPushforwardMap (n : ℤ) [IsIso (twistMap 𝒜 ℬ ψ 
       ((Scheme.Modules.restrictFunctorIsoPullback (mapDomain 𝒜 ℬ ψ).ι).hom.app
         (twistingSheaf ℬ n))
   have h2 := isIso_pullbackAdjunction_unit_of_isIso (mapHom 𝒜 ℬ ψ) (twistingSheaf 𝒜 n)
-  have e := (((Scheme.Modules.pullbackPushforwardAdjunction (mapHom 𝒜 ℬ ψ)).homEquiv _ _
-    ).apply_symm_apply (twistPushforwardMap 𝒜 ℬ ψ n)).symm.trans
-    ((Scheme.Modules.pullbackPushforwardAdjunction (mapHom 𝒜 ℬ ψ)).homEquiv_unit _ _ _)
-  rw [e]
-  have h3 := Functor.map_isIso (Scheme.Modules.pushforward (mapHom 𝒜 ℬ ψ))
-    (((Scheme.Modules.pullbackPushforwardAdjunction (mapHom 𝒜 ℬ ψ)).homEquiv _ _).symm
-      (twistPushforwardMap 𝒜 ℬ ψ n))
-  exact @IsIso.comp_isIso _ _ _ _ _ _ _ h2 h3
+  exact twistIsoFromUnit (Scheme.Modules.pullbackPushforwardAdjunction (mapHom 𝒜 ℬ ψ))
+    (X := twistingSheaf 𝒜 n)
+    (Y := (Scheme.Modules.restrictFunctor (mapDomain 𝒜 ℬ ψ).ι).obj (twistingSheaf ℬ n))
+    (twistPushforwardMap 𝒜 ℬ ψ n) h2 h1
 
 include hψ hdom in
 /-- The pushed comparison `twistPushMap` is an isomorphism once the comparison is. -/
@@ -258,19 +274,9 @@ include hψ hdom in
 `twistPushMap` followed by the counit of restriction along an open immersion. -/
 public theorem isIso_restrictTwistMap (n : ℤ) [IsIso (twistMap 𝒜 ℬ ψ n)] :
     IsIso (restrictTwistMap 𝒜 ℬ ψ hψ hdom n) := by
-  have h0 := isIso_twistPushMap 𝒜 ℬ ψ hψ hdom n
-  have e := (Scheme.Modules.restrictAdjunction (AlgebraicGeometry.Proj.map ψ hψ)).homEquiv_counit
-    (twistingSheaf 𝒜 n) (twistingSheaf ℬ n) (twistPushMap 𝒜 ℬ ψ hψ hdom n)
-  unfold restrictTwistMap
-  rw [e]
-  have h1 := @Functor.map_isIso _ _ _ _ _ _
-    (Scheme.Modules.restrictFunctor (AlgebraicGeometry.Proj.map ψ hψ))
-    (twistPushMap 𝒜 ℬ ψ hψ hdom n) h0
-  have h2 : IsIso ((Scheme.Modules.restrictAdjunction (AlgebraicGeometry.Proj.map ψ hψ)).counit.app
-      (twistingSheaf ℬ n)) :=
-    NatIso.isIso_app_of_isIso (Scheme.Modules.restrictAdjunction
-      (AlgebraicGeometry.Proj.map ψ hψ)).counit _
-  exact @IsIso.comp_isIso _ _ _ _ _ _ _ h1 h2
+  exact twistIsoFromCounit (AlgebraicGeometry.Proj.map ψ hψ)
+    (twistingSheaf 𝒜 n) (twistingSheaf ℬ n)
+    (twistPushMap 𝒜 ℬ ψ hψ hdom n) (isIso_twistPushMap 𝒜 ℬ ψ hψ hdom n)
 
 /-- **The isomorphism `c^{-1}𝒪_{Proj 𝒜}(n) ≅ 𝒪_{Proj ℬ}(n)`** along `c = Proj.map ψ`, for `ψ`
 defined everywhere on `Proj ℬ` with `c` and every comparison `θ_n` of Tag 01MY isomorphisms. -/
