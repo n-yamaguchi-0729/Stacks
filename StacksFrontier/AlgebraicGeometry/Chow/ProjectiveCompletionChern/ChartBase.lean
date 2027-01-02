@@ -41,12 +41,19 @@ theorem coe_strZeroV (r : Γ(X, V)) :
   Stacks.AlgebraicGeometry.RelativeProj.GradedAlgebra.coe_strZero_apply
     (symAlg 𝒞).toGradedAlgebra ⟨V, hV⟩ r
 
+private theorem chartToAffineBase {Y X : Scheme.{u}} {V : X.Opens} (hV : IsAffineOpen V)
+    {R : CommRingCat.{u}} (a : Y ⟶ Spec R) (f : Γ(X, V) ⟶ R) :
+    (a ≫ Spec.map f ≫ hV.isoSpec.inv) ≫ V.ι = a ≫ Spec.map f ≫ hV.fromSpec := by
+  rw [Category.assoc, Category.assoc, hV.isoSpec_inv_ι]
+
 /-- The chart over `V` followed by the projection is the structure morphism of the chart. -/
 theorem chart_comp_proj :
     chart 𝒞 V hV ≫ proj 𝒞 =
       AlgebraicGeometry.Proj.toSpecZero ((symAlg 𝒞).grading V) ≫
         Spec.map (strZeroV 𝒞 hV) ≫ hV.fromSpec :=
-  Stacks.AlgebraicGeometry.RelativeProjMapDomain.chart_comp_toBase (symAlg 𝒞) V hV
+  (Stacks.AlgebraicGeometry.RelativeProjMapDomain.chart_comp_toBase (symAlg 𝒞) V hV).trans
+    (chartToAffineBase hV (AlgebraicGeometry.Proj.toSpecZero ((symAlg 𝒞).grading V))
+      (strZeroV 𝒞 hV))
 
 /-- The degree-zero structure map lands, under `Γ(V, Sym^*(𝒞 ⊕ 𝒪_X)) ≅ Sym_R(M × R)`, on the
 scalars. -/
@@ -95,6 +102,23 @@ theorem appLE_congr_of_eq {Y Z : Scheme.{u}} {f g : Y ⟶ Z} (h : f = g) (U : Z.
   subst h
   rfl
 
+private theorem chartSpecScalar {R S A : CommRingCat.{u}} (f : R ⟶ S) (φ : S ⟶ A) :
+    ((Scheme.ΓSpecIso R).inv ≫ (Spec.map f).appTop) ≫ (Scheme.ΓSpecIso S).hom ≫ φ =
+      f ≫ φ := by
+  rw [Category.assoc, Scheme.ΓSpecIso_naturality_assoc, Iso.inv_hom_id_assoc]
+
+private theorem chartAppIsoPullback {Y Z X : Scheme.{u}} (i : Y ⟶ Z) [IsOpenImmersion i]
+    (p : Z ⟶ X) (U : X.Opens) (W : Y.Opens) (h : i ''ᵁ W ≤ p ⁻¹ᵁ U)
+    (e : W ≤ (i ≫ p) ⁻¹ᵁ U) (r : Γ(X, U)) :
+    (i.appIso W).hom (Z.presheaf.map (homOfLE h).op (p.app U r)) =
+      (i ≫ p).appLE U W e r := by
+  have key : Z.presheaf.map (homOfLE h).op ≫
+      i.appLE (i ''ᵁ W) W (Scheme.Hom.preimage_image_eq _ _).ge =
+      i.appLE (p ⁻¹ᵁ U) W e :=
+    Scheme.Hom.map_appLE _ _ _
+  rw [Scheme.Hom.appIso_hom', Scheme.Hom.comp_appLE]
+  exact congrArg (fun φ => φ (p.app U r)) key
+
 /-- **The chart over `V` followed by the projection, on sections over `D₊(T)`**: a function `r`
 on `V` goes to `r / 1`. -/
 theorem chart_comp_proj_appLE
@@ -117,23 +141,9 @@ theorem chart_comp_proj_appLE
   have h1 := Stacks.BaseSectionDictionary.fromSpec_appLE_top hV e1
   have h3 := Stacks.BaseSectionDictionary.toSpecZero_appLE_basicOpen ((symAlg 𝒞).grading V)
     (chartT 𝒞 V).property one_pos le_top
-  have e3 : (Spec.map (strZeroV 𝒞 hV)).appLE ⊤ ⊤ le_top =
-      (Spec.map (strZeroV 𝒞 hV)).appTop := by
-    change (Spec.map (strZeroV 𝒞 hV)).app ⊤ ≫ (Spec _).presheaf.map
-      (homOfLE (le_top : (⊤ : (Spec (CommRingCat.of ((symAlg 𝒞).grading V 0))).Opens) ≤
-        _)).op = (Spec.map (strZeroV 𝒞 hV)).app ⊤
-    rw [show (homOfLE (le_top : (⊤ : (Spec (CommRingCat.of ((symAlg 𝒞).grading V 0))).Opens) ≤
-        _)).op = 𝟙 _ from Subsingleton.elim _ _]
-    exact (congrArg (Scheme.Hom.app (Spec.map (strZeroV 𝒞 hV)) ⊤ ≫ ·)
-      ((Spec (CommRingCat.of ((symAlg 𝒞).grading V 0))).presheaf.map_id _)).trans
-        (Category.comp_id _)
-  have e4 := Scheme.ΓSpecIso_naturality (strZeroV 𝒞 hV)
-  have e5 : ∀ {A : CommRingCat.{u}} (φ : CommRingCat.of ((symAlg 𝒞).grading V 0) ⟶ A),
-      ((Scheme.ΓSpecIso Γ(X, V)).inv ≫ (Spec.map (strZeroV 𝒞 hV)).appTop) ≫
-        (Scheme.ΓSpecIso (CommRingCat.of ((symAlg 𝒞).grading V 0))).hom ≫ φ =
-      strZeroV 𝒞 hV ≫ φ := fun φ => by
-    rw [Category.assoc, reassoc_of% e4, Iso.inv_hom_id_assoc]
-  exact (congrArg₂ (· ≫ ·) (congrArg₂ (· ≫ ·) h1 e3) h3).trans (e5 _)
+  have e3 := Stacks.BaseSectionDictionary.appTop_eq_appLE (Spec.map (strZeroV 𝒞 hV)) le_top
+  exact (congrArg₂ (· ≫ ·) (congrArg₂ (· ≫ ·) h1 e3) h3).trans
+    (chartSpecScalar (strZeroV 𝒞 hV) _)
 
 /-- **The pullback of a function on `V` to `W`, read in `Sym_R(M)`, is the scalar.** -/
 theorem coordRingEquiv_proj_app (r : Γ(X, V)) :
@@ -142,16 +152,8 @@ theorem coordRingEquiv_proj_app (r : Γ(X, V)) :
       algebraMap Γ(X, V) (SymmetricAlgebra Γ(X, V) Γ(𝒞, V)) r := by
   have e : chartD 𝒞 (V := V) ≤ (chart 𝒞 V hV ≫ proj 𝒞) ⁻¹ᵁ V := fun x hx =>
     openW_le 𝒞 hV ((Scheme.Hom.apply_mem_image_iff _).2 hx)
-  have hM : ((chart 𝒞 V hV).appIso (chartD 𝒞 (V := V))).hom
-      ((space 𝒞).presheaf.map (homOfLE (openW_le 𝒞 hV)).op ((proj 𝒞).app V r)) =
-        (chart 𝒞 V hV ≫ proj 𝒞).appLE V _ e r := by
-    have key : (space 𝒞).presheaf.map (homOfLE (openW_le 𝒞 hV)).op ≫
-        (chart 𝒞 V hV).appLE (chart 𝒞 V hV ''ᵁ chartD 𝒞 (V := V)) (chartD 𝒞 (V := V))
-          (Scheme.Hom.preimage_image_eq _ _).ge =
-        (chart 𝒞 V hV).appLE (proj 𝒞 ⁻¹ᵁ V) (chartD 𝒞 (V := V)) e :=
-      Scheme.Hom.map_appLE _ _ _
-    rw [Scheme.Hom.appIso_hom', Scheme.Hom.comp_appLE]
-    exact congrArg (fun φ => φ ((proj 𝒞).app V r)) key
+  have hM := chartAppIsoPullback (chart 𝒞 V hV) (proj 𝒞) V (chartD 𝒞 (V := V))
+    (openW_le 𝒞 hV) e r
   have hA : (AlgebraicGeometry.Proj.basicOpenIsoAway ((symAlg 𝒞).grading V)
       ((chartT 𝒞 V : (symAlg 𝒞).grading V 1) : (symAlg 𝒞).sectionRing V)
       (chartT 𝒞 V).property one_pos).inv ((chart 𝒞 V hV ≫ proj 𝒞).appLE V _ e r) =
@@ -163,7 +165,9 @@ theorem coordRingEquiv_proj_app (r : Γ(X, V)) :
       one_pos) _
   change chartAwayEquiv 𝒞 hV ((AlgebraicGeometry.Proj.basicOpenIsoAway _ _ (chartT 𝒞 V).property
     one_pos).inv (((chart 𝒞 V hV).appIso (chartD 𝒞 (V := V))).hom _)) = _
-  rw [hM, hA]
-  exact chartAwayEquiv_fromZeroRingHom 𝒞 hV r
+  exact (congrArg (fun z => chartAwayEquiv 𝒞 hV z)
+    ((congrArg (fun z =>
+        (AlgebraicGeometry.Proj.basicOpenIsoAway _ _ (chartT 𝒞 V).property one_pos).inv z)
+      hM).trans hA)).trans (chartAwayEquiv_fromZeroRingHom 𝒞 hV r)
 
 end Stacks.Chow.ProjectiveCompletion

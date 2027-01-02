@@ -223,6 +223,36 @@ theorem pullHom_eq_of_map_eq {X₀ P Y : C} {N : F.obj (.mk (op X₀))} (p₁ p�
       (op_toLoc_comp_eq hy₂)).inv.toNatTrans.app N) h
   simpa using this
 
+private theorem singletonDescentMapInjective {X Y : C} {f : X ⟶ Y}
+    (he : (F.toDescentData (fun _ : Unit => f)).IsEquivalence)
+    {M N : F.obj (.mk (op Y))} {a b : M ⟶ N}
+    (h : (F.map f.op.toLoc).toFunctor.map a = (F.map f.op.toLoc).toFunctor.map b) :
+    a = b := by
+  have := he
+  apply (F.toDescentData (fun _ : Unit => f)).map_injective
+  ext ⟨⟩
+  exact h
+
+private theorem singletonDescentMapLift {X Y : C} {f : X ⟶ Y}
+    (he : (F.toDescentData (fun _ : Unit => f)).IsEquivalence) (sq : ChosenPullback f f)
+    {M N : F.obj (.mk (op Y))}
+    (h : (F.map f.op.toLoc).toFunctor.obj M ⟶ (F.map f.op.toLoc).toFunctor.obj N)
+    (hcomm : (F.map sq.p₁.op.toLoc).toFunctor.map h ≫
+        descentSquareApp (F := F) sq N =
+      descentSquareApp (F := F) sq M ≫
+        (F.map sq.p₂.op.toLoc).toFunctor.map h) :
+    ∃ u : M ⟶ N, (F.map f.op.toLoc).toFunctor.map u = h := by
+  have := he
+  let φ : DescentData.ofObj (F := F) (f := fun _ : Unit => f) M ⟶
+      DescentData.ofObj N :=
+    { hom := fun _ => h
+      comm := fun _ q _ _ f₁ f₂ hf₁ hf₂ =>
+        descentComparison_comm_of_comm (F := F) (M := M) (N := N)
+          sq h hcomm q f₁ f₂ hf₁ hf₂ }
+  obtain ⟨u, hu⟩ := (F.toDescentData
+    (fun _ : Unit => f)).map_surjective φ
+  exact ⟨u, congrArg (fun t => DescentData.Hom.hom t ()) hu⟩
+
 end PullHom
 
 /-! ### Consequences of effective descent -/
@@ -244,10 +274,8 @@ theorem map_injective {X Y : AlgebraicSpaces B S hS} {f : X ⟶ Y}
     (hf : fppfSurjective B S hS f) {M N : spacesEtaleSheafCat B S hS Y} {a b : M ⟶ N}
     (h : (spacesEtaleInverseImage B S hS f).map a = (spacesEtaleInverseImage B S hS f).map b) :
     a = b := by
-  have := hdesc.isEquivalence hf
-  apply ((spacesEtalePseudofunctor B S hS).toDescentData (fun _ : Unit => f)).map_injective
-  ext ⟨⟩
-  exact h
+  exact singletonDescentMapInjective (F := spacesEtalePseudofunctor B S hS) (f := f)
+    (hdesc.isEquivalence hf) (M := M) (N := N) (a := a) (b := b) h
 
 /-- **Morphisms descend along fppf coverings**: a morphism between the inverse images of two
 sheaves which is compatible with the canonical comparisons over the fibre product is the inverse
@@ -261,16 +289,8 @@ theorem exists_map_eq {X Y : AlgebraicSpaces B S hS} {f : X ⟶ Y}
       descentSquareApp (F := spacesEtalePseudofunctor B S hS) sq M ≫
         ((spacesEtalePseudofunctor B S hS).map sq.p₂.op.toLoc).toFunctor.map h) :
     ∃ u : M ⟶ N, (spacesEtaleInverseImage B S hS f).map u = h := by
-  have := hdesc.isEquivalence hf
-  let φ : DescentData.ofObj (F := spacesEtalePseudofunctor B S hS) (f := fun _ : Unit => f) M ⟶
-      DescentData.ofObj N :=
-    { hom := fun _ => h
-      comm := fun _ q _ _ f₁ f₂ hf₁ hf₂ =>
-        descentComparison_comm_of_comm (F := spacesEtalePseudofunctor B S hS) (M := M) (N := N)
-          sq h hcomm q f₁ f₂ hf₁ hf₂ }
-  obtain ⟨u, hu⟩ := ((spacesEtalePseudofunctor B S hS).toDescentData
-    (fun _ : Unit => f)).map_surjective φ
-  exact ⟨u, congrArg (fun t => DescentData.Hom.hom t ()) hu⟩
+  exact singletonDescentMapLift (F := spacesEtalePseudofunctor B S hS) (f := f)
+    (hdesc.isEquivalence hf) sq (M := M) (N := N) h hcomm
 
 /-- **Descent data along fppf coverings are effective.** -/
 theorem exists_iso {X Y : AlgebraicSpaces B S hS} {f : X ⟶ Y}
