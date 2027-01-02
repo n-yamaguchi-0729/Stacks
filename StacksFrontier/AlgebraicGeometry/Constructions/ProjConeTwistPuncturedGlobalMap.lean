@@ -109,6 +109,19 @@ theorem awayToSection_degreeZeroRingMap_sigmaMulPsi {d e : ℕ} (hf : f ∈ 𝒜
         AlgebraicGeometry.Proj.basicOpen (grading 𝒜) (sigmaMulPsi 𝒜 g)) =>
     CommRingCat.Hom.hom φ z) h
 
+private theorem restrictionSquare {X Y : Scheme.{u}} (f : X ⟶ Y)
+    {U U' : Y.Opens} {V V' : X.Opens}
+    (e : V ≤ f ⁻¹ᵁ U) (e' : V' ≤ f ⁻¹ᵁ U')
+    (i : op U ⟶ op U') (j : op V ⟶ op V') :
+    Y.presheaf.map i ≫ f.appLE U' V' e' = f.appLE U V e ≫ X.presheaf.map j :=
+  (f.map_appLE e' i).trans (f.appLE_map e j).symm
+
+private theorem restrictionSquare_apply {R S T U : CommRingCat.{u}}
+    {a : R ⟶ S} {b : S ⟶ U} {c : R ⟶ T} {d : T ⟶ U}
+    (w : a ≫ b = c ≫ d) (r : R) :
+    b.hom (a.hom r) = d.hom (c.hom r) :=
+  ConcreteCategory.congr_hom w r
+
 /-- **Restriction to the chart of `U` commutes with restriction between two standard opens.**
 Both composites are `AlgebraicGeometry.Scheme.Hom.appLE` of the open immersion of `U` between
 the same pair of opens — `D₊(σ f · ψ f)` of `L` and the chart of `U` over `D₊(g)` — and the
@@ -121,17 +134,15 @@ theorem puncturedChartRestrict_restrict {d e : ℕ} (hf : f ∈ 𝒜 d) (hd : 0 
         puncturedChartRestrict 𝒜 e hg he =
       puncturedChartRestrict 𝒜 d hf hd ≫ (openUInL 𝒜).toScheme.presheaf.map
         ((Opens.map ((openUInL 𝒜).ι ≫ pi 𝒜).base).map (homOfLE hfg)).op := by
-  have h1 := Scheme.Hom.map_appLE (openUInL 𝒜).ι
-    (U := AlgebraicGeometry.Proj.basicOpen (grading 𝒜) (sigmaMulPsi 𝒜 g))
-    (V := ((openUInL 𝒜).ι ≫ pi 𝒜) ⁻¹ᵁ AlgebraicGeometry.Proj.basicOpen 𝒜 g)
+  exact restrictionSquare (openUInL 𝒜).ι
+    (U := AlgebraicGeometry.Proj.basicOpen (grading 𝒜) (sigmaMulPsi 𝒜 f))
+    (U' := AlgebraicGeometry.Proj.basicOpen (grading 𝒜) (sigmaMulPsi 𝒜 g))
+    (V := ((openUInL 𝒜).ι ≫ pi 𝒜) ⁻¹ᵁ AlgebraicGeometry.Proj.basicOpen 𝒜 f)
+    (V' := ((openUInL 𝒜).ι ≫ pi 𝒜) ⁻¹ᵁ AlgebraicGeometry.Proj.basicOpen 𝒜 g)
+    (puncturedPi_preimage_basicOpen 𝒜 d hf hd).le
     (puncturedPi_preimage_basicOpen 𝒜 e hg he).le
     (homOfLE (basicOpen_sigmaMulPsi_le_of_basicOpen_le 𝒜 hf hd hg he hfg)).op
-  have h2 := Scheme.Hom.appLE_map (openUInL 𝒜).ι
-    (U := AlgebraicGeometry.Proj.basicOpen (grading 𝒜) (sigmaMulPsi 𝒜 f))
-    (V := ((openUInL 𝒜).ι ≫ pi 𝒜) ⁻¹ᵁ AlgebraicGeometry.Proj.basicOpen 𝒜 f)
-    (puncturedPi_preimage_basicOpen 𝒜 d hf hd).le
     ((Opens.map ((openUInL 𝒜).ι ≫ pi 𝒜).base).map (homOfLE hfg)).op
-  exact h1.trans h2.symm
 
 /-- **The local punctured degreewise inclusion commutes with restriction to a smaller standard
 open.** This is the compatibility the gluing principle of [Stacks, Tag 009U] asks for. -/
@@ -145,34 +156,19 @@ theorem puncturedConeTwistApp_restrict (m : ℤ) {d e : ℕ} (hf : f ∈ 𝒜 d)
         (((twistingSheaf 𝒜 m).val.map (homOfLE hfg).op).hom s) =
       ((Stacks.Morphisms.pushforwardStructureSheaf ((openUInL 𝒜).ι ≫ pi 𝒜)).val.map
           (homOfLE hfg).op).hom ((puncturedConeTwistApp 𝒜 m d hf hd).hom s) := by
-  have key := ConcreteCategory.congr_hom (puncturedChartRestrict_restrict 𝒜 hf hd hg he hfg)
+  have key := restrictionSquare_apply (puncturedChartRestrict_restrict 𝒜 hf hd hg he hfg)
     ((AlgebraicGeometry.Proj.awayToSection (grading 𝒜) (sigmaMulPsi 𝒜 f)).hom
       (puncturedConeTwistAwayHom 𝒜 m d hf hd s))
-  simp only at key
-  have hL : (puncturedConeTwistApp 𝒜 m e hg he).hom
-        (((twistingSheaf 𝒜 m).val.map (homOfLE hfg).op).hom s) =
-      (puncturedChartRestrict 𝒜 e hg he).hom
-        (((AlgebraicGeometry.Proj (grading 𝒜)).presheaf.map
-            (homOfLE (basicOpen_sigmaMulPsi_le_of_basicOpen_le 𝒜 hf hd hg he hfg)).op).hom
-          ((AlgebraicGeometry.Proj.awayToSection (grading 𝒜) (sigmaMulPsi 𝒜 f)).hom
-            (puncturedConeTwistAwayHom 𝒜 m d hf hd s))) := by
-    refine (puncturedConeTwistApp_apply 𝒜 m e hg he _).trans ?_
-    refine Eq.trans (congrArg (fun w => (puncturedChartRestrict 𝒜 e hg he).hom
-        ((AlgebraicGeometry.Proj.awayToSection (grading 𝒜) (sigmaMulPsi 𝒜 g)).hom w))
-      (puncturedConeTwistAwayHom_degreeZeroRingMap 𝒜 m hf hd hg he hfg s)) ?_
-    exact congrArg (puncturedChartRestrict 𝒜 e hg he).hom
-      (awayToSection_degreeZeroRingMap_sigmaMulPsi 𝒜 hf hd hg he hfg _)
-  have hR : ((Stacks.Morphisms.pushforwardStructureSheaf ((openUInL 𝒜).ι ≫ pi 𝒜)).val.map
-          (homOfLE hfg).op).hom ((puncturedConeTwistApp 𝒜 m d hf hd).hom s) =
-      ((openUInL 𝒜).toScheme.presheaf.map
-          ((Opens.map ((openUInL 𝒜).ι ≫ pi 𝒜).base).map (homOfLE hfg)).op).hom
-        ((puncturedChartRestrict 𝒜 d hf hd).hom
-          ((AlgebraicGeometry.Proj.awayToSection (grading 𝒜) (sigmaMulPsi 𝒜 f)).hom
-            (puncturedConeTwistAwayHom 𝒜 m d hf hd s))) :=
-    congrArg ((Stacks.Morphisms.pushforwardStructureSheaf
-        ((openUInL 𝒜).ι ≫ pi 𝒜)).val.map (homOfLE hfg).op).hom
-      (puncturedConeTwistApp_apply 𝒜 m d hf hd s)
-  exact hL.trans (key.trans hR.symm)
+  refine (puncturedConeTwistApp_apply 𝒜 m e hg he _).trans ?_
+  refine (congrArg (fun w => (puncturedChartRestrict 𝒜 e hg he).hom
+      ((AlgebraicGeometry.Proj.awayToSection (grading 𝒜) (sigmaMulPsi 𝒜 g)).hom w))
+    (puncturedConeTwistAwayHom_degreeZeroRingMap 𝒜 m hf hd hg he hfg s)).trans ?_
+  refine (congrArg (puncturedChartRestrict 𝒜 e hg he).hom
+    (awayToSection_degreeZeroRingMap_sigmaMulPsi 𝒜 hf hd hg he hfg _)).trans ?_
+  refine key.trans ?_
+  exact congrArg ((Stacks.Morphisms.pushforwardStructureSheaf
+      ((openUInL 𝒜).ι ≫ pi 𝒜)).val.map (homOfLE hfg).op).hom
+    (puncturedConeTwistApp_apply 𝒜 m d hf hd s).symm
 
 /-- **The local punctured degreewise inclusion depends only on the standard open**, not on the
 degree in which the element cutting it out is homogeneous. -/
@@ -181,11 +177,12 @@ only on that open, not on the degree of the element cutting it out, for every in
 theorem puncturedConeTwistApp_degree_indep (m : ℤ) {d d' : ℕ} (hf : f ∈ 𝒜 d) (hd : 0 < d)
     (hf' : f ∈ 𝒜 d') (hd' : 0 < d') :
     puncturedConeTwistApp 𝒜 m d hf hd = puncturedConeTwistApp 𝒜 m d' hf' hd' := by
+  -- Restrict between the two presentations of the same open. Both restrictions are identities.
   refine ConcreteCategory.hom_ext _ _ fun s => ?_
-  rw [puncturedConeTwistApp_apply, puncturedConeTwistApp_apply]
-  exact congrArg (fun z => (puncturedChartRestrict 𝒜 d hf hd).hom
-      ((AlgebraicGeometry.Proj.awayToSection (grading 𝒜) (sigmaMulPsi 𝒜 f)).hom z))
-    (puncturedGradingEquivSectionsTwist_symm_degree_indep 𝒜 hf hd hf' hd' m s)
+  exact ((congrArg (puncturedConeTwistApp 𝒜 m d hf hd).hom
+      ((twistingSheaf 𝒜 m).val.map_id_apply _ s).symm).trans
+    (puncturedConeTwistApp_restrict 𝒜 m hf' hd' hf hd le_rfl s)).trans
+    ((Stacks.Morphisms.pushforwardStructureSheaf ((openUInL 𝒜).ι ≫ pi 𝒜)).val.map_id_apply _ _)
 
 /-! ### Gluing the local maps -/
 
@@ -208,12 +205,27 @@ consumes: the maps on the sections over the positive-degree standard opens, toge
 compatibility with restriction. -/
 def puncturedConeTwistStandardOpenHomData (m : ℤ) :
     StandardOpenHomData 𝒜 (ProjectiveSpectrum.Proj.twistGrading (S := A) 𝒜 m)
-      (Stacks.Morphisms.pushforwardStructureSheaf ((openUInL 𝒜).ι ≫ pi 𝒜)) where
-  app := puncturedConeTwistStandardOpenApp 𝒜 m
-  app_restrict p q h s :=
-    puncturedConeTwistApp_restrict 𝒜 m (Classical.choose_spec p.property).2
-      (Classical.choose_spec p.property).1 (Classical.choose_spec q.property).2
-      (Classical.choose_spec q.property).1 h s
+      (Stacks.Morphisms.pushforwardStructureSheaf ((openUInL 𝒜).ι ≫ pi 𝒜)) :=
+  -- Glue before specializing the target to the direct image from the punctured cone.
+  let gluePositiveComponents (G : (AlgebraicGeometry.Proj 𝒜).Modules)
+      (a : ∀ {x : A} (d : ℕ), x ∈ 𝒜 d → 0 < d →
+        ((twistingSheaf 𝒜 m).val.obj (op (ProjectiveSpectrum.basicOpen 𝒜 x)) ⟶
+          G.val.obj (op (AlgebraicGeometry.Proj.basicOpen 𝒜 x))))
+      (w : ∀ {x y : A} {d e : ℕ} (hx : x ∈ 𝒜 d) (hd : 0 < d) (hy : y ∈ 𝒜 e) (he : 0 < e)
+        (h : ProjectiveSpectrum.basicOpen 𝒜 y ≤ ProjectiveSpectrum.basicOpen 𝒜 x)
+        (s : (twistingSheaf 𝒜 m).val.obj (op (ProjectiveSpectrum.basicOpen 𝒜 x))),
+        (a e hy he).hom (((twistingSheaf 𝒜 m).val.map (homOfLE h).op).hom s) =
+          (G.val.map (homOfLE h).op).hom ((a d hx hd).hom s)) :
+      StandardOpenHomData 𝒜 (ProjectiveSpectrum.Proj.twistGrading (S := A) 𝒜 m) G := {
+    app p := a (Classical.choose p.property) (Classical.choose_spec p.property).2
+      (Classical.choose_spec p.property).1
+    app_restrict p q h s :=
+      w (Classical.choose_spec p.property).2 (Classical.choose_spec p.property).1
+        (Classical.choose_spec q.property).2 (Classical.choose_spec q.property).1 h s
+  }
+  gluePositiveComponents (Stacks.Morphisms.pushforwardStructureSheaf
+    ((openUInL 𝒜).ι ≫ pi 𝒜)) (fun {x} => puncturedConeTwistApp 𝒜 (f := x) m)
+    (fun {x y d e} => puncturedConeTwistApp_restrict 𝒜 (f := x) (g := y) m (d := d) (e := e))
 
 /-- **The degreewise inclusion `𝒪_P(m) ⟶ (π|_U)_* 𝒪_U`**, for every integer `m`: the morphism of
 sheaves of `𝒪_P`-modules glued from the local maps over the standard opens of positive-degree
